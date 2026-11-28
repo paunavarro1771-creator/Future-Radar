@@ -1,7 +1,7 @@
 {
   "competitionId": "fifa-u17-world-cup-2026",
   "schemaVersion": 1,
-  "archivedAt": "2026-11-28T22:55:48.900Z",
+  "archivedAt": "2026-11-28T23:54:05.452Z",
   "source": "Existing Future Radar provider aggregator",
   "realtime": false,
   "partial": true,
@@ -3610,15 +3610,15 @@
         "id": "national:MEX:u17",
         "code": "MEX",
         "name": "Mexico W",
-        "score": 3
+        "score": 4
       },
       "away": {
         "id": "national:HAI:u17",
         "code": "HAI",
         "name": "Haiti W",
-        "score": 1
+        "score": 2
       },
-      "status": "LIVE",
+      "status": "FT",
       "kickoff": null,
       "source": "existing_u17_aggregator",
       "sourceType": "unofficial_public_endpoint",
@@ -3627,12 +3627,12 @@
         "id": "1887009",
         "home": "Mexico W",
         "away": "Haiti W",
-        "homeScore": 3,
-        "awayScore": 1,
-        "status": "LIVE",
-        "statusDescription": "56'",
-        "minute": "56",
-        "startTimestamp": 1795906501,
+        "homeScore": 4,
+        "awayScore": 2,
+        "status": "FT",
+        "statusDescription": "FT",
+        "minute": null,
+        "startTimestamp": null,
         "date": "2026-11-28",
         "homeCode": "MEX",
         "awayCode": "HAI",
@@ -3643,7 +3643,7 @@
         "sourceUrl": "https://www.livescore.com/"
       },
       "scheduleOnly": false,
-      "archivedAt": "2026-11-28T22:55:48.900Z"
+      "archivedAt": "2026-11-28T23:54:05.452Z"
     },
     {
       "id": "2026-11-28:BEL:FRA",
