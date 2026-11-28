@@ -1,7 +1,7 @@
 {
   "competitionId": "fifa-u17-world-cup-2026",
   "schemaVersion": 1,
-  "archivedAt": "2026-11-28T10:59:54.208Z",
+  "archivedAt": "2026-11-28T15:05:42.181Z",
   "source": "Existing Future Radar provider aggregator",
   "realtime": false,
   "partial": true,
@@ -3653,15 +3653,15 @@
         "id": "national:BEL:u17",
         "code": "BEL",
         "name": "Belgium Women U19",
-        "score": null
+        "score": 0
       },
       "away": {
         "id": "national:FRA:u17",
         "code": "FRA",
         "name": "France Women U19",
-        "score": null
+        "score": 5
       },
-      "status": "SCHEDULED",
+      "status": "FT",
       "kickoff": null,
       "source": "existing_u17_aggregator",
       "sourceType": "unofficial_public_endpoint",
@@ -3670,10 +3670,10 @@
         "id": "1899703",
         "home": "Belgium Women U19",
         "away": "France Women U19",
-        "homeScore": null,
-        "awayScore": null,
-        "status": "SCHEDULED",
-        "statusDescription": "NS",
+        "homeScore": 0,
+        "awayScore": 5,
+        "status": "FT",
+        "statusDescription": "FT",
         "minute": null,
         "startTimestamp": null,
         "date": "2026-11-28",
@@ -3686,7 +3686,7 @@
         "sourceUrl": "https://www.livescore.com/"
       },
       "scheduleOnly": false,
-      "archivedAt": "2026-11-22T23:53:01.153Z"
+      "archivedAt": "2026-11-28T15:05:42.181Z"
     },
     {
       "id": "2026-11-29:JPN:BRA",
