@@ -4133,6 +4133,938 @@
       "statisticsVerified": true,
       "goalEventsVerified": true,
       "lineupsVerified": true
+    },
+    {
+      "matchKey": "2026-11-26:UZB:ITA",
+      "matchNumber": 57,
+      "sourceUrl": "https://www.fifatrainingcentre.com/media/native/tournaments/u17wwc-24u17wwc-24/2026/PMSR-M57-UZB-V-ITA.pdf",
+      "statistics": [],
+      "incidents": [
+        {
+          "type": "goal",
+          "minute": 6,
+          "number": 19,
+          "player": "Tommaso CASAGRANDE",
+          "team": "ITA",
+          "sourceUrl": "https://www.fifatrainingcentre.com/media/native/tournaments/u17wwc-24u17wwc-24/2026/PMSR-M57-UZB-V-ITA.pdf",
+          "minuteConvention": "FIFA attempts-at-goal table"
+        },
+        {
+          "type": "goal",
+          "minute": 30,
+          "number": 21,
+          "player": "Federico CROCI",
+          "team": "ITA",
+          "sourceUrl": "https://www.fifatrainingcentre.com/media/native/tournaments/u17wwc-24u17wwc-24/2026/PMSR-M57-UZB-V-ITA.pdf",
+          "minuteConvention": "FIFA attempts-at-goal table"
+        },
+        {
+          "type": "goal",
+          "minute": 46,
+          "number": 10,
+          "player": "Thomas CORIGLIANO",
+          "team": "ITA",
+          "sourceUrl": "https://www.fifatrainingcentre.com/media/native/tournaments/u17wwc-24u17wwc-24/2026/PMSR-M57-UZB-V-ITA.pdf",
+          "minuteConvention": "FIFA attempts-at-goal table"
+        },
+        {
+          "type": "goal",
+          "minute": 74,
+          "number": 11,
+          "player": "Sukhrob SADIRJANOV",
+          "team": "UZB",
+          "sourceUrl": "https://www.fifatrainingcentre.com/media/native/tournaments/u17wwc-24u17wwc-24/2026/PMSR-M57-UZB-V-ITA.pdf",
+          "minuteConvention": "FIFA attempts-at-goal table"
+        }
+      ],
+      "lineups": {
+        "home": [
+          {
+            "number": 1,
+            "position": "GK",
+            "name": "Olimjon SHAMURATOV"
+          },
+          {
+            "number": 3,
+            "position": "DF",
+            "name": "Abubakir RAKHIMOV"
+          },
+          {
+            "number": 5,
+            "position": "DF",
+            "name": "Muhammadaziz RUZIBOEV"
+          },
+          {
+            "number": 7,
+            "position": "MF",
+            "name": "Amirkhon ERKINOV"
+          },
+          {
+            "number": 8,
+            "position": "MF",
+            "name": "Islom RAVSHANOV"
+          },
+          {
+            "number": 9,
+            "position": "FW",
+            "name": "Asilbek ALIEV"
+          },
+          {
+            "number": 10,
+            "position": "MF",
+            "name": "Mirkomilbek MURODOV"
+          },
+          {
+            "number": 11,
+            "position": "FW",
+            "name": "Sukhrob SADIRJANOV"
+          },
+          {
+            "number": 13,
+            "position": "DF",
+            "name": "Mirjamol ANVAROV"
+          },
+          {
+            "number": 17,
+            "position": "DF",
+            "name": "Jakhongirmirzo UKTAMBOEV"
+          },
+          {
+            "number": 20,
+            "position": "FW",
+            "name": "Laziz ABDURAIMOV"
+          }
+        ],
+        "away": [
+          {
+            "number": 18,
+            "position": "GK",
+            "name": "Carlo GALLIERA"
+          },
+          {
+            "number": 3,
+            "position": "DF",
+            "name": "Matteo ALBINI"
+          },
+          {
+            "number": 5,
+            "position": "DF",
+            "name": "Ludovico VARALI"
+          },
+          {
+            "number": 6,
+            "position": "DF",
+            "name": "Andrea DONATO"
+          },
+          {
+            "number": 10,
+            "position": "MF",
+            "name": "Thomas CORIGLIANO"
+          },
+          {
+            "number": 14,
+            "position": "DF",
+            "name": "Davide RIGO"
+          },
+          {
+            "number": 16,
+            "position": "MF",
+            "name": "Riccardo CASSANO"
+          },
+          {
+            "number": 17,
+            "position": "MF",
+            "name": "Francesco OLIVIERI"
+          },
+          {
+            "number": 19,
+            "position": "FW",
+            "name": "Tommaso CASAGRANDE"
+          },
+          {
+            "number": 20,
+            "position": "MF",
+            "name": "Gioele GIAMMATTEI"
+          },
+          {
+            "number": 21,
+            "position": "FW",
+            "name": "Federico CROCI"
+          }
+        ]
+      },
+      "statisticsVerified": false,
+      "goalEventsVerified": true,
+      "lineupsVerified": true
+    },
+    {
+      "matchKey": "2026-11-26:JAM:CIV",
+      "matchNumber": 58,
+      "sourceUrl": "https://www.fifatrainingcentre.com/media/native/tournaments/u17wwc-24u17wwc-24/2026/PMSR-M58-JAM-V-CIV.pdf",
+      "statistics": [],
+      "incidents": [
+        {
+          "type": "goal",
+          "minute": 26,
+          "number": 2,
+          "player": "Abdoul DOUMBIA",
+          "team": "CIV",
+          "sourceUrl": "https://www.fifatrainingcentre.com/media/native/tournaments/u17wwc-24u17wwc-24/2026/PMSR-M58-JAM-V-CIV.pdf",
+          "minuteConvention": "FIFA attempts-at-goal table"
+        },
+        {
+          "type": "goal",
+          "minute": 43,
+          "number": 5,
+          "player": "Koudougnon DREBO",
+          "team": "CIV",
+          "sourceUrl": "https://www.fifatrainingcentre.com/media/native/tournaments/u17wwc-24u17wwc-24/2026/PMSR-M58-JAM-V-CIV.pdf",
+          "minuteConvention": "FIFA attempts-at-goal table"
+        },
+        {
+          "type": "goal",
+          "minute": 46,
+          "number": 7,
+          "player": "Jamone LYLE",
+          "team": "JAM",
+          "sourceUrl": "https://www.fifatrainingcentre.com/media/native/tournaments/u17wwc-24u17wwc-24/2026/PMSR-M58-JAM-V-CIV.pdf",
+          "minuteConvention": "FIFA attempts-at-goal table"
+        },
+        {
+          "type": "goal",
+          "minute": 50,
+          "number": 5,
+          "player": "Koudougnon DREBO",
+          "team": "CIV",
+          "sourceUrl": "https://www.fifatrainingcentre.com/media/native/tournaments/u17wwc-24u17wwc-24/2026/PMSR-M58-JAM-V-CIV.pdf",
+          "minuteConvention": "FIFA attempts-at-goal table"
+        }
+      ],
+      "lineups": {
+        "home": [
+          {
+            "number": 1,
+            "position": "GK",
+            "name": "Omario WHITE"
+          },
+          {
+            "number": 2,
+            "position": "DF",
+            "name": "Javan FOSTER"
+          },
+          {
+            "number": 3,
+            "position": "MF",
+            "name": "Jaeshawn EDWARDS"
+          },
+          {
+            "number": 5,
+            "position": "DF",
+            "name": "Jelani BRADSHAW"
+          },
+          {
+            "number": 7,
+            "position": "FW",
+            "name": "Jamone LYLE"
+          },
+          {
+            "number": 9,
+            "position": "FW",
+            "name": "Kelvin BROWN"
+          },
+          {
+            "number": 10,
+            "position": "DF",
+            "name": "Jahmarie NOLAN"
+          },
+          {
+            "number": 12,
+            "position": "MF",
+            "name": "Jaheem BENNETT"
+          },
+          {
+            "number": 14,
+            "position": "MF",
+            "name": "Rajon MCKENZIE"
+          },
+          {
+            "number": 15,
+            "position": "MF",
+            "name": "Kelvin BROWN"
+          },
+          {
+            "number": 19,
+            "position": "MF",
+            "name": "Duwayne BURGHER"
+          }
+        ],
+        "away": [
+          {
+            "number": 1,
+            "position": "GK",
+            "name": "Djibril KEITA"
+          },
+          {
+            "number": 2,
+            "position": "MF",
+            "name": "Abdoul DOUMBIA"
+          },
+          {
+            "number": 4,
+            "position": "DF",
+            "name": "Abdoul ABDOURAMANE"
+          },
+          {
+            "number": 5,
+            "position": "DF",
+            "name": "Koudougnon DREBO"
+          },
+          {
+            "number": 7,
+            "position": "FW",
+            "name": "Harafat DIABATE"
+          },
+          {
+            "number": 11,
+            "position": "MF",
+            "name": "Guillaume KIEDE"
+          },
+          {
+            "number": 12,
+            "position": "DF",
+            "name": "Aziz DIABAGATE"
+          },
+          {
+            "number": 14,
+            "position": "MF",
+            "name": "Youssouf DIABATE"
+          },
+          {
+            "number": 18,
+            "position": "FW",
+            "name": "Abass DIARRASSOUBA"
+          },
+          {
+            "number": 19,
+            "position": "FW",
+            "name": "Kouassi KOFFI"
+          },
+          {
+            "number": 20,
+            "position": "DF",
+            "name": "Mory DOUMBIA"
+          }
+        ]
+      },
+      "statisticsVerified": false,
+      "goalEventsVerified": true,
+      "lineupsVerified": true
+    },
+    {
+      "matchKey": "2026-11-26:TJK:SEN",
+      "matchNumber": 59,
+      "sourceUrl": "https://www.fifatrainingcentre.com/media/native/tournaments/u17wwc-24u17wwc-24/2026/PMSR-M59-TJK-V-SEN.pdf",
+      "statistics": [],
+      "incidents": [
+        {
+          "type": "goal",
+          "minute": 36,
+          "number": 8,
+          "player": "Sidy Barhama NDIAYE",
+          "team": "SEN",
+          "sourceUrl": "https://www.fifatrainingcentre.com/media/native/tournaments/u17wwc-24u17wwc-24/2026/PMSR-M59-TJK-V-SEN.pdf",
+          "minuteConvention": "FIFA attempts-at-goal table"
+        },
+        {
+          "type": "goal",
+          "minute": 59,
+          "number": 8,
+          "player": "Mehrubon ODILZODA",
+          "team": "TJK",
+          "sourceUrl": "https://www.fifatrainingcentre.com/media/native/tournaments/u17wwc-24u17wwc-24/2026/PMSR-M59-TJK-V-SEN.pdf",
+          "minuteConvention": "FIFA attempts-at-goal table"
+        }
+      ],
+      "lineups": {
+        "home": [
+          {
+            "number": 16,
+            "position": "GK",
+            "name": "Abubakr RAHMONQULOV"
+          },
+          {
+            "number": 2,
+            "position": "MF",
+            "name": "Komiljon SHARIPOV"
+          },
+          {
+            "number": 3,
+            "position": "DF",
+            "name": "Dilan ODINAEV"
+          },
+          {
+            "number": 5,
+            "position": "DF",
+            "name": "Mustafo HASANBEKOV"
+          },
+          {
+            "number": 6,
+            "position": "DF",
+            "name": "Hikmat KABIROV"
+          },
+          {
+            "number": 7,
+            "position": "FW",
+            "name": "Asadbek MAKHTUMOV"
+          },
+          {
+            "number": 8,
+            "position": "MF",
+            "name": "Mehrubon ODILZODA"
+          },
+          {
+            "number": 11,
+            "position": "DF",
+            "name": "Furqon RAHIMZODA"
+          },
+          {
+            "number": 17,
+            "position": "MF",
+            "name": "Parviz BOBONAZAROV"
+          },
+          {
+            "number": 18,
+            "position": "FW",
+            "name": "Bikhishti RADZHABZOD"
+          },
+          {
+            "number": 20,
+            "position": "MF",
+            "name": "Azizjon SHODIEV"
+          }
+        ],
+        "away": [
+          {
+            "number": 1,
+            "position": "GK",
+            "name": "Baba CAMARA"
+          },
+          {
+            "number": 2,
+            "position": "DF",
+            "name": "Lamine MBENGUE"
+          },
+          {
+            "number": 4,
+            "position": "DF",
+            "name": "Cheikh THIOR"
+          },
+          {
+            "number": 8,
+            "position": "FW",
+            "name": "Sidy Barhama NDIAYE"
+          },
+          {
+            "number": 9,
+            "position": "FW",
+            "name": "Ibrahima DIONE"
+          },
+          {
+            "number": 10,
+            "position": "MF",
+            "name": "Ibrahima KONTE"
+          },
+          {
+            "number": 12,
+            "position": "MF",
+            "name": "Mouhamed FAYE"
+          },
+          {
+            "number": 13,
+            "position": "FW",
+            "name": "Mamour CISSE"
+          },
+          {
+            "number": 14,
+            "position": "DF",
+            "name": "Cheikh DIENG"
+          },
+          {
+            "number": 18,
+            "position": "MF",
+            "name": "Moussa CISSE"
+          },
+          {
+            "number": 21,
+            "position": "MF",
+            "name": "El Hadji SOW"
+          }
+        ]
+      },
+      "statisticsVerified": false,
+      "goalEventsVerified": true,
+      "lineupsVerified": true
+    },
+    {
+      "matchKey": "2026-11-26:CRO:CUB",
+      "matchNumber": 60,
+      "sourceUrl": "https://www.fifatrainingcentre.com/media/native/tournaments/u17wwc-24u17wwc-24/2026/PMSR-M60-CRO-V-CUB.pdf",
+      "statistics": [],
+      "incidents": [
+        {
+          "type": "goal",
+          "minute": 18,
+          "number": 19,
+          "player": "Toni RUSO",
+          "team": "CRO",
+          "sourceUrl": "https://www.fifatrainingcentre.com/media/native/tournaments/u17wwc-24u17wwc-24/2026/PMSR-M60-CRO-V-CUB.pdf",
+          "minuteConvention": "FIFA attempts-at-goal table"
+        },
+        {
+          "type": "goal",
+          "minute": 19,
+          "number": 19,
+          "player": "Toni RUSO",
+          "team": "CRO",
+          "sourceUrl": "https://www.fifatrainingcentre.com/media/native/tournaments/u17wwc-24u17wwc-24/2026/PMSR-M60-CRO-V-CUB.pdf",
+          "minuteConvention": "FIFA attempts-at-goal table"
+        },
+        {
+          "type": "goal",
+          "minute": 36,
+          "number": 15,
+          "player": "Izak JEZIC",
+          "team": "CRO",
+          "sourceUrl": "https://www.fifatrainingcentre.com/media/native/tournaments/u17wwc-24u17wwc-24/2026/PMSR-M60-CRO-V-CUB.pdf",
+          "minuteConvention": "FIFA attempts-at-goal table"
+        },
+        {
+          "type": "goal",
+          "minute": 43,
+          "number": 11,
+          "player": "Vito JAKOVLJEVIC",
+          "team": "CRO",
+          "sourceUrl": "https://www.fifatrainingcentre.com/media/native/tournaments/u17wwc-24u17wwc-24/2026/PMSR-M60-CRO-V-CUB.pdf",
+          "minuteConvention": "FIFA attempts-at-goal table"
+        },
+        {
+          "type": "goal",
+          "minute": 56,
+          "number": 15,
+          "player": "Izak JEZIC",
+          "team": "CRO",
+          "sourceUrl": "https://www.fifatrainingcentre.com/media/native/tournaments/u17wwc-24u17wwc-24/2026/PMSR-M60-CRO-V-CUB.pdf",
+          "minuteConvention": "FIFA attempts-at-goal table"
+        },
+        {
+          "type": "goal",
+          "minute": 75,
+          "number": 19,
+          "player": "Toni RUSO",
+          "team": "CRO",
+          "sourceUrl": "https://www.fifatrainingcentre.com/media/native/tournaments/u17wwc-24u17wwc-24/2026/PMSR-M60-CRO-V-CUB.pdf",
+          "minuteConvention": "FIFA attempts-at-goal table"
+        },
+        {
+          "type": "goal",
+          "minute": 81,
+          "number": 13,
+          "player": "Patrik LACIC",
+          "team": "CRO",
+          "sourceUrl": "https://www.fifatrainingcentre.com/media/native/tournaments/u17wwc-24u17wwc-24/2026/PMSR-M60-CRO-V-CUB.pdf",
+          "minuteConvention": "FIFA attempts-at-goal table"
+        }
+      ],
+      "lineups": {
+        "home": [
+          {
+            "number": 1,
+            "position": "GK",
+            "name": "Lovro LOJEN"
+          },
+          {
+            "number": 5,
+            "position": "DF",
+            "name": "Filip PAVIC"
+          },
+          {
+            "number": 7,
+            "position": "FW",
+            "name": "Luka BARTOLOVIC"
+          },
+          {
+            "number": 8,
+            "position": "MF",
+            "name": "Juraj FRIGAN"
+          },
+          {
+            "number": 11,
+            "position": "FW",
+            "name": "Vito JAKOVLJEVIC"
+          },
+          {
+            "number": 13,
+            "position": "DF",
+            "name": "Patrik LACIC"
+          },
+          {
+            "number": 14,
+            "position": "DF",
+            "name": "Vito SABLIC"
+          },
+          {
+            "number": 15,
+            "position": "DF",
+            "name": "Izak JEZIC"
+          },
+          {
+            "number": 18,
+            "position": "MF",
+            "name": "Leon SERIFI"
+          },
+          {
+            "number": 19,
+            "position": "FW",
+            "name": "Toni RUSO"
+          },
+          {
+            "number": 20,
+            "position": "MF",
+            "name": "Dino BEADER TRAJANOVSKI"
+          }
+        ],
+        "away": [
+          {
+            "number": 12,
+            "position": "GK",
+            "name": "Kevin MENDEZ"
+          },
+          {
+            "number": 2,
+            "position": "DF",
+            "name": "Eliecer SIDOS"
+          },
+          {
+            "number": 3,
+            "position": "DF",
+            "name": "Erik LA O CARNET"
+          },
+          {
+            "number": 4,
+            "position": "DF",
+            "name": "Erick MARTN"
+          },
+          {
+            "number": 6,
+            "position": "MF",
+            "name": "Deiby BORRELL"
+          },
+          {
+            "number": 7,
+            "position": "FW",
+            "name": "Ivan PACHECO"
+          },
+          {
+            "number": 8,
+            "position": "DF",
+            "name": "Kevin DIAZ"
+          },
+          {
+            "number": 9,
+            "position": "FW",
+            "name": "Yojanny GONZALEZ"
+          },
+          {
+            "number": 10,
+            "position": "FW",
+            "name": "Yankarlos IGLESIAS"
+          },
+          {
+            "number": 11,
+            "position": "FW",
+            "name": "Iker RODRIGUEZ"
+          },
+          {
+            "number": 15,
+            "position": "MF",
+            "name": "David ESTRADA"
+          }
+        ]
+      },
+      "statisticsVerified": false,
+      "goalEventsVerified": true,
+      "lineupsVerified": true
+    },
+    {
+      "matchKey": "2026-11-26:MAR:ESP",
+      "matchNumber": 63,
+      "sourceUrl": "https://www.fifatrainingcentre.com/media/native/tournaments/u17wwc-24u17wwc-24/2026/PMSR-M63-MAR-V-ESP.pdf",
+      "statistics": [],
+      "incidents": [
+        {
+          "type": "goal",
+          "minute": 17,
+          "number": 10,
+          "player": "Ebrima TUNKARA",
+          "team": "ESP",
+          "sourceUrl": "https://www.fifatrainingcentre.com/media/native/tournaments/u17wwc-24u17wwc-24/2026/PMSR-M63-MAR-V-ESP.pdf",
+          "minuteConvention": "FIFA attempts-at-goal table"
+        },
+        {
+          "type": "goal",
+          "minute": 60,
+          "number": 9,
+          "player": "Guillermo TRUJILLANO",
+          "team": "ESP",
+          "sourceUrl": "https://www.fifatrainingcentre.com/media/native/tournaments/u17wwc-24u17wwc-24/2026/PMSR-M63-MAR-V-ESP.pdf",
+          "minuteConvention": "FIFA attempts-at-goal table"
+        }
+      ],
+      "lineups": {
+        "home": [
+          {
+            "number": 1,
+            "position": "GK",
+            "name": "Adam MOUAK"
+          },
+          {
+            "number": 4,
+            "position": "DF",
+            "name": "Adam SOUDI"
+          },
+          {
+            "number": 5,
+            "position": "DF",
+            "name": "Mohamed ZINBI"
+          },
+          {
+            "number": 7,
+            "position": "FW",
+            "name": "Ismail EL AOUD"
+          },
+          {
+            "number": 8,
+            "position": "MF",
+            "name": "Nassim LAAREJ"
+          },
+          {
+            "number": 9,
+            "position": "FW",
+            "name": "Ziyad BAHA"
+          },
+          {
+            "number": 10,
+            "position": "MF",
+            "name": "Ilian HADIDI"
+          },
+          {
+            "number": 13,
+            "position": "MF",
+            "name": "Bilal AFFAS"
+          },
+          {
+            "number": 14,
+            "position": "DF",
+            "name": "Adam BOUAHDADI"
+          },
+          {
+            "number": 18,
+            "position": "DF",
+            "name": "Ayman EZZARKY"
+          },
+          {
+            "number": 20,
+            "position": "MF",
+            "name": "Wahib EL ANTARY"
+          }
+        ],
+        "away": [
+          {
+            "number": 1,
+            "position": "GK",
+            "name": "Guille PONCE"
+          },
+          {
+            "number": 2,
+            "position": "DF",
+            "name": "Raul EXPOSITO"
+          },
+          {
+            "number": 3,
+            "position": "DF",
+            "name": "Jordi PESQUER"
+          },
+          {
+            "number": 4,
+            "position": "MF",
+            "name": "Junior ZAMORANO"
+          },
+          {
+            "number": 5,
+            "position": "DF",
+            "name": "Sergi MAYANS"
+          },
+          {
+            "number": 6,
+            "position": "MF",
+            "name": "Eloi GOMEZ"
+          },
+          {
+            "number": 7,
+            "position": "FW",
+            "name": "Owen EMEKA"
+          },
+          {
+            "number": 10,
+            "position": "MF",
+            "name": "Ebrima TUNKARA"
+          },
+          {
+            "number": 16,
+            "position": "MF",
+            "name": "Mateo SOBRAL"
+          },
+          {
+            "number": 17,
+            "position": "FW",
+            "name": "Iu MARTINEZ"
+          },
+          {
+            "number": 18,
+            "position": "FW",
+            "name": "Yeremaiah RAMOS"
+          }
+        ]
+      },
+      "statisticsVerified": false,
+      "goalEventsVerified": true,
+      "lineupsVerified": true
+    },
+    {
+      "matchKey": "2026-11-26:CHN:FIJ",
+      "matchNumber": 64,
+      "sourceUrl": "https://www.fifatrainingcentre.com/media/native/tournaments/u17wwc-24u17wwc-24/2026/PMSR-M64-CHN-V-FIJ.pdf",
+      "statistics": [],
+      "incidents": [],
+      "lineups": {
+        "home": [
+          {
+            "number": 21,
+            "position": "GK",
+            "name": "JIANG Yuhan"
+          },
+          {
+            "number": 2,
+            "position": "DF",
+            "name": "ZHANG Xuyao"
+          },
+          {
+            "number": 3,
+            "position": "DF",
+            "name": "JIN Yucheng"
+          },
+          {
+            "number": 4,
+            "position": "DF",
+            "name": "NAN Zixun"
+          },
+          {
+            "number": 5,
+            "position": "DF",
+            "name": "LI Junpeng"
+          },
+          {
+            "number": 6,
+            "position": "MF",
+            "name": "ZHOU Yunuo"
+          },
+          {
+            "number": 7,
+            "position": "MF",
+            "name": "KUANG Zhaolei"
+          },
+          {
+            "number": 9,
+            "position": "FW",
+            "name": "ZHAO Songyuan"
+          },
+          {
+            "number": 10,
+            "position": "MF",
+            "name": "WAN Xiang"
+          },
+          {
+            "number": 11,
+            "position": "MF",
+            "name": "HE Sifan"
+          },
+          {
+            "number": 13,
+            "position": "MF",
+            "name": "PAN Chaowei"
+          }
+        ],
+        "away": [
+          {
+            "number": 20,
+            "position": "GK",
+            "name": "Kirikiti BIU"
+          },
+          {
+            "number": 2,
+            "position": "DF",
+            "name": "Sialesi VATANITAWAKE"
+          },
+          {
+            "number": 3,
+            "position": "MF",
+            "name": "Kanav GOUNDER"
+          },
+          {
+            "number": 6,
+            "position": "MF",
+            "name": "Maikah Lomax DAU"
+          },
+          {
+            "number": 12,
+            "position": "DF",
+            "name": "Somit MAHARAJ"
+          },
+          {
+            "number": 13,
+            "position": "FW",
+            "name": "Ryan SWAMI"
+          },
+          {
+            "number": 14,
+            "position": "FW",
+            "name": "Isoa BASELALA"
+          },
+          {
+            "number": 15,
+            "position": "FW",
+            "name": "Saula MUATINI"
+          },
+          {
+            "number": 17,
+            "position": "DF",
+            "name": "Ayush NAIDU"
+          },
+          {
+            "number": 18,
+            "position": "DF",
+            "name": "Jack RAIYAWA"
+          },
+          {
+            "number": 19,
+            "position": "MF",
+            "name": "Aidan ALI"
+          }
+        ]
+      },
+      "statisticsVerified": false,
+      "goalEventsVerified": false,
+      "lineupsVerified": true
     }
   ]
 }
