@@ -1,7 +1,7 @@
 {
   "competitionId": "fifa-u17-world-cup-2026",
   "schemaVersion": 1,
-  "archivedAt": "2026-11-29T05:19:12.155Z",
+  "archivedAt": "2026-11-29T07:28:07.945Z",
   "source": "Existing Future Radar provider aggregator",
   "realtime": false,
   "partial": true,
@@ -3696,15 +3696,15 @@
         "id": "national:JPN:u17",
         "code": "JPN",
         "name": "Japan W",
-        "score": 0
+        "score": 2
       },
       "away": {
         "id": "national:BRA:u17",
         "code": "BRA",
         "name": "Brazil W",
-        "score": 0
+        "score": 2
       },
-      "status": "LIVE",
+      "status": "FT",
       "kickoff": null,
       "source": "existing_u17_aggregator",
       "sourceType": "unofficial_public_endpoint",
@@ -3713,12 +3713,12 @@
         "id": "1914707",
         "home": "Japan W",
         "away": "Brazil W",
-        "homeScore": 0,
-        "awayScore": 0,
-        "status": "LIVE",
-        "statusDescription": "20'",
-        "minute": "20",
-        "startTimestamp": 1795929546,
+        "homeScore": 2,
+        "awayScore": 2,
+        "status": "FT",
+        "statusDescription": "FT",
+        "minute": null,
+        "startTimestamp": null,
         "date": "2026-11-29",
         "homeCode": "JPN",
         "awayCode": "BRA",
@@ -3729,7 +3729,7 @@
         "sourceUrl": "https://www.livescore.com/"
       },
       "scheduleOnly": false,
-      "archivedAt": "2026-11-29T05:19:12.154Z"
+      "archivedAt": "2026-11-29T07:28:07.945Z"
     },
     {
       "id": "2026-11-29:SRB:MNE",
