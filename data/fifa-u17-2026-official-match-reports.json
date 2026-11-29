@@ -1571,14 +1571,70 @@
       "homeScore": 1,
       "awayScore": 3,
       "status": "FT",
-      "matchNumber": 57,
       "source": "FIFA Training Centre",
       "sourceType": "official_fifa_post_match_summary",
       "sourceUrl": "https://www.fifatrainingcentre.com/media/native/tournaments/u17wwc-24u17wwc-24/2026/PMSR-M57-UZB-V-ITA.pdf",
-      "statistics": [],
+      "matchNumber": 57,
+      "statistics": [
+        {
+          "name": "Goles",
+          "home": 1,
+          "away": 3
+        },
+        {
+          "name": "xG",
+          "home": "0.56",
+          "away": "1.89"
+        },
+        {
+          "name": "Remates",
+          "home": "10",
+          "away": "13"
+        },
+        {
+          "name": "Remates a puerta",
+          "home": 3,
+          "away": 7
+        },
+        {
+          "name": "Pases",
+          "home": "461",
+          "away": "428"
+        },
+        {
+          "name": "Pases completados",
+          "home": 379,
+          "away": 354
+        },
+        {
+          "name": "Precisión de pase",
+          "home": "82%",
+          "away": "83%"
+        },
+        {
+          "name": "Centros",
+          "home": "28",
+          "away": "7"
+        },
+        {
+          "name": "Progresiones de balón",
+          "home": "23",
+          "away": "29"
+        },
+        {
+          "name": "Recuperaciones forzadas",
+          "home": "50",
+          "away": "55"
+        },
+        {
+          "name": "Distancia recorrida",
+          "home": "117.1 km",
+          "away": "116.6 km"
+        }
+      ],
       "lineups": null,
       "incidents": [],
-      "notes": "Verified first-page score only; statistics and player events not yet extracted."
+      "notes": "Automated import of team statistics; starting XIs and player-level tables require separate verification."
     },
     {
       "matchKey": "2026-11-26:JAM:CIV",
@@ -1605,14 +1661,70 @@
       "homeScore": 1,
       "awayScore": 1,
       "status": "FT",
-      "matchNumber": 59,
       "source": "FIFA Training Centre",
       "sourceType": "official_fifa_post_match_summary",
       "sourceUrl": "https://www.fifatrainingcentre.com/media/native/tournaments/u17wwc-24u17wwc-24/2026/PMSR-M59-TJK-V-SEN.pdf",
-      "statistics": [],
+      "matchNumber": 59,
+      "statistics": [
+        {
+          "name": "Goles",
+          "home": 1,
+          "away": 1
+        },
+        {
+          "name": "xG",
+          "home": "1.12",
+          "away": "0.74"
+        },
+        {
+          "name": "Remates",
+          "home": "6",
+          "away": "15"
+        },
+        {
+          "name": "Remates a puerta",
+          "home": 3,
+          "away": 5
+        },
+        {
+          "name": "Pases",
+          "home": "285",
+          "away": "463"
+        },
+        {
+          "name": "Pases completados",
+          "home": 190,
+          "away": 387
+        },
+        {
+          "name": "Precisión de pase",
+          "home": "67%",
+          "away": "84%"
+        },
+        {
+          "name": "Centros",
+          "home": "14",
+          "away": "22"
+        },
+        {
+          "name": "Progresiones de balón",
+          "home": "11",
+          "away": "40"
+        },
+        {
+          "name": "Recuperaciones forzadas",
+          "home": "42",
+          "away": "41"
+        },
+        {
+          "name": "Distancia recorrida",
+          "home": "112.2 km",
+          "away": "109.6 km"
+        }
+      ],
       "lineups": null,
       "incidents": [],
-      "notes": "Verified first-page score only; statistics and player events not yet extracted."
+      "notes": "Automated import of team statistics; starting XIs and player-level tables require separate verification."
     },
     {
       "matchKey": "2026-11-26:CRO:CUB",
@@ -1622,14 +1734,70 @@
       "homeScore": 7,
       "awayScore": 0,
       "status": "FT",
-      "matchNumber": 60,
       "source": "FIFA Training Centre",
       "sourceType": "official_fifa_post_match_summary",
       "sourceUrl": "https://www.fifatrainingcentre.com/media/native/tournaments/u17wwc-24u17wwc-24/2026/PMSR-M60-CRO-V-CUB.pdf",
-      "statistics": [],
+      "matchNumber": 60,
+      "statistics": [
+        {
+          "name": "Goles",
+          "home": 7,
+          "away": 0
+        },
+        {
+          "name": "xG",
+          "home": "3.94",
+          "away": "0.02"
+        },
+        {
+          "name": "Remates",
+          "home": "31",
+          "away": "3"
+        },
+        {
+          "name": "Remates a puerta",
+          "home": 14,
+          "away": 0
+        },
+        {
+          "name": "Pases",
+          "home": "502",
+          "away": "286"
+        },
+        {
+          "name": "Pases completados",
+          "home": 450,
+          "away": 205
+        },
+        {
+          "name": "Precisión de pase",
+          "home": "90%",
+          "away": "72%"
+        },
+        {
+          "name": "Centros",
+          "home": "33",
+          "away": "3"
+        },
+        {
+          "name": "Progresiones de balón",
+          "home": "33",
+          "away": "16"
+        },
+        {
+          "name": "Recuperaciones forzadas",
+          "home": "43",
+          "away": "30"
+        },
+        {
+          "name": "Distancia recorrida",
+          "home": "114.5 km",
+          "away": "111 km"
+        }
+      ],
       "lineups": null,
       "incidents": [],
-      "notes": "Verified first-page score only; statistics and player events not yet extracted."
+      "notes": "Automated import of team statistics; starting XIs and player-level tables require separate verification."
     },
     {
       "matchKey": "2026-11-26:MAR:ESP",
@@ -1639,14 +1807,70 @@
       "homeScore": 0,
       "awayScore": 2,
       "status": "FT",
-      "matchNumber": 63,
       "source": "FIFA Training Centre",
       "sourceType": "official_fifa_post_match_summary",
       "sourceUrl": "https://www.fifatrainingcentre.com/media/native/tournaments/u17wwc-24u17wwc-24/2026/PMSR-M63-MAR-V-ESP.pdf",
-      "statistics": [],
+      "matchNumber": 63,
+      "statistics": [
+        {
+          "name": "Goles",
+          "home": 0,
+          "away": 2
+        },
+        {
+          "name": "xG",
+          "home": "0.34",
+          "away": "1.76"
+        },
+        {
+          "name": "Remates",
+          "home": "8",
+          "away": "15"
+        },
+        {
+          "name": "Remates a puerta",
+          "home": 2,
+          "away": 8
+        },
+        {
+          "name": "Pases",
+          "home": "273",
+          "away": "512"
+        },
+        {
+          "name": "Pases completados",
+          "home": 220,
+          "away": 462
+        },
+        {
+          "name": "Precisión de pase",
+          "home": "81%",
+          "away": "90%"
+        },
+        {
+          "name": "Centros",
+          "home": "15",
+          "away": "23"
+        },
+        {
+          "name": "Progresiones de balón",
+          "home": "22",
+          "away": "35"
+        },
+        {
+          "name": "Recuperaciones forzadas",
+          "home": "37",
+          "away": "36"
+        },
+        {
+          "name": "Distancia recorrida",
+          "home": "106.4 km",
+          "away": "106.6 km"
+        }
+      ],
       "lineups": null,
       "incidents": [],
-      "notes": "Verified first-page score only; statistics and player events not yet extracted."
+      "notes": "Automated import of team statistics; starting XIs and player-level tables require separate verification."
     },
     {
       "matchKey": "2026-11-26:CHN:FIJ",
@@ -1656,14 +1880,70 @@
       "homeScore": 8,
       "awayScore": 0,
       "status": "FT",
-      "matchNumber": 64,
       "source": "FIFA Training Centre",
       "sourceType": "official_fifa_post_match_summary",
       "sourceUrl": "https://www.fifatrainingcentre.com/media/native/tournaments/u17wwc-24u17wwc-24/2026/PMSR-M64-CHN-V-FIJ.pdf",
-      "statistics": [],
+      "matchNumber": 64,
+      "statistics": [
+        {
+          "name": "Goles",
+          "home": 8,
+          "away": 0
+        },
+        {
+          "name": "xG",
+          "home": "3.67",
+          "away": "0.17"
+        },
+        {
+          "name": "Remates",
+          "home": "29",
+          "away": "5"
+        },
+        {
+          "name": "Remates a puerta",
+          "home": 16,
+          "away": 0
+        },
+        {
+          "name": "Pases",
+          "home": "561",
+          "away": "303"
+        },
+        {
+          "name": "Pases completados",
+          "home": 522,
+          "away": 225
+        },
+        {
+          "name": "Precisión de pase",
+          "home": "93%",
+          "away": "74%"
+        },
+        {
+          "name": "Centros",
+          "home": "55",
+          "away": "4"
+        },
+        {
+          "name": "Progresiones de balón",
+          "home": "40",
+          "away": "25"
+        },
+        {
+          "name": "Recuperaciones forzadas",
+          "home": "40",
+          "away": "42"
+        },
+        {
+          "name": "Distancia recorrida",
+          "home": "111.9 km",
+          "away": "112.3 km"
+        }
+      ],
       "lineups": null,
       "incidents": [],
-      "notes": "Verified first-page score only; statistics and player events not yet extracted."
+      "notes": "Automated import of team statistics; starting XIs and player-level tables require separate verification."
     }
   ]
 }
