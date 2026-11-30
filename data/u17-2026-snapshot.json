@@ -1,7 +1,7 @@
 {
   "competitionId": "fifa-u17-world-cup-2026",
   "schemaVersion": 1,
-  "archivedAt": "2026-11-30T14:36:55.183Z",
+  "archivedAt": "2026-11-30T16:18:12.945Z",
   "source": "Existing Future Radar provider aggregator",
   "realtime": false,
   "partial": true,
@@ -3833,7 +3833,7 @@
         "name": "Uruguay U17",
         "score": 2
       },
-      "status": "LIVE",
+      "status": "FT",
       "kickoff": null,
       "source": "existing_u17_aggregator",
       "sourceType": "unofficial_public_endpoint",
@@ -3844,10 +3844,10 @@
         "away": "Uruguay U17",
         "homeScore": 2,
         "awayScore": 2,
-        "status": "LIVE",
-        "statusDescription": "90+20'",
-        "minute": "90+20",
-        "startTimestamp": 1796049371,
+        "status": "FT",
+        "statusDescription": "AP",
+        "minute": null,
+        "startTimestamp": null,
         "date": "2026-11-30",
         "homeCode": "CRO",
         "awayCode": "URU",
@@ -3858,7 +3858,7 @@
         "sourceUrl": "https://www.livescore.com/"
       },
       "scheduleOnly": false,
-      "archivedAt": "2026-11-30T14:36:55.183Z"
+      "archivedAt": "2026-11-30T16:18:12.945Z"
     },
     {
       "id": "2026-11-30:ITA:TJK",
@@ -3911,7 +3911,7 @@
         "id": "national:BRA:u17",
         "code": "BRA",
         "name": "Brazil U17",
-        "score": 3
+        "score": 5
       },
       "away": {
         "id": "national:MOZ:u17",
@@ -3919,7 +3919,7 @@
         "name": "Mozambique U17",
         "score": 0
       },
-      "status": "LIVE",
+      "status": "FT",
       "kickoff": null,
       "source": "existing_u17_aggregator",
       "sourceType": "unofficial_public_endpoint",
@@ -3928,12 +3928,12 @@
         "id": "1923249",
         "home": "Brazil U17",
         "away": "Mozambique U17",
-        "homeScore": 3,
+        "homeScore": 5,
         "awayScore": 0,
-        "status": "LIVE",
-        "statusDescription": "78'",
-        "minute": "78",
-        "startTimestamp": 1796049371,
+        "status": "FT",
+        "statusDescription": "FT",
+        "minute": null,
+        "startTimestamp": null,
         "date": "2026-11-30",
         "homeCode": "BRA",
         "awayCode": "MOZ",
@@ -3944,7 +3944,7 @@
         "sourceUrl": "https://www.livescore.com/"
       },
       "scheduleOnly": false,
-      "archivedAt": "2026-11-30T14:36:55.183Z"
+      "archivedAt": "2026-11-30T16:18:12.945Z"
     },
     {
       "id": "2026-11-30:BEL:KSA",
@@ -3954,7 +3954,7 @@
         "id": "national:BEL:u17",
         "code": "BEL",
         "name": "Belgium U17",
-        "score": 1
+        "score": 2
       },
       "away": {
         "id": "national:KSA:u17",
@@ -3962,7 +3962,7 @@
         "name": "Saudi Arabia U17",
         "score": 0
       },
-      "status": "LIVE",
+      "status": "FT",
       "kickoff": null,
       "source": "existing_u17_aggregator",
       "sourceType": "unofficial_public_endpoint",
@@ -3971,12 +3971,12 @@
         "id": "1923244",
         "home": "Belgium U17",
         "away": "Saudi Arabia U17",
-        "homeScore": 1,
+        "homeScore": 2,
         "awayScore": 0,
-        "status": "LIVE",
-        "statusDescription": "49'",
-        "minute": "49",
-        "startTimestamp": 1796049411,
+        "status": "FT",
+        "statusDescription": "FT",
+        "minute": null,
+        "startTimestamp": null,
         "date": "2026-11-30",
         "homeCode": "BEL",
         "awayCode": "KSA",
@@ -3987,7 +3987,7 @@
         "sourceUrl": "https://www.livescore.com/"
       },
       "scheduleOnly": false,
-      "archivedAt": "2026-11-30T14:36:55.183Z"
+      "archivedAt": "2026-11-30T16:18:12.945Z"
     },
     {
       "id": "2026-11-30:IRL:CIV",
@@ -4017,9 +4017,9 @@
         "homeScore": 0,
         "awayScore": 0,
         "status": "LIVE",
-        "statusDescription": "6'",
-        "minute": "6",
-        "startTimestamp": 1796049356,
+        "statusDescription": "89'",
+        "minute": "89",
+        "startTimestamp": 1796055491,
         "date": "2026-11-30",
         "homeCode": "IRL",
         "awayCode": "CIV",
@@ -4030,7 +4030,7 @@
         "sourceUrl": "https://www.livescore.com/"
       },
       "scheduleOnly": false,
-      "archivedAt": "2026-11-30T14:36:55.183Z"
+      "archivedAt": "2026-11-30T16:18:12.945Z"
     },
     {
       "id": "2026-11-30:MEX:ARG",
@@ -4040,15 +4040,15 @@
         "id": "national:MEX:u17",
         "code": "MEX",
         "name": "Mexico U17",
-        "score": null
+        "score": 1
       },
       "away": {
         "id": "national:ARG:u17",
         "code": "ARG",
         "name": "Argentina U17",
-        "score": null
+        "score": 1
       },
-      "status": "SCHEDULED",
+      "status": "LIVE",
       "kickoff": null,
       "source": "existing_u17_aggregator",
       "sourceType": "unofficial_public_endpoint",
@@ -4057,12 +4057,12 @@
         "id": "1923247",
         "home": "Mexico U17",
         "away": "Argentina U17",
-        "homeScore": null,
-        "awayScore": null,
-        "status": "SCHEDULED",
-        "statusDescription": "NS",
-        "minute": null,
-        "startTimestamp": null,
+        "homeScore": 1,
+        "awayScore": 1,
+        "status": "LIVE",
+        "statusDescription": "58'",
+        "minute": "58",
+        "startTimestamp": 1796055441,
         "date": "2026-11-30",
         "homeCode": "MEX",
         "awayCode": "ARG",
@@ -4073,7 +4073,7 @@
         "sourceUrl": "https://www.livescore.com/"
       },
       "scheduleOnly": false,
-      "archivedAt": "2026-11-27T23:08:22.121Z"
+      "archivedAt": "2026-11-30T16:18:12.945Z"
     },
     {
       "id": "2026-11-30:CHI:MAR",
@@ -4083,15 +4083,15 @@
         "id": "national:CHI:u17",
         "code": "CHI",
         "name": "Chile U17",
-        "score": null
+        "score": 1
       },
       "away": {
         "id": "national:MAR:u17",
         "code": "MAR",
         "name": "Morocco U17",
-        "score": null
+        "score": 2
       },
-      "status": "SCHEDULED",
+      "status": "LIVE",
       "kickoff": null,
       "source": "existing_u17_aggregator",
       "sourceType": "unofficial_public_endpoint",
@@ -4100,12 +4100,12 @@
         "id": "1923251",
         "home": "Chile U17",
         "away": "Morocco U17",
-        "homeScore": null,
-        "awayScore": null,
-        "status": "SCHEDULED",
-        "statusDescription": "NS",
-        "minute": null,
-        "startTimestamp": null,
+        "homeScore": 1,
+        "awayScore": 2,
+        "status": "LIVE",
+        "statusDescription": "45+2'",
+        "minute": "45+2",
+        "startTimestamp": 1796055441,
         "date": "2026-11-30",
         "homeCode": "CHI",
         "awayCode": "MAR",
@@ -4116,7 +4116,7 @@
         "sourceUrl": "https://www.livescore.com/"
       },
       "scheduleOnly": false,
-      "archivedAt": "2026-11-27T23:08:22.121Z"
+      "archivedAt": "2026-11-30T16:18:12.945Z"
     },
     {
       "id": "2026-11-30:ESP:UZB",
@@ -4126,15 +4126,15 @@
         "id": "national:ESP:u17",
         "code": "ESP",
         "name": "Spain U17",
-        "score": null
+        "score": 2
       },
       "away": {
         "id": "national:UZB:u17",
         "code": "UZB",
         "name": "Uzbekistan U17",
-        "score": null
+        "score": 1
       },
-      "status": "SCHEDULED",
+      "status": "LIVE",
       "kickoff": null,
       "source": "existing_u17_aggregator",
       "sourceType": "unofficial_public_endpoint",
@@ -4143,12 +4143,12 @@
         "id": "1923250",
         "home": "Spain U17",
         "away": "Uzbekistan U17",
-        "homeScore": null,
-        "awayScore": null,
-        "status": "SCHEDULED",
-        "statusDescription": "NS",
-        "minute": null,
-        "startTimestamp": null,
+        "homeScore": 2,
+        "awayScore": 1,
+        "status": "LIVE",
+        "statusDescription": "45+2'",
+        "minute": "45+2",
+        "startTimestamp": 1796055441,
         "date": "2026-11-30",
         "homeCode": "ESP",
         "awayCode": "UZB",
@@ -4159,7 +4159,7 @@
         "sourceUrl": "https://www.livescore.com/"
       },
       "scheduleOnly": false,
-      "archivedAt": "2026-11-27T23:08:22.121Z"
+      "archivedAt": "2026-11-30T16:18:12.945Z"
     },
     {
       "id": "2026-12-01:MAR:VEN",
