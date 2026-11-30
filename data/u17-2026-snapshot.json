@@ -1,7 +1,7 @@
 {
   "competitionId": "fifa-u17-world-cup-2026",
   "schemaVersion": 1,
-  "archivedAt": "2026-11-30T19:28:14.194Z",
+  "archivedAt": "2026-11-30T23:25:49.694Z",
   "source": "Existing Future Radar provider aggregator",
   "realtime": false,
   "partial": true,
@@ -4719,6 +4719,49 @@
       },
       "scheduleOnly": false,
       "archivedAt": "2026-11-22T23:53:01.153Z"
+    },
+    {
+      "id": "2026-12-02:PAN:HAI",
+      "competitionId": "fifa-u17-world-cup-2026",
+      "date": "2026-12-02",
+      "home": {
+        "id": "national:PAN:u17",
+        "code": "PAN",
+        "name": "Panama W",
+        "score": null
+      },
+      "away": {
+        "id": "national:HAI:u17",
+        "code": "HAI",
+        "name": "Haiti W",
+        "score": null
+      },
+      "status": "SCHEDULED",
+      "kickoff": null,
+      "source": "existing_u17_aggregator",
+      "sourceType": "unofficial_public_endpoint",
+      "verifiedAt": null,
+      "raw": {
+        "id": "1924037",
+        "home": "Panama W",
+        "away": "Haiti W",
+        "homeScore": null,
+        "awayScore": null,
+        "status": "SCHEDULED",
+        "statusDescription": "NS",
+        "minute": null,
+        "startTimestamp": null,
+        "date": "2026-12-02",
+        "homeCode": "PAN",
+        "awayCode": "HAI",
+        "matchKey": "2026-12-02:PAN:HAI",
+        "homeTeamId": "national:PAN:u17",
+        "awayTeamId": "national:HAI:u17",
+        "competitionId": "fifa-u17-world-cup-2026",
+        "sourceUrl": "https://www.livescore.com/"
+      },
+      "scheduleOnly": false,
+      "archivedAt": "2026-11-30T23:25:49.694Z"
     },
     {
       "id": "2026-12-03:BRA:MAR",
