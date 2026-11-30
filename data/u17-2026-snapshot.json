@@ -1,7 +1,7 @@
 {
   "competitionId": "fifa-u17-world-cup-2026",
   "schemaVersion": 1,
-  "archivedAt": "2026-11-29T15:57:37.232Z",
+  "archivedAt": "2026-11-30T14:36:55.183Z",
   "source": "Existing Future Radar provider aggregator",
   "realtime": false,
   "partial": true,
@@ -3782,15 +3782,15 @@
         "id": "national:ESP:u17",
         "code": "ESP",
         "name": "Spain U19 W",
-        "score": null
+        "score": 3
       },
       "away": {
         "id": "national:ITA:u17",
         "code": "ITA",
         "name": "Italy U19 W",
-        "score": null
+        "score": 2
       },
-      "status": "SCHEDULED",
+      "status": "FT",
       "kickoff": null,
       "source": "existing_u17_aggregator",
       "sourceType": "unofficial_public_endpoint",
@@ -3799,10 +3799,10 @@
         "id": "1923034",
         "home": "Spain U19 W",
         "away": "Italy U19 W",
-        "homeScore": null,
-        "awayScore": null,
-        "status": "SCHEDULED",
-        "statusDescription": "NS",
+        "homeScore": 3,
+        "awayScore": 2,
+        "status": "FT",
+        "statusDescription": "FT",
         "minute": null,
         "startTimestamp": null,
         "date": "2026-11-30",
@@ -3815,7 +3815,7 @@
         "sourceUrl": "https://www.livescore.com/"
       },
       "scheduleOnly": false,
-      "archivedAt": "2026-11-26T23:09:54.759Z"
+      "archivedAt": "2026-11-30T14:36:55.183Z"
     },
     {
       "id": "2026-11-30:CRO:URU",
@@ -3825,15 +3825,15 @@
         "id": "national:CRO:u17",
         "code": "CRO",
         "name": "Croatia U17",
-        "score": null
+        "score": 2
       },
       "away": {
         "id": "national:URU:u17",
         "code": "URU",
         "name": "Uruguay U17",
-        "score": null
+        "score": 2
       },
-      "status": "SCHEDULED",
+      "status": "LIVE",
       "kickoff": null,
       "source": "existing_u17_aggregator",
       "sourceType": "unofficial_public_endpoint",
@@ -3842,12 +3842,12 @@
         "id": "1923245",
         "home": "Croatia U17",
         "away": "Uruguay U17",
-        "homeScore": null,
-        "awayScore": null,
-        "status": "SCHEDULED",
-        "statusDescription": "NS",
-        "minute": null,
-        "startTimestamp": null,
+        "homeScore": 2,
+        "awayScore": 2,
+        "status": "LIVE",
+        "statusDescription": "90+20'",
+        "minute": "90+20",
+        "startTimestamp": 1796049371,
         "date": "2026-11-30",
         "homeCode": "CRO",
         "awayCode": "URU",
@@ -3858,7 +3858,7 @@
         "sourceUrl": "https://www.livescore.com/"
       },
       "scheduleOnly": false,
-      "archivedAt": "2026-11-27T23:08:22.121Z"
+      "archivedAt": "2026-11-30T14:36:55.183Z"
     },
     {
       "id": "2026-11-30:ITA:TJK",
@@ -3868,15 +3868,15 @@
         "id": "national:ITA:u17",
         "code": "ITA",
         "name": "Italy U17",
-        "score": null
+        "score": 3
       },
       "away": {
         "id": "national:TJK:u17",
         "code": "TJK",
         "name": "Tajikistan U17",
-        "score": null
+        "score": 0
       },
-      "status": "SCHEDULED",
+      "status": "FT",
       "kickoff": null,
       "source": "existing_u17_aggregator",
       "sourceType": "unofficial_public_endpoint",
@@ -3885,10 +3885,10 @@
         "id": "1923248",
         "home": "Italy U17",
         "away": "Tajikistan U17",
-        "homeScore": null,
-        "awayScore": null,
-        "status": "SCHEDULED",
-        "statusDescription": "NS",
+        "homeScore": 3,
+        "awayScore": 0,
+        "status": "FT",
+        "statusDescription": "FT",
         "minute": null,
         "startTimestamp": null,
         "date": "2026-11-30",
@@ -3901,7 +3901,7 @@
         "sourceUrl": "https://www.livescore.com/"
       },
       "scheduleOnly": false,
-      "archivedAt": "2026-11-27T23:08:22.121Z"
+      "archivedAt": "2026-11-30T14:36:55.183Z"
     },
     {
       "id": "2026-11-30:BRA:MOZ",
@@ -3911,15 +3911,15 @@
         "id": "national:BRA:u17",
         "code": "BRA",
         "name": "Brazil U17",
-        "score": null
+        "score": 3
       },
       "away": {
         "id": "national:MOZ:u17",
         "code": "MOZ",
         "name": "Mozambique U17",
-        "score": null
+        "score": 0
       },
-      "status": "SCHEDULED",
+      "status": "LIVE",
       "kickoff": null,
       "source": "existing_u17_aggregator",
       "sourceType": "unofficial_public_endpoint",
@@ -3928,12 +3928,12 @@
         "id": "1923249",
         "home": "Brazil U17",
         "away": "Mozambique U17",
-        "homeScore": null,
-        "awayScore": null,
-        "status": "SCHEDULED",
-        "statusDescription": "NS",
-        "minute": null,
-        "startTimestamp": null,
+        "homeScore": 3,
+        "awayScore": 0,
+        "status": "LIVE",
+        "statusDescription": "78'",
+        "minute": "78",
+        "startTimestamp": 1796049371,
         "date": "2026-11-30",
         "homeCode": "BRA",
         "awayCode": "MOZ",
@@ -3944,7 +3944,7 @@
         "sourceUrl": "https://www.livescore.com/"
       },
       "scheduleOnly": false,
-      "archivedAt": "2026-11-27T23:08:22.121Z"
+      "archivedAt": "2026-11-30T14:36:55.183Z"
     },
     {
       "id": "2026-11-30:BEL:KSA",
@@ -3954,15 +3954,15 @@
         "id": "national:BEL:u17",
         "code": "BEL",
         "name": "Belgium U17",
-        "score": null
+        "score": 1
       },
       "away": {
         "id": "national:KSA:u17",
         "code": "KSA",
         "name": "Saudi Arabia U17",
-        "score": null
+        "score": 0
       },
-      "status": "SCHEDULED",
+      "status": "LIVE",
       "kickoff": null,
       "source": "existing_u17_aggregator",
       "sourceType": "unofficial_public_endpoint",
@@ -3971,12 +3971,12 @@
         "id": "1923244",
         "home": "Belgium U17",
         "away": "Saudi Arabia U17",
-        "homeScore": null,
-        "awayScore": null,
-        "status": "SCHEDULED",
-        "statusDescription": "NS",
-        "minute": null,
-        "startTimestamp": null,
+        "homeScore": 1,
+        "awayScore": 0,
+        "status": "LIVE",
+        "statusDescription": "49'",
+        "minute": "49",
+        "startTimestamp": 1796049411,
         "date": "2026-11-30",
         "homeCode": "BEL",
         "awayCode": "KSA",
@@ -3987,7 +3987,7 @@
         "sourceUrl": "https://www.livescore.com/"
       },
       "scheduleOnly": false,
-      "archivedAt": "2026-11-27T23:08:22.121Z"
+      "archivedAt": "2026-11-30T14:36:55.183Z"
     },
     {
       "id": "2026-11-30:IRL:CIV",
@@ -3997,15 +3997,15 @@
         "id": "national:IRL:u17",
         "code": "IRL",
         "name": "Ireland U17",
-        "score": null
+        "score": 0
       },
       "away": {
         "id": "national:CIV:u17",
         "code": "CIV",
         "name": "Ivory Coast",
-        "score": null
+        "score": 0
       },
-      "status": "SCHEDULED",
+      "status": "LIVE",
       "kickoff": null,
       "source": "existing_u17_aggregator",
       "sourceType": "unofficial_public_endpoint",
@@ -4014,12 +4014,12 @@
         "id": "1923246",
         "home": "Ireland U17",
         "away": "Ivory Coast",
-        "homeScore": null,
-        "awayScore": null,
-        "status": "SCHEDULED",
-        "statusDescription": "NS",
-        "minute": null,
-        "startTimestamp": null,
+        "homeScore": 0,
+        "awayScore": 0,
+        "status": "LIVE",
+        "statusDescription": "6'",
+        "minute": "6",
+        "startTimestamp": 1796049356,
         "date": "2026-11-30",
         "homeCode": "IRL",
         "awayCode": "CIV",
@@ -4030,7 +4030,7 @@
         "sourceUrl": "https://www.livescore.com/"
       },
       "scheduleOnly": false,
-      "archivedAt": "2026-11-27T23:08:22.121Z"
+      "archivedAt": "2026-11-30T14:36:55.183Z"
     },
     {
       "id": "2026-11-30:MEX:ARG",
@@ -4590,6 +4590,92 @@
       },
       "scheduleOnly": false,
       "archivedAt": "2026-11-27T23:08:22.121Z"
+    },
+    {
+      "id": "2026-12-01:KOR:BEL",
+      "competitionId": "fifa-u17-world-cup-2026",
+      "date": "2026-12-01",
+      "home": {
+        "id": "national:KOR:u17",
+        "code": "KOR",
+        "name": "South Korea W",
+        "score": null
+      },
+      "away": {
+        "id": "national:BEL:u17",
+        "code": "BEL",
+        "name": "Belgium Women",
+        "score": null
+      },
+      "status": "SCHEDULED",
+      "kickoff": null,
+      "source": "existing_u17_aggregator",
+      "sourceType": "unofficial_public_endpoint",
+      "verifiedAt": null,
+      "raw": {
+        "id": "1923933",
+        "home": "South Korea W",
+        "away": "Belgium Women",
+        "homeScore": null,
+        "awayScore": null,
+        "status": "SCHEDULED",
+        "statusDescription": "NS",
+        "minute": null,
+        "startTimestamp": null,
+        "date": "2026-12-01",
+        "homeCode": "KOR",
+        "awayCode": "BEL",
+        "matchKey": "2026-12-01:KOR:BEL",
+        "homeTeamId": "national:KOR:u17",
+        "awayTeamId": "national:BEL:u17",
+        "competitionId": "fifa-u17-world-cup-2026",
+        "sourceUrl": "https://www.livescore.com/"
+      },
+      "scheduleOnly": false,
+      "archivedAt": "2026-11-30T14:36:55.183Z"
+    },
+    {
+      "id": "2026-12-01:CIV:SEN",
+      "competitionId": "fifa-u17-world-cup-2026",
+      "date": "2026-12-01",
+      "home": {
+        "id": "national:CIV:u17",
+        "code": "CIV",
+        "name": "Ivory Coast Women",
+        "score": null
+      },
+      "away": {
+        "id": "national:SEN:u17",
+        "code": "SEN",
+        "name": "Senegal W",
+        "score": null
+      },
+      "status": "SCHEDULED",
+      "kickoff": null,
+      "source": "existing_u17_aggregator",
+      "sourceType": "unofficial_public_endpoint",
+      "verifiedAt": null,
+      "raw": {
+        "id": "1923938",
+        "home": "Ivory Coast Women",
+        "away": "Senegal W",
+        "homeScore": null,
+        "awayScore": null,
+        "status": "SCHEDULED",
+        "statusDescription": "NS",
+        "minute": null,
+        "startTimestamp": null,
+        "date": "2026-12-01",
+        "homeCode": "CIV",
+        "awayCode": "SEN",
+        "matchKey": "2026-12-01:CIV:SEN",
+        "homeTeamId": "national:CIV:u17",
+        "awayTeamId": "national:SEN:u17",
+        "competitionId": "fifa-u17-world-cup-2026",
+        "sourceUrl": "https://www.livescore.com/"
+      },
+      "scheduleOnly": false,
+      "archivedAt": "2026-11-30T14:36:55.183Z"
     },
     {
       "id": "2026-12-02:AUS:COL",
