@@ -354,6 +354,98 @@
       "status": "FT",
       "sourceUrl": "https://www.fifa.com/en/tournaments/mens/u17worldcup/qatar-2026/articles/every-player-of-the-match-doha",
       "sourceType": "official_fifa_article"
+    },
+    {
+      "matchKey": "2026-11-30:CRO:URU",
+      "date": "2026-11-30",
+      "homeCode": "CRO",
+      "awayCode": "URU",
+      "homeScore": 2,
+      "awayScore": 2,
+      "status": "FT",
+      "homePenalties": 6,
+      "awayPenalties": 5,
+      "sourceUrl": "https://www.fifa.com/en/articles/round-of-32-day-one-round-up-doha",
+      "sourceType": "official_fifa_article"
+    },
+    {
+      "matchKey": "2026-11-30:ITA:TJK",
+      "date": "2026-11-30",
+      "homeCode": "ITA",
+      "awayCode": "TJK",
+      "homeScore": 3,
+      "awayScore": 0,
+      "status": "FT",
+      "sourceUrl": "https://www.fifa.com/en/articles/round-of-32-day-one-round-up-doha",
+      "sourceType": "official_fifa_article"
+    },
+    {
+      "matchKey": "2026-11-30:BRA:MOZ",
+      "date": "2026-11-30",
+      "homeCode": "BRA",
+      "awayCode": "MOZ",
+      "homeScore": 5,
+      "awayScore": 0,
+      "status": "FT",
+      "sourceUrl": "https://www.fifa.com/en/articles/round-of-32-day-one-round-up-doha",
+      "sourceType": "official_fifa_article"
+    },
+    {
+      "matchKey": "2026-11-30:BEL:KSA",
+      "date": "2026-11-30",
+      "homeCode": "BEL",
+      "awayCode": "KSA",
+      "homeScore": 2,
+      "awayScore": 0,
+      "status": "FT",
+      "sourceUrl": "https://www.fifa.com/en/articles/round-of-32-day-one-round-up-doha",
+      "sourceType": "official_fifa_article"
+    },
+    {
+      "matchKey": "2026-11-30:IRL:CIV",
+      "date": "2026-11-30",
+      "homeCode": "IRL",
+      "awayCode": "CIV",
+      "homeScore": 0,
+      "awayScore": 0,
+      "status": "FT",
+      "homePenalties": 4,
+      "awayPenalties": 2,
+      "sourceUrl": "https://www.fifa.com/en/articles/round-of-32-day-one-round-up-doha",
+      "sourceType": "official_fifa_article"
+    },
+    {
+      "matchKey": "2026-11-30:MEX:ARG",
+      "date": "2026-11-30",
+      "homeCode": "MEX",
+      "awayCode": "ARG",
+      "homeScore": 1,
+      "awayScore": 4,
+      "status": "FT",
+      "sourceUrl": "https://www.fifa.com/en/articles/round-of-32-day-one-round-up-doha",
+      "sourceType": "official_fifa_article"
+    },
+    {
+      "matchKey": "2026-11-30:CHI:MAR",
+      "date": "2026-11-30",
+      "homeCode": "CHI",
+      "awayCode": "MAR",
+      "homeScore": 1,
+      "awayScore": 4,
+      "status": "FT",
+      "sourceUrl": "https://www.fifa.com/en/articles/round-of-32-day-one-round-up-doha",
+      "sourceType": "official_fifa_article"
+    },
+    {
+      "matchKey": "2026-11-30:ESP:UZB",
+      "date": "2026-11-30",
+      "homeCode": "ESP",
+      "awayCode": "UZB",
+      "homeScore": 4,
+      "awayScore": 1,
+      "status": "FT",
+      "sourceUrl": "https://www.fifa.com/en/articles/round-of-32-day-one-round-up-doha",
+      "sourceType": "official_fifa_article"
     }
   ]
 }
