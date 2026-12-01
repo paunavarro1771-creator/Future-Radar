@@ -31,7 +31,7 @@ function normalize(f){
  const status=hasOfficialScore||v?'FT':(a?.status||'SCHEDULED');
  return {id,matchKey:id,competitionId:'fifa-u17-world-cup-2026',
   date:f.date,matchNumber:f.number,stage:f.stage,group:f.group||null,
-  homeCode:f.home,awayCode:f.away,
+  homeCode:f.home,awayCode:f.away,homePenalties:v?.homePenalties??null,awayPenalties:v?.awayPenalties??null,
   homeScore:hasOfficialScore?o.homeScore:v?v.homeScore:hasArchivedScore?a.home.score:null,
   awayScore:hasOfficialScore?o.awayScore:v?v.awayScore:hasArchivedScore?a.away.score:null,
   status:status==='SCHEDULED'?'SCHEDULED':status,
@@ -46,7 +46,7 @@ function normalize(f){
   eventSource:verifiedEvents.has(id)?fifaEvents.source:null,
   officialReportUrl:o?.sourceUrl||null,
   pdfExtraction:{available:!!pdf,statisticsVerified:!!pdf?.statisticsVerified,goalEventsVerified:!!pdf?.goalEventsVerified,lineupsVerified:!!pdf?.lineupsVerified},
-  event:{homeScore:hasOfficialScore?o.homeScore:v?v.homeScore:hasArchivedScore?a.home.score:null,
+  event:{homePenalties:v?.homePenalties??null,awayPenalties:v?.awayPenalties??null,homeScore:hasOfficialScore?o.homeScore:v?v.homeScore:hasArchivedScore?a.home.score:null,
     awayScore:hasOfficialScore?o.awayScore:v?v.awayScore:hasArchivedScore?a.away.score:null,
     status,statusDescription:status==='FT'?'Finalizado':status},
   updatedAt:a?.archivedAt||null};
