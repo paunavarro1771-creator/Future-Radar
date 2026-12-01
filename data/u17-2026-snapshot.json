@@ -1,7 +1,7 @@
 {
   "competitionId": "fifa-u17-world-cup-2026",
   "schemaVersion": 1,
-  "archivedAt": "2026-12-01T18:11:11.595Z",
+  "archivedAt": "2026-12-01T20:17:29.410Z",
   "source": "Existing Future Radar provider aggregator",
   "realtime": false,
   "partial": true,
@@ -5020,6 +5020,178 @@
       },
       "scheduleOnly": false,
       "archivedAt": "2026-11-22T23:53:01.153Z"
+    },
+    {
+      "id": "2026-12-04:MLI:VEN",
+      "competitionId": "fifa-u17-world-cup-2026",
+      "date": "2026-12-04",
+      "home": {
+        "id": "national:MLI:u17",
+        "code": "MLI",
+        "name": "Mali U17",
+        "score": null
+      },
+      "away": {
+        "id": "national:VEN:u17",
+        "code": "VEN",
+        "name": "Venezuela U17",
+        "score": null
+      },
+      "status": "SCHEDULED",
+      "kickoff": null,
+      "source": "existing_u17_aggregator",
+      "sourceType": "unofficial_public_endpoint",
+      "verifiedAt": null,
+      "raw": {
+        "id": "1924351",
+        "home": "Mali U17",
+        "away": "Venezuela U17",
+        "homeScore": null,
+        "awayScore": null,
+        "status": "SCHEDULED",
+        "statusDescription": "NS",
+        "minute": null,
+        "startTimestamp": null,
+        "date": "2026-12-04",
+        "homeCode": "MLI",
+        "awayCode": "VEN",
+        "matchKey": "2026-12-04:MLI:VEN",
+        "homeTeamId": "national:MLI:u17",
+        "awayTeamId": "national:VEN:u17",
+        "competitionId": "fifa-u17-world-cup-2026",
+        "sourceUrl": "https://www.livescore.com/"
+      },
+      "scheduleOnly": false,
+      "archivedAt": "2026-12-01T20:17:29.410Z"
+    },
+    {
+      "id": "2026-12-04:GRE:SEN",
+      "competitionId": "fifa-u17-world-cup-2026",
+      "date": "2026-12-04",
+      "home": {
+        "id": "national:GRE:u17",
+        "code": "GRE",
+        "name": "Greece U17",
+        "score": null
+      },
+      "away": {
+        "id": "national:SEN:u17",
+        "code": "SEN",
+        "name": "Senegal U17",
+        "score": null
+      },
+      "status": "SCHEDULED",
+      "kickoff": null,
+      "source": "existing_u17_aggregator",
+      "sourceType": "unofficial_public_endpoint",
+      "verifiedAt": null,
+      "raw": {
+        "id": "1924350",
+        "home": "Greece U17",
+        "away": "Senegal U17",
+        "homeScore": null,
+        "awayScore": null,
+        "status": "SCHEDULED",
+        "statusDescription": "NS",
+        "minute": null,
+        "startTimestamp": null,
+        "date": "2026-12-04",
+        "homeCode": "GRE",
+        "awayCode": "SEN",
+        "matchKey": "2026-12-04:GRE:SEN",
+        "homeTeamId": "national:GRE:u17",
+        "awayTeamId": "national:SEN:u17",
+        "competitionId": "fifa-u17-world-cup-2026",
+        "sourceUrl": "https://www.livescore.com/"
+      },
+      "scheduleOnly": false,
+      "archivedAt": "2026-12-01T20:17:29.410Z"
+    },
+    {
+      "id": "2026-12-04:SRB:FRA",
+      "competitionId": "fifa-u17-world-cup-2026",
+      "date": "2026-12-04",
+      "home": {
+        "id": "national:SRB:u17",
+        "code": "SRB",
+        "name": "Serbia U17",
+        "score": null
+      },
+      "away": {
+        "id": "national:FRA:u17",
+        "code": "FRA",
+        "name": "France U17",
+        "score": null
+      },
+      "status": "SCHEDULED",
+      "kickoff": null,
+      "source": "existing_u17_aggregator",
+      "sourceType": "unofficial_public_endpoint",
+      "verifiedAt": null,
+      "raw": {
+        "id": "1924352",
+        "home": "Serbia U17",
+        "away": "France U17",
+        "homeScore": null,
+        "awayScore": null,
+        "status": "SCHEDULED",
+        "statusDescription": "NS",
+        "minute": null,
+        "startTimestamp": null,
+        "date": "2026-12-04",
+        "homeCode": "SRB",
+        "awayCode": "FRA",
+        "matchKey": "2026-12-04:SRB:FRA",
+        "homeTeamId": "national:SRB:u17",
+        "awayTeamId": "national:FRA:u17",
+        "competitionId": "fifa-u17-world-cup-2026",
+        "sourceUrl": "https://www.livescore.com/"
+      },
+      "scheduleOnly": false,
+      "archivedAt": "2026-12-01T20:17:29.410Z"
+    },
+    {
+      "id": "2026-12-04:JPN:COL",
+      "competitionId": "fifa-u17-world-cup-2026",
+      "date": "2026-12-04",
+      "home": {
+        "id": "national:JPN:u17",
+        "code": "JPN",
+        "name": "Japan U17",
+        "score": null
+      },
+      "away": {
+        "id": "national:COL:u17",
+        "code": "COL",
+        "name": "Colombia U17",
+        "score": null
+      },
+      "status": "SCHEDULED",
+      "kickoff": null,
+      "source": "existing_u17_aggregator",
+      "sourceType": "unofficial_public_endpoint",
+      "verifiedAt": null,
+      "raw": {
+        "id": "1924353",
+        "home": "Japan U17",
+        "away": "Colombia U17",
+        "homeScore": null,
+        "awayScore": null,
+        "status": "SCHEDULED",
+        "statusDescription": "NS",
+        "minute": null,
+        "startTimestamp": null,
+        "date": "2026-12-04",
+        "homeCode": "JPN",
+        "awayCode": "COL",
+        "matchKey": "2026-12-04:JPN:COL",
+        "homeTeamId": "national:JPN:u17",
+        "awayTeamId": "national:COL:u17",
+        "competitionId": "fifa-u17-world-cup-2026",
+        "sourceUrl": "https://www.livescore.com/"
+      },
+      "scheduleOnly": false,
+      "archivedAt": "2026-12-01T20:17:29.410Z"
     },
     {
       "id": "2026-12-05:JPN:BRA",
