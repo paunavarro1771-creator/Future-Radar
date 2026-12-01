@@ -1,7 +1,7 @@
 {
   "competitionId": "fifa-u17-world-cup-2026",
   "schemaVersion": 1,
-  "archivedAt": "2026-11-30T23:25:49.694Z",
+  "archivedAt": "2026-12-01T15:28:27.137Z",
   "source": "Existing Future Radar provider aggregator",
   "realtime": false,
   "partial": true,
@@ -4212,15 +4212,15 @@
         "id": "national:FRA:u17",
         "code": "FRA",
         "name": "France Women U19",
-        "score": null
+        "score": 1
       },
       "away": {
         "id": "national:CRO:u17",
         "code": "CRO",
         "name": "Croatia U19 W",
-        "score": null
+        "score": 0
       },
-      "status": "SCHEDULED",
+      "status": "FT",
       "kickoff": null,
       "source": "existing_u17_aggregator",
       "sourceType": "unofficial_public_endpoint",
@@ -4229,10 +4229,10 @@
         "id": "1899700",
         "home": "France Women U19",
         "away": "Croatia U19 W",
-        "homeScore": null,
-        "awayScore": null,
-        "status": "SCHEDULED",
-        "statusDescription": "NS",
+        "homeScore": 1,
+        "awayScore": 0,
+        "status": "FT",
+        "statusDescription": "FT",
         "minute": null,
         "startTimestamp": null,
         "date": "2026-12-01",
@@ -4245,7 +4245,7 @@
         "sourceUrl": "https://www.livescore.com/"
       },
       "scheduleOnly": false,
-      "archivedAt": "2026-11-22T23:53:01.153Z"
+      "archivedAt": "2026-12-01T15:28:27.137Z"
     },
     {
       "id": "2026-12-01:AUS:SEN",
@@ -4255,15 +4255,15 @@
         "id": "national:AUS:u17",
         "code": "AUS",
         "name": "Australia U17",
-        "score": null
+        "score": 0
       },
       "away": {
         "id": "national:SEN:u17",
         "code": "SEN",
         "name": "Senegal U17",
-        "score": null
+        "score": 2
       },
-      "status": "SCHEDULED",
+      "status": "FT",
       "kickoff": null,
       "source": "existing_u17_aggregator",
       "sourceType": "unofficial_public_endpoint",
@@ -4272,10 +4272,10 @@
         "id": "1923252",
         "home": "Australia U17",
         "away": "Senegal U17",
-        "homeScore": null,
-        "awayScore": null,
-        "status": "SCHEDULED",
-        "statusDescription": "NS",
+        "homeScore": 0,
+        "awayScore": 2,
+        "status": "FT",
+        "statusDescription": "FT",
         "minute": null,
         "startTimestamp": null,
         "date": "2026-12-01",
@@ -4288,7 +4288,7 @@
         "sourceUrl": "https://www.livescore.com/"
       },
       "scheduleOnly": false,
-      "archivedAt": "2026-11-27T23:08:22.121Z"
+      "archivedAt": "2026-12-01T15:28:27.137Z"
     },
     {
       "id": "2026-12-01:MLI:DOM",
@@ -4298,15 +4298,15 @@
         "id": "national:MLI:u17",
         "code": "MLI",
         "name": "Mali U17",
-        "score": null
+        "score": 4
       },
       "away": {
         "id": "national:DOM:u17",
         "code": "DOM",
         "name": "Dominican Republic U17",
-        "score": null
+        "score": 1
       },
-      "status": "SCHEDULED",
+      "status": "FT",
       "kickoff": null,
       "source": "existing_u17_aggregator",
       "sourceType": "unofficial_public_endpoint",
@@ -4315,10 +4315,10 @@
         "id": "1923255",
         "home": "Mali U17",
         "away": "Dominican Republic U17",
-        "homeScore": null,
-        "awayScore": null,
-        "status": "SCHEDULED",
-        "statusDescription": "NS",
+        "homeScore": 4,
+        "awayScore": 1,
+        "status": "FT",
+        "statusDescription": "FT",
         "minute": null,
         "startTimestamp": null,
         "date": "2026-12-01",
@@ -4331,7 +4331,7 @@
         "sourceUrl": "https://www.livescore.com/"
       },
       "scheduleOnly": false,
-      "archivedAt": "2026-11-27T23:08:22.121Z"
+      "archivedAt": "2026-12-01T15:28:27.137Z"
     },
     {
       "id": "2026-12-01:KOR:JPN",
@@ -4341,15 +4341,15 @@
         "id": "national:KOR:u17",
         "code": "KOR",
         "name": "South Korea U17",
-        "score": null
+        "score": 0
       },
       "away": {
         "id": "national:JPN:u17",
         "code": "JPN",
         "name": "Japan U17",
-        "score": null
+        "score": 3
       },
-      "status": "SCHEDULED",
+      "status": "FT",
       "kickoff": null,
       "source": "existing_u17_aggregator",
       "sourceType": "unofficial_public_endpoint",
@@ -4358,10 +4358,10 @@
         "id": "1923254",
         "home": "South Korea U17",
         "away": "Japan U17",
-        "homeScore": null,
-        "awayScore": null,
-        "status": "SCHEDULED",
-        "statusDescription": "NS",
+        "homeScore": 0,
+        "awayScore": 3,
+        "status": "FT",
+        "statusDescription": "FT",
         "minute": null,
         "startTimestamp": null,
         "date": "2026-12-01",
@@ -4374,7 +4374,7 @@
         "sourceUrl": "https://www.livescore.com/"
       },
       "scheduleOnly": false,
-      "archivedAt": "2026-11-27T23:08:22.121Z"
+      "archivedAt": "2026-12-01T15:28:27.137Z"
     },
     {
       "id": "2026-12-01:SRB:CHN",
@@ -4384,15 +4384,15 @@
         "id": "national:SRB:u17",
         "code": "SRB",
         "name": "Serbia U17",
-        "score": null
+        "score": 4
       },
       "away": {
         "id": "national:CHN:u17",
         "code": "CHN",
         "name": "China U17",
-        "score": null
+        "score": 2
       },
-      "status": "SCHEDULED",
+      "status": "FT",
       "kickoff": null,
       "source": "existing_u17_aggregator",
       "sourceType": "unofficial_public_endpoint",
@@ -4401,10 +4401,10 @@
         "id": "1923257",
         "home": "Serbia U17",
         "away": "China U17",
-        "homeScore": null,
-        "awayScore": null,
-        "status": "SCHEDULED",
-        "statusDescription": "NS",
+        "homeScore": 4,
+        "awayScore": 2,
+        "status": "FT",
+        "statusDescription": "FT",
         "minute": null,
         "startTimestamp": null,
         "date": "2026-12-01",
@@ -4417,7 +4417,7 @@
         "sourceUrl": "https://www.livescore.com/"
       },
       "scheduleOnly": false,
-      "archivedAt": "2026-11-27T23:08:22.121Z"
+      "archivedAt": "2026-12-01T15:28:27.137Z"
     },
     {
       "id": "2026-12-01:GRE:ECU",
@@ -4427,15 +4427,15 @@
         "id": "national:GRE:u17",
         "code": "GRE",
         "name": "Greece U17",
-        "score": null
+        "score": 0
       },
       "away": {
         "id": "national:ECU:u17",
         "code": "ECU",
         "name": "Ecuador U17",
-        "score": null
+        "score": 0
       },
-      "status": "SCHEDULED",
+      "status": "LIVE",
       "kickoff": null,
       "source": "existing_u17_aggregator",
       "sourceType": "unofficial_public_endpoint",
@@ -4444,10 +4444,10 @@
         "id": "1923256",
         "home": "Greece U17",
         "away": "Ecuador U17",
-        "homeScore": null,
-        "awayScore": null,
-        "status": "SCHEDULED",
-        "statusDescription": "NS",
+        "homeScore": 0,
+        "awayScore": 0,
+        "status": "LIVE",
+        "statusDescription": "HT",
         "minute": null,
         "startTimestamp": null,
         "date": "2026-12-01",
@@ -4460,7 +4460,7 @@
         "sourceUrl": "https://www.livescore.com/"
       },
       "scheduleOnly": false,
-      "archivedAt": "2026-11-27T23:08:22.121Z"
+      "archivedAt": "2026-12-01T15:28:27.137Z"
     },
     {
       "id": "2026-12-01:EGY:COL",
@@ -4470,15 +4470,15 @@
         "id": "national:EGY:u17",
         "code": "EGY",
         "name": "Egypt",
-        "score": null
+        "score": 0
       },
       "away": {
         "id": "national:COL:u17",
         "code": "COL",
         "name": "Colombia U17",
-        "score": null
+        "score": 1
       },
-      "status": "SCHEDULED",
+      "status": "LIVE",
       "kickoff": null,
       "source": "existing_u17_aggregator",
       "sourceType": "unofficial_public_endpoint",
@@ -4487,12 +4487,12 @@
         "id": "1923253",
         "home": "Egypt",
         "away": "Colombia U17",
-        "homeScore": null,
-        "awayScore": null,
-        "status": "SCHEDULED",
-        "statusDescription": "NS",
-        "minute": null,
-        "startTimestamp": null,
+        "homeScore": 0,
+        "awayScore": 1,
+        "status": "LIVE",
+        "statusDescription": "28'",
+        "minute": "28",
+        "startTimestamp": 1796138881,
         "date": "2026-12-01",
         "homeCode": "EGY",
         "awayCode": "COL",
@@ -4503,7 +4503,7 @@
         "sourceUrl": "https://www.livescore.com/"
       },
       "scheduleOnly": false,
-      "archivedAt": "2026-11-27T23:08:22.121Z"
+      "archivedAt": "2026-12-01T15:28:27.137Z"
     },
     {
       "id": "2026-12-01:FRA:UGA",
