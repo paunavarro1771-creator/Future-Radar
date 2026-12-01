@@ -1,1807 +1,3157 @@
 {
   "source": "https://www.fifa.com/en/tournaments/mens/u17worldcup/qatar-2026/statistics/player-statistics",
-  "updatedAt": "2026-11-24T13:34:15Z",
-  "coverage": "Partial cloud browser extraction; reported total inconsistent with returned rows; completeness not verified",
+  "updatedAt": "2026-12-01T11:40:00Z",
+  "coverage": "FIFA browser extraction; partial coverage, missing ranks not inferred",
   "players": [
     {
-      "rank": 1,
       "name": "Rafa Cruz",
+      "rank": 1,
       "team": "ESP",
-      "position": "FW",
+      "goals": 6,
+      "assists": 2,
+      "minutes": 192,
+      "position": "FW"
+    },
+    {
+      "name": "Guillermo Trujillano",
+      "rank": 2,
+      "team": "ESP",
+      "goals": 6,
+      "assists": 1,
+      "minutes": 212,
+      "position": "FW"
+    },
+    {
+      "name": "Jona Benkotic",
+      "rank": 3,
+      "team": "CRO",
       "goals": 5,
       "assists": 2,
-      "minutes": 98
+      "minutes": 341,
+      "position": "MF"
     },
     {
-      "rank": 2,
       "name": "Kim Jiwoo",
-      "team": "KOR",
-      "position": "FW",
-      "goals": 4,
-      "assists": 1,
-      "minutes": 119
-    },
-    {
-      "rank": 3,
-      "name": "Guillermo Trujillano",
-      "team": "ESP",
-      "position": "FW",
-      "goals": 4,
-      "assists": 1,
-      "minutes": 119
-    },
-    {
       "rank": 4,
-      "name": "Jona Benkotic",
-      "team": "CRO",
-      "position": "MF",
-      "goals": 3,
-      "assists": 1,
-      "minutes": 192
-    },
-    {
-      "rank": 5,
-      "name": "Roberto Tomas",
-      "team": "ESP",
-      "position": "FW",
-      "goals": 3,
-      "assists": 0,
-      "minutes": 112
-    },
-    {
-      "rank": 6,
-      "name": "Sukhrob Sadirjanov",
-      "team": "UZB",
-      "position": "FW",
-      "goals": 3,
-      "assists": 0,
-      "minutes": 114
-    },
-    {
-      "rank": 7,
-      "name": "Sega Mbodji",
-      "team": "SEN",
-      "position": "FW",
-      "goals": 3,
-      "assists": 0,
-      "minutes": 135
-    },
-    {
-      "rank": 8,
-      "name": "Ziyad Baha",
-      "team": "MAR",
-      "position": "FW",
-      "goals": 3,
-      "assists": 0,
-      "minutes": 189
-    },
-    {
-      "rank": 9,
-      "name": "Alirio Cuna",
-      "team": "MOZ",
-      "position": "FW",
-      "goals": 3,
-      "assists": 0,
-      "minutes": 190
-    },
-    {
-      "rank": 10,
-      "name": "Ibrahima Dione",
-      "team": "SEN",
-      "position": "FW",
-      "goals": 2,
-      "assists": 1,
-      "minutes": 135
-    },
-    {
-      "rank": 11,
-      "name": "Pablo Barreiro",
-      "team": "URU",
-      "position": "MF",
-      "goals": 2,
-      "assists": 1,
-      "minutes": 184
-    },
-    {
-      "rank": 12,
-      "name": "Nguyen Luc",
-      "team": "VIE",
-      "position": "MF",
-      "goals": 2,
-      "assists": 1,
-      "minutes": 189
-    },
-    {
-      "rank": 13,
-      "name": "Tadija Samardzic",
-      "team": "SRB",
-      "position": "FW",
-      "goals": 2,
-      "assists": 0,
-      "minutes": 45
-    },
-    {
-      "rank": 14,
-      "name": "Rami Lougmani",
-      "team": "MAR",
-      "position": "FW",
-      "goals": 2,
-      "assists": 0,
-      "minutes": 61
-    },
-    {
-      "rank": 15,
-      "name": "Loan Merrifield",
-      "team": "FRA",
-      "position": "FW",
-      "goals": 2,
-      "assists": 0,
-      "minutes": 64
-    },
-    {
-      "rank": 16,
-      "name": "Faraji Kayanda",
-      "team": "TAN",
-      "position": "FW",
-      "goals": 2,
-      "assists": 0,
-      "minutes": 91
-    },
-    {
-      "rank": 17,
-      "name": "Federico Croci",
-      "team": "ITA",
-      "position": "FW",
-      "goals": 2,
-      "assists": 0,
-      "minutes": 110
-    },
-    {
-      "rank": 18,
-      "name": "Jorge Dominguez Lituba",
-      "team": "ESP",
-      "position": "DF",
-      "goals": 2,
-      "assists": 0,
-      "minutes": 116
-    },
-    {
-      "rank": 19,
-      "name": "Owen Emeka",
-      "team": "ESP",
-      "position": "FW",
-      "goals": 2,
-      "assists": 0,
-      "minutes": 118
-    },
-    {
-      "rank": 20,
-      "name": "Yojanny Gonzalez",
-      "team": "CUB",
-      "position": "FW",
-      "goals": 2,
-      "assists": 0,
-      "minutes": 135
-    },
-    {
-      "rank": 21,
-      "name": "Asadbek Makhtumov",
-      "team": "TJK",
-      "position": "FW",
-      "goals": 2,
-      "assists": 0,
-      "minutes": 137
-    },
-    {
-      "rank": 22,
-      "name": "Zhao Songyuan",
-      "team": "CHN",
-      "position": "FW",
-      "goals": 2,
-      "assists": 0,
-      "minutes": 140
-    },
-    {
-      "rank": 23,
-      "name": "Kelvin Brown",
-      "team": "JAM",
-      "position": "FW",
-      "goals": 2,
-      "assists": 0,
-      "minutes": 172
-    },
-    {
-      "rank": 24,
-      "name": "Faris Bushaqraa",
-      "team": "KSA",
-      "position": "FW",
-      "goals": 2,
-      "assists": 0,
-      "minutes": 176
-    },
-    {
-      "rank": 25,
-      "name": "Halidou Maiga",
-      "team": "MLI",
-      "position": "MF",
-      "goals": 2,
-      "assists": 0,
-      "minutes": 191
-    },
-    {
-      "rank": 26,
-      "name": "Ahn Sunhyun",
       "team": "KOR",
-      "position": "MF",
-      "goals": 1,
-      "assists": 3,
-      "minutes": 119
+      "goals": 4,
+      "assists": 1,
+      "minutes": 151,
+      "position": "FW"
     },
     {
-      "rank": 27,
-      "name": "Ismail El Aoud",
-      "team": "MAR",
-      "position": "FW",
-      "goals": 1,
-      "assists": 2,
-      "minutes": 138
-    },
-    {
-      "rank": 28,
-      "name": "Sidy Barhama Ndiaye",
-      "team": "SEN",
-      "position": "FW",
-      "goals": 1,
-      "assists": 2,
-      "minutes": 152
-    },
-    {
-      "rank": 29,
-      "name": "Marco Company",
-      "team": "ESP",
-      "position": "MF",
-      "goals": 1,
-      "assists": 2,
-      "minutes": 158
-    },
-    {
-      "rank": 30,
-      "name": "Ahmed Safwat",
-      "team": "EGY",
-      "position": "FW",
-      "goals": 1,
-      "assists": 2,
-      "minutes": 178
-    },
-    {
-      "rank": 31,
       "name": "Ebrima Tunkara",
+      "rank": 5,
       "team": "ESP",
-      "position": "MF",
-      "goals": 1,
+      "goals": 4,
       "assists": 1,
-      "minutes": 78
+      "minutes": 221,
+      "position": "MF"
     },
     {
-      "rank": 32,
-      "name": "Bikhishti Radzhabzod",
-      "team": "TJK",
-      "position": "FW",
-      "goals": 1,
-      "assists": 1,
-      "minutes": 103
-    },
-    {
-      "rank": 32,
-      "name": "Komiljon Sharipov",
-      "team": "TJK",
-      "position": "MF",
-      "goals": 1,
-      "assists": 1,
-      "minutes": 103
-    },
-    {
-      "rank": 34,
-      "name": "Konstantinos Souvlatzis",
-      "team": "GRE",
-      "position": "FW",
-      "goals": 1,
-      "assists": 1,
-      "minutes": 118
-    },
-    {
-      "rank": 35,
-      "name": "Francesco Gasparello",
-      "team": "ITA",
-      "position": "MF",
-      "goals": 1,
-      "assists": 1,
-      "minutes": 131
-    },
-    {
-      "rank": 36,
-      "name": "Kiyan Achahbar",
-      "team": "BEL",
-      "position": "FW",
-      "goals": 1,
-      "assists": 1,
-      "minutes": 172
-    },
-    {
-      "rank": 37,
-      "name": "El Hadji Sow",
-      "team": "SEN",
-      "position": "MF",
-      "goals": 1,
-      "assists": 1,
-      "minutes": 184
-    },
-    {
-      "rank": 38,
-      "name": "Konstantinos Karangelis",
-      "team": "GRE",
-      "position": "DF",
-      "goals": 1,
-      "assists": 1,
-      "minutes": 196
-    },
-    {
-      "rank": 39,
-      "name": "Ibrahim Rabbaj",
-      "team": "MAR",
-      "position": "FW",
-      "goals": 1,
-      "assists": 1,
-      "minutes": 204
-    },
-    {
-      "rank": 40,
-      "name": "Samuel Martinez",
-      "team": "COL",
-      "position": "MF",
-      "goals": 1,
+      "name": "Sukhrob Sadirjanov",
+      "rank": 6,
+      "team": "UZB",
+      "goals": 4,
       "assists": 0,
-      "minutes": 24
+      "minutes": 268,
+      "position": "FW"
     },
     {
-      "rank": 41,
-      "name": "Jonathan Guerrero",
-      "team": "CHI",
-      "position": "FW",
-      "goals": 1,
-      "assists": 0,
-      "minutes": 34
-    },
-    {
-      "rank": 42,
-      "name": "Sarafianos Papasarafianos",
-      "team": "GRE",
-      "position": "MF",
-      "goals": 1,
-      "assists": 0,
-      "minutes": 37
-    },
-    {
-      "rank": 43,
-      "name": "Abdoulaye Ndiaye",
-      "team": "QAT",
-      "position": "FW",
-      "goals": 1,
-      "assists": 0,
-      "minutes": 40
-    },
-    {
-      "rank": 44,
-      "name": "Yeremaiah Ramos",
-      "team": "ESP",
-      "position": "FW",
-      "goals": 1,
-      "assists": 0,
-      "minutes": 46
-    },
-    {
-      "rank": 45,
-      "name": "Mubai",
-      "team": "MOZ",
-      "position": "MF",
-      "goals": 1,
-      "assists": 0,
-      "minutes": 46
-    },
-    {
-      "rank": 46,
-      "name": "Macenat Prophete",
-      "team": "HAI",
-      "position": "FW",
-      "goals": 1,
-      "assists": 0,
-      "minutes": 53
-    },
-    {
-      "rank": 47,
-      "name": "Khaled Mokhtar",
-      "team": "EGY",
-      "position": "FW",
-      "goals": 1,
-      "assists": 0,
-      "minutes": 55
-    },
-    {
-      "rank": 48,
-      "name": "Adan Sanchez",
-      "team": "MEX",
-      "position": "FW",
-      "goals": 1,
-      "assists": 0,
-      "minutes": 56
-    },
-    {
-      "rank": 49,
-      "name": "Rodrigo Catalan",
-      "team": "CHI",
-      "position": "MF",
-      "goals": 1,
-      "assists": 0,
-      "minutes": 62
-    },
-    {
-      "rank": 50,
-      "name": "Duy Khang",
-      "team": "VIE",
-      "position": "MF",
-      "goals": 1,
-      "assists": 0,
-      "minutes": 70
-    },
-    {
-      "rank": 51,
-      "name": "Rodrigo Jr",
-      "team": "BRA",
-      "position": "FW",
-      "goals": 1,
-      "assists": 0,
-      "minutes": 74
-    },
-    {
-      "rank": 52,
-      "name": "Simon Escobar",
-      "team": "ARG",
-      "position": "DF",
-      "goals": 1,
-      "assists": 0,
-      "minutes": 76
-    },
-    {
-      "rank": 53,
-      "name": "Ibrahima Konte",
-      "team": "SEN",
-      "position": "MF",
-      "goals": 1,
-      "assists": 0,
-      "minutes": 76
-    },
-    {
-      "rank": 54,
-      "name": "Ziad Souidi",
-      "team": "EGY",
-      "position": "FW",
-      "goals": 1,
-      "assists": 0,
-      "minutes": 78
-    },
-    {
-      "rank": 55,
-      "name": "Nicolas Rodriguez",
-      "team": "URU",
-      "position": "MF",
-      "goals": 1,
-      "assists": 0,
-      "minutes": 79
-    },
-    {
-      "rank": 56,
-      "name": "Facundo Rodriguez",
-      "team": "URU",
-      "position": "MF",
-      "goals": 1,
-      "assists": 0,
-      "minutes": 79
-    },
-    {
-      "rank": 57,
-      "name": "Thomas Corigliano",
-      "team": "ITA",
-      "position": "MF",
-      "goals": 1,
-      "assists": 0,
-      "minutes": 81
-    },
-    {
-      "rank": 58,
-      "name": "Jorshuad Pilarte",
-      "team": "CRC",
-      "position": "MF",
-      "goals": 1,
-      "assists": 0,
-      "minutes": 81
-    },
-    {
-      "rank": 59,
-      "name": "John Woldegiorgis",
-      "team": "NZL",
-      "position": "FW",
-      "goals": 1,
-      "assists": 0,
-      "minutes": 81
-    },
-    {
-      "rank": 60,
-      "name": "Amaro Perez",
-      "team": "CHI",
-      "position": "FW",
-      "goals": 1,
-      "assists": 0,
-      "minutes": 82
-    },
-    {
-      "rank": 61,
-      "name": "Kakeru Saito",
-      "team": "JPN",
-      "position": "FW",
-      "goals": 1,
-      "assists": 0,
-      "minutes": 83
-    },
-    {
-      "rank": 62,
-      "name": "Mark Djokaj",
-      "team": "MNE",
-      "position": "MF",
-      "goals": 1,
-      "assists": 0,
-      "minutes": 84
-    },
-    {
-      "rank": 63,
-      "name": "Kim Jiho",
-      "team": "KOR",
-      "position": "MF",
-      "goals": 1,
-      "assists": 0,
-      "minutes": 93
-    },
-    {
-      "rank": 64,
-      "name": "Jefrey Urbina",
-      "team": "CRC",
-      "position": "FW",
-      "goals": 1,
-      "assists": 0,
-      "minutes": 95
-    },
-    {
-      "rank": 65,
-      "name": "Santiago Sanchez",
-      "team": "VEN",
-      "position": "FW",
-      "goals": 1,
-      "assists": 0,
-      "minutes": 95
-    },
-    {
-      "rank": 66,
-      "name": "Park Jooho",
-      "team": "KOR",
-      "position": "MF",
-      "goals": 1,
-      "assists": 0,
-      "minutes": 95
-    },
-    {
-      "rank": 67,
-      "name": "Jordi Pesquer",
-      "team": "ESP",
-      "position": "DF",
-      "goals": 1,
-      "assists": 0,
-      "minutes": 96
-    },
-    {
-      "rank": 68,
-      "name": "Aviel Hentcho",
-      "team": "CMR",
-      "position": "MF",
-      "goals": 1,
-      "assists": 0,
-      "minutes": 96
-    },
-    {
-      "rank": 68,
-      "name": "Roman Lozada",
-      "team": "VEN",
-      "position": "MF",
-      "goals": 1,
-      "assists": 0,
-      "minutes": 96
-    },
-    {
-      "rank": 70,
       "name": "Yacine Abed",
+      "rank": 7,
       "team": "ALG",
-      "position": "FW",
-      "goals": 1,
+      "goals": 4,
       "assists": 0,
-      "minutes": 97
+      "minutes": 277,
+      "position": "FW"
     },
     {
-      "rank": 70,
-      "name": "Lucas Lopez",
-      "team": "CHI",
-      "position": "DF",
-      "goals": 1,
-      "assists": 0,
-      "minutes": 97
-    },
-    {
-      "rank": 70,
-      "name": "Ilyes Mekkaoui",
-      "team": "ALG",
-      "position": "DF",
-      "goals": 1,
-      "assists": 0,
-      "minutes": 97
-    },
-    {
-      "rank": 73,
-      "name": "Eduardo Conceicao",
-      "team": "BRA",
-      "position": "MF",
-      "goals": 1,
-      "assists": 0,
-      "minutes": 97
-    },
-    {
-      "rank": 73,
-      "name": "Ryan Sheridan",
-      "team": "IRL",
-      "position": "MF",
-      "goals": 1,
-      "assists": 0,
-      "minutes": 97
-    },
-    {
-      "rank": 75,
-      "name": "Kamil Castillo",
-      "team": "DOM",
-      "position": "FW",
-      "goals": 1,
-      "assists": 0,
-      "minutes": 99
-    },
-    {
-      "rank": 76,
-      "name": "Miguel Agamez",
-      "team": "COL",
-      "position": "MF",
-      "goals": 1,
-      "assists": 0,
-      "minutes": 100
-    },
-    {
-      "rank": 77,
-      "name": "Muhammad Khakimov",
-      "team": "UZB",
-      "position": "DF",
-      "goals": 1,
-      "assists": 0,
-      "minutes": 106
-    },
-    {
-      "rank": 78,
-      "name": "Akhrorbek Ravshanbekov",
-      "team": "UZB",
-      "position": "MF",
-      "goals": 1,
-      "assists": 0,
-      "minutes": 108
-    },
-    {
-      "rank": 79,
-      "name": "Abass Diarrassouba",
-      "team": "CIV",
-      "position": "FW",
-      "goals": 1,
-      "assists": 0,
-      "minutes": 113
-    },
-    {
-      "rank": 80,
-      "name": "Francesco Olivieri",
-      "team": "ITA",
-      "position": "MF",
-      "goals": 1,
-      "assists": 0,
-      "minutes": 114
-    },
-    {
-      "rank": 81,
-      "name": "Laziz Abduraimov",
-      "team": "UZB",
-      "position": "FW",
-      "goals": 1,
-      "assists": 0,
-      "minutes": 115
-    },
-    {
-      "rank": 82,
-      "name": "Mouhamed Faye",
-      "team": "SEN",
-      "position": "MF",
-      "goals": 1,
-      "assists": 0,
-      "minutes": 118
-    },
-    {
-      "rank": 83,
-      "name": "Imran Talai",
-      "team": "MAR",
-      "position": "MF",
-      "goals": 1,
-      "assists": 0,
-      "minutes": 119
-    },
-    {
-      "rank": 84,
-      "name": "Gioele Giammattei",
-      "team": "ITA",
-      "position": "MF",
-      "goals": 1,
-      "assists": 0,
-      "minutes": 124
-    },
-    {
-      "rank": 85,
-      "name": "Maurice Biaye",
-      "team": "SEN",
-      "position": "MF",
-      "goals": 1,
-      "assists": 0,
-      "minutes": 125
-    },
-    {
-      "rank": 86,
-      "name": "Hubert Yao",
-      "team": "CIV",
-      "position": "FW",
-      "goals": 1,
-      "assists": 0,
-      "minutes": 129
-    },
-    {
-      "rank": 87,
-      "name": "Jack Clegg",
-      "team": "NZL",
-      "position": "FW",
-      "goals": 1,
-      "assists": 0,
-      "minutes": 141
-    },
-    {
-      "rank": 88,
-      "name": "Dai Nhan",
-      "team": "VIE",
-      "position": "FW",
-      "goals": 1,
-      "assists": 0,
-      "minutes": 141
-    },
-    {
-      "rank": 89,
-      "name": "Marvenly Exilas",
-      "team": "HAI",
-      "position": "FW",
-      "goals": 1,
-      "assists": 0,
-      "minutes": 144
-    },
-    {
-      "rank": 90,
-      "name": "Diego Perillo",
-      "team": "ITA",
-      "position": "FW",
-      "goals": 1,
-      "assists": 0,
-      "minutes": 145
-    },
-    {
-      "rank": 91,
-      "name": "Noha Tiehi",
-      "team": "FRA",
-      "position": "FW",
-      "goals": 1,
-      "assists": 0,
-      "minutes": 146
-    },
-    {
-      "rank": 92,
-      "name": "Matheo Machuca",
-      "team": "ARG",
-      "position": "MF",
-      "goals": 1,
-      "assists": 0,
-      "minutes": 147
-    },
-    {
-      "rank": 93,
-      "name": "Djigui Koita",
-      "team": "MLI",
-      "position": "FW",
-      "goals": 1,
-      "assists": 0,
-      "minutes": 148
-    },
-    {
-      "rank": 94,
-      "name": "Sy Bach",
-      "team": "VIE",
-      "position": "FW",
-      "goals": 1,
-      "assists": 0,
-      "minutes": 149
-    },
-    {
-      "rank": 95,
-      "name": "Niels Filippo",
-      "team": "BEL",
-      "position": "FW",
-      "goals": 1,
-      "assists": 0,
-      "minutes": 155
-    },
-    {
-      "rank": 96,
-      "name": "Luka Bartolovic",
-      "team": "CRO",
-      "position": "FW",
-      "goals": 1,
-      "assists": 0,
-      "minutes": 158
-    },
-    {
-      "rank": 97,
-      "name": "Jhon Guerrero",
-      "team": "ECU",
-      "position": "FW",
-      "goals": 1,
-      "assists": 0,
-      "minutes": 159
-    },
-    {
-      "rank": 98,
-      "name": "Khenzane",
-      "team": "MOZ",
-      "position": "MF",
-      "goals": 1,
-      "assists": 0,
-      "minutes": 161
-    },
-    {
-      "rank": 99,
-      "name": "Yankarlos Iglesias",
-      "team": "CUB",
-      "position": "FW",
-      "goals": 1,
-      "assists": 0,
-      "minutes": 165
-    },
-    {
-      "rank": 100,
-      "name": "Anthony Philips",
-      "team": "BEL",
-      "position": "FW",
-      "goals": 1,
-      "assists": 0,
-      "minutes": 166
-    },
-    {
-      "rank": 101,
-      "name": "Jakov Dedic",
-      "team": "CRO",
-      "position": "FW",
-      "goals": 1,
-      "assists": 0,
-      "minutes": 166
-    },
-    {
-      "rank": 102,
-      "name": "Han Seungmin",
-      "team": "KOR",
-      "position": "MF",
-      "goals": 1,
-      "assists": 0,
-      "minutes": 168
-    },
-    {
-      "rank": 103,
-      "name": "Harafat Diabate",
-      "team": "CIV",
-      "position": "FW",
-      "goals": 1,
-      "assists": 0,
-      "minutes": 169
-    },
-    {
-      "rank": 104,
-      "name": "Parviz Bobonazarov",
-      "team": "TJK",
-      "position": "MF",
-      "goals": 1,
-      "assists": 0,
-      "minutes": 171
-    },
-    {
-      "rank": 105,
-      "name": "Tinus Moorthamer",
-      "team": "BEL",
-      "position": "DF",
-      "goals": 1,
-      "assists": 0,
-      "minutes": 171
-    },
-    {
-      "rank": 106,
-      "name": "Yaya Niang",
-      "team": "MLI",
-      "position": "FW",
-      "goals": 1,
-      "assists": 0,
-      "minutes": 182
-    },
-    {
-      "rank": 107,
-      "name": "Georgios Siozios",
-      "team": "GRE",
-      "position": "DF",
-      "goals": 1,
-      "assists": 0,
-      "minutes": 185
-    },
-    {
-      "rank": 108,
-      "name": "Shaman Alkahtani",
-      "team": "KSA",
-      "position": "MF",
-      "goals": 1,
-      "assists": 0,
-      "minutes": 190
-    },
-    {
-      "rank": 109,
-      "name": "Ethan Dyer",
-      "team": "NZL",
-      "position": "DF",
-      "goals": 1,
-      "assists": 0,
-      "minutes": 191
-    },
-    {
-      "rank": 110,
-      "name": "Makan Sacko",
-      "team": "MLI",
-      "position": "DF",
-      "goals": 1,
-      "assists": 0,
-      "minutes": 191
-    },
-    {
-      "rank": 111,
-      "name": "Lautaro Muniz",
-      "team": "URU",
-      "position": "DF",
-      "goals": 1,
-      "assists": 0,
-      "minutes": 192
-    },
-    {
-      "rank": 111,
-      "name": "Alan Soares De Lima",
-      "team": "URU",
-      "position": "FW",
-      "goals": 1,
-      "assists": 0,
-      "minutes": 192
-    },
-    {
-      "rank": 113,
-      "name": "Amirkhon Erkinov",
-      "team": "UZB",
-      "position": "MF",
-      "goals": 1,
-      "assists": 0,
-      "minutes": 192
-    },
-    {
-      "rank": 114,
-      "name": "Akol Akon",
-      "team": "AUS",
-      "position": "FW",
-      "goals": 1,
-      "assists": 0,
-      "minutes": 194
-    },
-    {
-      "rank": 115,
-      "name": "Taha Nassir",
-      "team": "QAT",
-      "position": "DF",
-      "goals": 1,
-      "assists": 0,
-      "minutes": 197
-    },
-    {
-      "rank": 116,
-      "name": "Estevis Lopez",
-      "team": "PAN",
-      "position": "MF",
-      "goals": 1,
-      "assists": 0,
-      "minutes": 199
-    },
-    {
-      "rank": 117,
-      "name": "Iu Martinez",
-      "team": "ESP",
-      "position": "FW",
-      "goals": 0,
-      "assists": 3,
-      "minutes": 77
-    },
-    {
-      "rank": 118,
-      "name": "Lee Inwoo",
-      "team": "KOR",
-      "position": "MF",
-      "goals": 0,
-      "assists": 3,
-      "minutes": 142
-    },
-    {
-      "rank": 119,
-      "name": "Asilbek Aliev",
-      "team": "UZB",
-      "position": "FW",
-      "goals": 0,
-      "assists": 3,
-      "minutes": 200
-    },
-    {
-      "rank": 120,
-      "name": "Richard Wendel",
-      "team": "BRA",
-      "position": "DF",
-      "goals": 0,
-      "assists": 2,
-      "minutes": 97
-    },
-    {
-      "rank": 121,
-      "name": "Mateo Sobral",
-      "team": "ESP",
-      "position": "MF",
-      "goals": 0,
-      "assists": 2,
-      "minutes": 98
-    },
-    {
-      "rank": 122,
-      "name": "Marcello Fugazzola",
-      "team": "ITA",
-      "position": "FW",
-      "goals": 0,
-      "assists": 2,
-      "minutes": 104
-    },
-    {
-      "rank": 123,
-      "name": "Issiaka Kone",
-      "team": "MLI",
-      "position": "FW",
-      "goals": 0,
-      "assists": 2,
-      "minutes": 167
-    },
-    {
-      "rank": 124,
-      "name": "Mirkomilbek Murodov",
-      "team": "UZB",
-      "position": "MF",
-      "goals": 0,
-      "assists": 2,
-      "minutes": 170
-    },
-    {
-      "rank": 125,
-      "name": "Deiby Borrell",
-      "team": "CUB",
-      "position": "MF",
-      "goals": 0,
-      "assists": 2,
-      "minutes": 183
-    },
-    {
-      "rank": 126,
-      "name": "Mehrubon Odilzoda",
-      "team": "TJK",
-      "position": "MF",
-      "goals": 0,
-      "assists": 2,
-      "minutes": 195
-    },
-    {
-      "rank": 127,
-      "name": "Wael Jolissaint",
-      "team": "MAR",
-      "position": "DF",
-      "goals": 0,
-      "assists": 1,
-      "minutes": 32
-    },
-    {
-      "rank": 128,
-      "name": "Bashiri Kibaila",
-      "team": "TAN",
-      "position": "MF",
-      "goals": 0,
-      "assists": 1,
-      "minutes": 50
-    },
-    {
-      "rank": 129,
-      "name": "Walid Nechab",
-      "team": "ALG",
-      "position": "MF",
-      "goals": 0,
-      "assists": 1,
-      "minutes": 55
-    },
-    {
-      "rank": 130,
-      "name": "Jelani Bradshaw",
-      "team": "JAM",
-      "position": "DF",
-      "goals": 0,
-      "assists": 1,
-      "minutes": 57
-    },
-    {
-      "rank": 131,
-      "name": "Jerome Albis",
-      "team": "SEN",
-      "position": "FW",
-      "goals": 0,
-      "assists": 1,
-      "minutes": 57
-    },
-    {
-      "rank": 132,
-      "name": "Carlos Martinez",
-      "team": "DOM",
-      "position": "MF",
-      "goals": 0,
-      "assists": 1,
-      "minutes": 58
-    },
-    {
-      "rank": 133,
-      "name": "Salia Traore",
-      "team": "CIV",
-      "position": "MF",
-      "goals": 0,
-      "assists": 1,
-      "minutes": 66
-    },
-    {
-      "rank": 134,
-      "name": "Davian Kimbrough",
-      "team": "MEX",
-      "position": "FW",
-      "goals": 0,
-      "assists": 1,
-      "minutes": 70
-    },
-    {
-      "rank": 135,
-      "name": "Razaki Mbegelendi",
-      "team": "TAN",
-      "position": "MF",
-      "goals": 0,
-      "assists": 1,
-      "minutes": 72
-    },
-    {
-      "rank": 136,
-      "name": "Sebastian Melgarejo",
-      "team": "CHI",
-      "position": "MF",
-      "goals": 0,
-      "assists": 1,
-      "minutes": 74
-    },
-    {
-      "rank": 137,
-      "name": "Andy Saavedra",
-      "team": "VEN",
-      "position": "MF",
-      "goals": 0,
-      "assists": 1,
-      "minutes": 75
-    },
-    {
-      "rank": 138,
-      "name": "Andher Gonzalez",
-      "team": "CHI",
-      "position": "MF",
-      "goals": 0,
-      "assists": 1,
-      "minutes": 82
-    },
-    {
-      "rank": 139,
-      "name": "Maki Kitahara",
-      "team": "JPN",
-      "position": "MF",
-      "goals": 0,
-      "assists": 1,
-      "minutes": 83
-    },
-    {
-      "rank": 140,
-      "name": "Aly Traore",
-      "team": "FRA",
-      "position": "FW",
-      "goals": 0,
-      "assists": 1,
-      "minutes": 84
-    },
-    {
-      "rank": 141,
-      "name": "Shaher Roustom",
-      "team": "QAT",
-      "position": "MF",
-      "goals": 0,
-      "assists": 1,
-      "minutes": 87
-    },
-    {
-      "rank": 142,
-      "name": "Matej Strika",
-      "team": "SRB",
-      "position": "DF",
-      "goals": 0,
-      "assists": 1,
-      "minutes": 90
-    },
-    {
-      "rank": 143,
-      "name": "Firmin Thetiot",
-      "team": "FRA",
-      "position": "DF",
-      "goals": 0,
-      "assists": 1,
-      "minutes": 90
-    },
-    {
-      "rank": 144,
-      "name": "Baba Kourouma",
-      "team": "ESP",
-      "position": "DF",
-      "goals": 0,
-      "assists": 1,
-      "minutes": 91
-    },
-    {
-      "rank": 145,
-      "name": "Enmanuel Brito",
-      "team": "VEN",
-      "position": "DF",
-      "goals": 0,
-      "assists": 1,
-      "minutes": 96
-    },
-    {
-      "rank": 146,
-      "name": "Antonio Cannoni",
-      "team": "CHI",
-      "position": "DF",
-      "goals": 0,
-      "assists": 1,
-      "minutes": 97
-    },
-    {
-      "rank": 146,
-      "name": "Ayoub Dahmas",
-      "team": "ALG",
-      "position": "DF",
-      "goals": 0,
-      "assists": 1,
-      "minutes": 97
-    },
-    {
-      "rank": 146,
-      "name": "Vicente Villegas",
-      "team": "CHI",
-      "position": "GK",
-      "goals": 0,
-      "assists": 1,
-      "minutes": 97
-    },
-    {
-      "rank": 149,
       "name": "Cillian Murphy",
+      "rank": 8,
       "team": "IRL",
-      "position": "MF",
-      "goals": 0,
-      "assists": 1,
-      "minutes": 97
+      "goals": 3,
+      "assists": 2,
+      "minutes": 356,
+      "position": "MF"
     },
     {
-      "rank": 150,
-      "name": "Petar Vujovic",
-      "team": "MNE",
-      "position": "MF",
-      "goals": 0,
-      "assists": 1,
-      "minutes": 99
-    },
-    {
-      "rank": 151,
-      "name": "Adrian Mosquera",
-      "team": "COL",
-      "position": "FW",
-      "goals": 0,
-      "assists": 1,
-      "minutes": 100
-    },
-    {
-      "rank": 152,
-      "name": "James Wenceslao",
-      "team": "NZL",
-      "position": "FW",
-      "goals": 0,
-      "assists": 1,
-      "minutes": 101
-    },
-    {
-      "rank": 153,
-      "name": "Al Hassan Kamara",
-      "team": "BEL",
-      "position": "FW",
-      "goals": 0,
-      "assists": 1,
-      "minutes": 104
-    },
-    {
-      "rank": 154,
-      "name": "Nikolaos Chaldezos",
+      "name": "Konstantinos Souvlatzis",
+      "rank": 9,
       "team": "GRE",
-      "position": "DF",
-      "goals": 0,
+      "goals": 3,
       "assists": 1,
-      "minutes": 107
+      "minutes": 210,
+      "position": "FW"
     },
     {
-      "rank": 156,
-      "name": "Zaid Alburi",
-      "team": "KSA",
-      "position": "DF",
-      "goals": 0,
+      "name": "Maki Kitahara",
+      "rank": 10,
+      "team": "JPN",
+      "goals": 3,
       "assists": 1,
-      "minutes": 119
+      "minutes": 230,
+      "position": "MF"
     },
     {
-      "rank": 157,
-      "name": "Seydou Konate",
-      "team": "FRA",
-      "position": "FW",
-      "goals": 0,
-      "assists": 1,
-      "minutes": 121
-    },
-    {
-      "rank": 158,
-      "name": "Jacopo Landi",
-      "team": "ITA",
-      "position": "FW",
-      "goals": 0,
-      "assists": 1,
-      "minutes": 133
-    },
-    {
-      "rank": 159,
-      "name": "Sergi Mayans",
-      "team": "ESP",
-      "position": "DF",
-      "goals": 0,
-      "assists": 1,
-      "minutes": 143
-    },
-    {
-      "rank": 160,
-      "name": "Chauson",
-      "team": "MOZ",
-      "position": "MF",
-      "goals": 0,
-      "assists": 1,
-      "minutes": 143
-    },
-    {
-      "rank": 161,
-      "name": "Holger Quintero",
-      "team": "ECU",
-      "position": "FW",
-      "goals": 0,
-      "assists": 1,
-      "minutes": 150
-    },
-    {
-      "rank": 162,
-      "name": "Thiago Brizuela",
-      "team": "URU",
-      "position": "MF",
-      "goals": 0,
-      "assists": 1,
-      "minutes": 161
-    },
-    {
-      "rank": 163,
-      "name": "Juan Gancheff",
-      "team": "URU",
-      "position": "FW",
-      "goals": 0,
-      "assists": 1,
-      "minutes": 162
-    },
-    {
-      "rank": 164,
-      "name": "Guivens Barjon",
-      "team": "HAI",
-      "position": "DF",
-      "goals": 0,
-      "assists": 1,
-      "minutes": 164
-    },
-    {
-      "rank": 165,
-      "name": "Luka Posavec",
-      "team": "CRO",
-      "position": "DF",
-      "goals": 0,
-      "assists": 1,
-      "minutes": 166
-    },
-    {
-      "rank": 166,
-      "name": "Furqon Rahimzoda",
-      "team": "TJK",
-      "position": "DF",
-      "goals": 0,
-      "assists": 1,
-      "minutes": 168
-    },
-    {
-      "rank": 167,
-      "name": "Minh Thuy",
-      "team": "VIE",
-      "position": "MF",
-      "goals": 0,
-      "assists": 1,
-      "minutes": 169
-    },
-    {
-      "rank": 168,
-      "name": "He Sifan",
+      "name": "Zhao Songyuan",
+      "rank": 11,
       "team": "CHN",
-      "position": "MF",
-      "goals": 0,
+      "goals": 3,
       "assists": 1,
-      "minutes": 169
+      "minutes": 234,
+      "position": "FW"
     },
     {
-      "rank": 169,
-      "name": "Ivan Paunovic",
+      "name": "Owen Mukisa",
+      "rank": 12,
+      "team": "UGA",
+      "goals": 3,
+      "assists": 1,
+      "minutes": 245,
+      "position": "FW"
+    },
+    {
+      "name": "Federico Croci",
+      "rank": 13,
+      "team": "ITA",
+      "goals": 3,
+      "assists": 1,
+      "minutes": 248,
+      "position": "FW"
+    },
+    {
+      "name": "Adan Sanchez",
+      "rank": 14,
+      "team": "MEX",
+      "goals": 3,
+      "assists": 1,
+      "minutes": 249,
+      "position": "FW"
+    },
+    {
+      "name": "Rodrigo Jr",
+      "rank": 15,
+      "team": "BRA",
+      "goals": 3,
+      "assists": 1,
+      "minutes": 322,
+      "position": "FW"
+    },
+    {
+      "name": "Pablo Barreiro",
+      "rank": 16,
+      "team": "URU",
+      "goals": 3,
+      "assists": 1,
+      "minutes": 358,
+      "position": "MF"
+    },
+    {
+      "name": "Alirio Cuna",
+      "rank": 17,
+      "team": "MOZ",
+      "goals": 3,
+      "assists": 1,
+      "minutes": 384,
+      "position": "FW"
+    },
+    {
+      "name": "Lucas Emanuel",
+      "rank": 18,
+      "team": "BRA",
+      "goals": 3,
+      "assists": 0,
+      "minutes": 59,
+      "position": "FW"
+    },
+    {
+      "name": "Rami Lougmani",
+      "rank": 19,
+      "team": "MAR",
+      "goals": 3,
+      "assists": 0,
+      "minutes": 145,
+      "position": "FW"
+    },
+    {
+      "name": "Roberto Tomas",
+      "rank": 20,
+      "team": "ESP",
+      "goals": 3,
+      "assists": 0,
+      "minutes": 156,
+      "position": "FW"
+    },
+    {
+      "name": "Sega Mbodji",
+      "rank": 21,
+      "team": "SEN",
+      "goals": 3,
+      "assists": 0,
+      "minutes": 171,
+      "position": "FW"
+    },
+    {
+      "name": "Kakeru Saito",
+      "rank": 22,
+      "team": "JPN",
+      "goals": 3,
+      "assists": 0,
+      "minutes": 185,
+      "position": "FW"
+    },
+    {
+      "name": "Toni Ruso",
+      "rank": 23,
       "team": "CRO",
-      "position": "DF",
-      "goals": 0,
-      "assists": 1,
-      "minutes": 169
+      "goals": 3,
+      "assists": 0,
+      "minutes": 247,
+      "position": "FW"
     },
     {
-      "rank": 170,
-      "name": "Emmett Shaw",
-      "team": "AUS",
-      "position": "MF",
-      "goals": 0,
-      "assists": 1,
-      "minutes": 171
-    },
-    {
-      "rank": 171,
-      "name": "Mohamed Zinbi",
+      "name": "Ziyad Baha",
+      "rank": 24,
       "team": "MAR",
-      "position": "DF",
-      "goals": 0,
-      "assists": 1,
-      "minutes": 171
+      "goals": 3,
+      "assists": 0,
+      "minutes": 295,
+      "position": "FW"
     },
     {
-      "rank": 172,
-      "name": "Ismail Kamissoko",
-      "team": "MLI",
-      "position": "MF",
-      "goals": 0,
-      "assists": 1,
-      "minutes": 176
+      "name": "Amaro Perez",
+      "rank": 25,
+      "team": "CHI",
+      "goals": 3,
+      "assists": 0,
+      "minutes": 334,
+      "position": "FW"
     },
     {
-      "rank": 173,
-      "name": "Matias Nunez",
-      "team": "NZL",
-      "position": "FW",
-      "goals": 0,
-      "assists": 1,
-      "minutes": 177
-    },
-    {
-      "rank": 174,
-      "name": "Sena Vesty",
-      "team": "NZL",
-      "position": "MF",
-      "goals": 0,
-      "assists": 1,
-      "minutes": 179
-    },
-    {
-      "rank": 175,
-      "name": "Miguel Joseph",
-      "team": "HAI",
-      "position": "MF",
-      "goals": 0,
-      "assists": 1,
-      "minutes": 184
-    },
-    {
-      "rank": 176,
-      "name": "Xander Dierckx",
+      "name": "Jelle Driessen",
+      "rank": 26,
       "team": "BEL",
-      "position": "MF",
-      "goals": 0,
-      "assists": 1,
-      "minutes": 189
+      "goals": 2,
+      "assists": 4,
+      "minutes": 273,
+      "position": "MF"
     },
     {
-      "rank": 176,
-      "name": "Louie Van Gelder",
-      "team": "BEL",
-      "position": "MF",
-      "goals": 0,
-      "assists": 1,
-      "minutes": 189
-    },
-    {
-      "rank": 178,
-      "name": "Allan",
-      "team": "MOZ",
-      "position": "DF",
-      "goals": 0,
-      "assists": 1,
-      "minutes": 190
-    },
-    {
-      "rank": 178,
-      "name": "Joao",
-      "team": "MOZ",
-      "position": "GK",
-      "goals": 0,
-      "assists": 1,
-      "minutes": 190
-    },
-    {
-      "rank": 178,
-      "name": "Diego",
-      "team": "MOZ",
-      "position": "MF",
-      "goals": 0,
-      "assists": 1,
-      "minutes": 190
-    },
-    {
-      "rank": 181,
-      "name": "Emile Sadio",
-      "team": "SEN",
-      "position": "MF",
-      "goals": 0,
-      "assists": 1,
-      "minutes": 191
-    },
-    {
-      "rank": 182,
-      "name": "Lamine Mbengue",
-      "team": "SEN",
-      "position": "DF",
-      "goals": 0,
-      "assists": 1,
-      "minutes": 193
-    },
-    {
-      "rank": 183,
-      "name": "Ahmed Beshir",
-      "team": "EGY",
-      "position": "MF",
-      "goals": 0,
-      "assists": 1,
-      "minutes": 194
-    },
-    {
-      "rank": 184,
-      "name": "Mirjamol Anvarov",
-      "team": "UZB",
-      "position": "DF",
-      "goals": 0,
-      "assists": 1,
-      "minutes": 200
-    },
-    {
-      "rank": 185,
-      "name": "Adam Soudi",
-      "team": "MAR",
-      "position": "DF",
-      "goals": 0,
-      "assists": 1,
-      "minutes": 204
-    },
-    {
-      "rank": 186,
-      "name": "Abdelaziz Mahmoud",
-      "team": "EGY",
-      "position": "GK",
-      "goals": 0,
-      "assists": 0,
-      "minutes": 0
-    },
-    {
-      "rank": 186,
-      "name": "Ramazon Abdulozoda",
-      "team": "TJK",
-      "position": "GK",
-      "goals": 0,
-      "assists": 0,
-      "minutes": 0
-    },
-    {
-      "rank": 186,
-      "name": "Husam Haider",
-      "team": "QAT",
-      "position": "GK",
-      "goals": 0,
-      "assists": 0,
-      "minutes": 0
-    },
-    {
-      "rank": 186,
-      "name": "Giancarlo Aleman",
-      "team": "PAN",
-      "position": "DF",
-      "goals": 0,
-      "assists": 0,
-      "minutes": 0
-    },
-    {
-      "rank": 186,
-      "name": "Zafir Ali",
-      "team": "FIJ",
-      "position": "MF",
-      "goals": 0,
-      "assists": 0,
-      "minutes": 0
-    },
-    {
-      "rank": 186,
-      "name": "Lachlan Allen",
-      "team": "AUS",
-      "position": "GK",
-      "goals": 0,
-      "assists": 0,
-      "minutes": 0
-    },
-    {
-      "rank": 186,
-      "name": "Abdullah Alnakhli",
-      "team": "KSA",
-      "position": "GK",
-      "goals": 0,
-      "assists": 0,
-      "minutes": 0
-    },
-    {
-      "rank": 186,
-      "name": "Naif Alqahtani",
-      "team": "KSA",
-      "position": "DF",
-      "goals": 0,
-      "assists": 0,
-      "minutes": 0
-    },
-    {
-      "rank": 186,
-      "name": "Musaad Alshammari",
-      "team": "KSA",
-      "position": "GK",
-      "goals": 0,
-      "assists": 0,
-      "minutes": 0
-    },
-    {
-      "rank": 186,
-      "name": "Kevin Baez",
-      "team": "ARG",
-      "position": "GK",
-      "goals": 0,
-      "assists": 0,
-      "minutes": 0
-    },
-    {
-      "rank": 186,
-      "name": "Mamadou Bah",
-      "team": "MLI",
-      "position": "DF",
-      "goals": 0,
-      "assists": 0,
-      "minutes": 0
-    },
-    {
-      "rank": 186,
-      "name": "Alexios Bairamidis",
+      "name": "Konstantinos Karangelis",
+      "rank": 28,
       "team": "GRE",
-      "position": "FW",
-      "goals": 0,
-      "assists": 0,
-      "minutes": 0
+      "goals": 2,
+      "assists": 3,
+      "minutes": 222,
+      "position": "DF"
     },
     {
-      "rank": 186,
-      "name": "Roko Banovac",
+      "name": "Kuang Zhaolei",
+      "rank": 29,
+      "team": "CHN",
+      "goals": 2,
+      "assists": 2,
+      "minutes": 196,
+      "position": "MF"
+    },
+    {
+      "name": "Sidy Barhama Ndiaye",
+      "rank": 30,
+      "team": "SEN",
+      "goals": 2,
+      "assists": 2,
+      "minutes": 243,
+      "position": "FW"
+    },
+    {
+      "name": "Ismail El Aoud",
+      "rank": 31,
+      "team": "MAR",
+      "goals": 2,
+      "assists": 2,
+      "minutes": 270,
+      "position": "FW"
+    },
+    {
+      "name": "Ibrahima Dione",
+      "rank": 32,
+      "team": "SEN",
+      "goals": 2,
+      "assists": 1,
+      "minutes": 199,
+      "position": "FW"
+    },
+    {
+      "name": "Thomas Corigliano",
+      "rank": 33,
+      "team": "ITA",
+      "goals": 2,
+      "assists": 1,
+      "minutes": 209,
+      "position": "MF"
+    },
+    {
+      "name": "Owen Emeka",
+      "rank": 34,
+      "team": "ESP",
+      "goals": 2,
+      "assists": 1,
+      "minutes": 237,
+      "position": "FW"
+    },
+    {
+      "name": "Wan Xiang",
+      "rank": 35,
+      "team": "CHN",
+      "goals": 2,
+      "assists": 1,
+      "minutes": 263,
+      "position": "MF"
+    },
+    {
+      "name": "Simon Escobar",
+      "rank": 36,
+      "team": "ARG",
+      "goals": 2,
+      "assists": 1,
+      "minutes": 277,
+      "position": "DF"
+    },
+    {
+      "name": "Nguyen Luc",
+      "rank": 37,
+      "team": "VIE",
+      "goals": 2,
+      "assists": 1,
+      "minutes": 288,
+      "position": "MF"
+    },
+    {
+      "name": "Kiyan Achahbar",
+      "rank": 38,
+      "team": "BEL",
+      "goals": 2,
+      "assists": 1,
+      "minutes": 322,
+      "position": "FW"
+    },
+    {
+      "name": "Ibrahim Rabbaj",
+      "rank": 39,
+      "team": "MAR",
+      "goals": 2,
+      "assists": 1,
+      "minutes": 324,
+      "position": "FW"
+    },
+    {
+      "name": "Loan Merrifield",
+      "rank": 40,
+      "team": "FRA",
+      "goals": 2,
+      "assists": 0,
+      "minutes": 89,
+      "position": "FW"
+    },
+    {
+      "name": "Tadija Samardzic",
+      "rank": 41,
+      "team": "SRB",
+      "goals": 2,
+      "assists": 0,
+      "minutes": 110,
+      "position": "FW"
+    },
+    {
+      "name": "Khaled Mokhtar",
+      "rank": 42,
+      "team": "EGY",
+      "goals": 2,
+      "assists": 0,
+      "minutes": 124,
+      "position": "FW"
+    },
+    {
+      "name": "Jorge Dominguez Lituba",
+      "rank": 43,
+      "team": "ESP",
+      "goals": 2,
+      "assists": 0,
+      "minutes": 174,
+      "position": "DF"
+    },
+    {
+      "name": "Djigui Koita",
+      "rank": 44,
+      "team": "MLI",
+      "goals": 2,
+      "assists": 0,
+      "minutes": 176,
+      "position": "FW"
+    },
+    {
+      "name": "Matteo Soria",
+      "rank": 45,
+      "team": "BEL",
+      "goals": 2,
+      "assists": 0,
+      "minutes": 181,
+      "position": "FW"
+    },
+    {
+      "name": "Yojanny Gonzalez",
+      "rank": 46,
+      "team": "CUB",
+      "goals": 2,
+      "assists": 0,
+      "minutes": 182,
+      "position": "FW"
+    },
+    {
+      "name": "Izak Jezic",
+      "rank": 47,
       "team": "CRO",
-      "position": "GK",
-      "goals": 0,
+      "goals": 2,
       "assists": 0,
-      "minutes": 0
+      "minutes": 190,
+      "position": "DF"
     },
     {
-      "rank": 186,
-      "name": "Bayron Barrera",
-      "team": "CHI",
-      "position": "FW",
-      "goals": 0,
+      "name": "Muhammad Khakimov",
+      "rank": 48,
+      "team": "UZB",
+      "goals": 2,
       "assists": 0,
-      "minutes": 0
+      "minutes": 198,
+      "position": "DF"
     },
     {
-      "rank": 186,
-      "name": "Martin Barrios",
-      "team": "CHI",
-      "position": "DF",
-      "goals": 0,
+      "name": "Roman Lozada",
+      "rank": 49,
+      "team": "VEN",
+      "goals": 2,
       "assists": 0,
-      "minutes": 0
+      "minutes": 206,
+      "position": "MF"
     },
     {
-      "rank": 186,
-      "name": "Viktor Bastrup",
+      "name": "Halidou Maiga",
+      "rank": 50,
+      "team": "MLI",
+      "goals": 2,
+      "assists": 0,
+      "minutes": 220,
+      "position": "MF"
+    },
+    {
+      "name": "Yousef Abdullah",
+      "rank": 51,
+      "team": "EGY",
+      "goals": 2,
+      "assists": 0,
+      "minutes": 221,
+      "position": "MF"
+    },
+    {
+      "name": "Kelvin Brown",
+      "rank": 52,
+      "team": "JAM",
+      "goals": 2,
+      "assists": 0,
+      "minutes": 225,
+      "position": "FW"
+    },
+    {
+      "name": "Facundo Rodriguez",
+      "rank": 53,
+      "team": "URU",
+      "goals": 2,
+      "assists": 0,
+      "minutes": 228,
+      "position": "MF"
+    },
+    {
+      "name": "Faraji Kayanda",
+      "rank": 54,
+      "team": "TAN",
+      "goals": 2,
+      "assists": 0,
+      "minutes": 235,
+      "position": "FW"
+    },
+    {
+      "name": "Jhon Guerrero",
+      "rank": 55,
+      "team": "ECU",
+      "goals": 2,
+      "assists": 0,
+      "minutes": 237,
+      "position": "FW"
+    },
+    {
+      "name": "Diego Perillo",
+      "rank": 56,
+      "team": "ITA",
+      "goals": 2,
+      "assists": 0,
+      "minutes": 250,
+      "position": "FW"
+    },
+    {
+      "name": "Asadbek Makhtumov",
+      "rank": 57,
+      "team": "TJK",
+      "goals": 2,
+      "assists": 0,
+      "minutes": 285,
+      "position": "FW"
+    },
+    {
+      "name": "Giovanni Baroni",
+      "rank": 58,
+      "team": "ARG",
+      "goals": 2,
+      "assists": 0,
+      "minutes": 299,
+      "position": "MF"
+    },
+    {
+      "name": "Koudougnon Drebo",
+      "rank": 59,
+      "team": "CIV",
+      "goals": 2,
+      "assists": 0,
+      "minutes": 301,
+      "position": "DF"
+    },
+    {
+      "name": "Gerson Gutierrez",
+      "rank": 60,
+      "team": "MEX",
+      "goals": 2,
+      "assists": 0,
+      "minutes": 303,
+      "position": "DF"
+    },
+    {
+      "name": "Kaue Furquim",
+      "rank": 61,
+      "team": "BRA",
+      "goals": 2,
+      "assists": 0,
+      "minutes": 323,
+      "position": "FW"
+    },
+    {
+      "name": "Tinus Moorthamer",
+      "rank": 62,
+      "team": "BEL",
+      "goals": 2,
+      "assists": 0,
+      "minutes": 324,
+      "position": "DF"
+    },
+    {
+      "name": "Faris Bushaqraa",
+      "rank": 63,
+      "team": "KSA",
+      "goals": 2,
+      "assists": 0,
+      "minutes": 330,
+      "position": "FW"
+    },
+    {
+      "name": "Khenzane",
+      "rank": 64,
+      "team": "MOZ",
+      "goals": 2,
+      "assists": 0,
+      "minutes": 354,
+      "position": "MF"
+    },
+    {
+      "name": "Ahn Sunhyun",
+      "rank": 65,
+      "team": "KOR",
+      "goals": 1,
+      "assists": 3,
+      "minutes": 222,
+      "position": "MF"
+    },
+    {
+      "name": "Ahmed Safwat",
+      "rank": 66,
+      "team": "EGY",
+      "goals": 1,
+      "assists": 3,
+      "minutes": 274,
+      "position": "FW"
+    },
+    {
+      "name": "Ryan Sheridan",
+      "rank": 67,
+      "team": "IRL",
+      "goals": 1,
+      "assists": 3,
+      "minutes": 385,
+      "position": "MF"
+    },
+    {
+      "name": "Aly Traore",
+      "rank": 68,
+      "team": "FRA",
+      "goals": 1,
+      "assists": 2,
+      "minutes": 183,
+      "position": "FW"
+    },
+    {
+      "name": "Zaid Alburi",
+      "rank": 69,
+      "team": "KSA",
+      "goals": 1,
+      "assists": 2,
+      "minutes": 198,
+      "position": "DF"
+    },
+    {
+      "name": "Takeshi Wada",
+      "rank": 70,
+      "team": "JPN",
+      "goals": 1,
+      "assists": 2,
+      "minutes": 209,
+      "position": "MF"
+    },
+    {
+      "name": "Isima Magala",
+      "rank": 71,
+      "team": "UGA",
+      "goals": 1,
+      "assists": 2,
+      "minutes": 221,
+      "position": "MF"
+    },
+    {
+      "name": "Francesco Gasparello",
+      "rank": 72,
+      "team": "ITA",
+      "goals": 1,
+      "assists": 2,
+      "minutes": 229,
+      "position": "MF"
+    },
+    {
+      "name": "Marco Company",
+      "rank": 74,
+      "team": "ESP",
+      "goals": 1,
+      "assists": 2,
+      "minutes": 281,
+      "position": "MF"
+    },
+    {
+      "name": "Richard Wendel",
+      "rank": 75,
+      "team": "BRA",
+      "goals": 1,
+      "assists": 2,
+      "minutes": 286,
+      "position": "DF"
+    },
+    {
+      "name": "Mehrubon Odilzoda",
+      "rank": 76,
+      "team": "TJK",
+      "goals": 1,
+      "assists": 2,
+      "minutes": 381,
+      "position": "MF"
+    },
+    {
+      "name": "Samuel Martinez",
+      "rank": 77,
+      "team": "COL",
+      "goals": 1,
+      "assists": 1,
+      "minutes": 103,
+      "position": "MF"
+    },
+    {
+      "name": "Macenat Prophete",
+      "rank": 78,
+      "team": "HAI",
+      "goals": 1,
+      "assists": 1,
+      "minutes": 135,
+      "position": "FW"
+    },
+    {
+      "name": "Riku Nakashima",
+      "rank": 79,
+      "team": "JPN",
+      "goals": 1,
+      "assists": 1,
+      "minutes": 153,
+      "position": "MF"
+    },
+    {
+      "name": "Patrik Lacic",
+      "rank": 80,
+      "team": "CRO",
+      "goals": 1,
+      "assists": 1,
+      "minutes": 164,
+      "position": "DF"
+    },
+    {
+      "name": "Park Jooho",
+      "rank": 81,
+      "team": "KOR",
+      "goals": 1,
+      "assists": 1,
+      "minutes": 187,
+      "position": "MF"
+    },
+    {
+      "name": "Aviel Hentcho",
+      "rank": 82,
+      "team": "CMR",
+      "goals": 1,
+      "assists": 1,
+      "minutes": 192,
+      "position": "MF"
+    },
+    {
+      "name": "Jacopo Landi",
+      "rank": 83,
+      "team": "ITA",
+      "goals": 1,
+      "assists": 1,
+      "minutes": 207,
+      "position": "FW"
+    },
+    {
+      "name": "Akhrorbek Ravshanbekov",
+      "rank": 84,
+      "team": "UZB",
+      "goals": 1,
+      "assists": 1,
+      "minutes": 221,
+      "position": "MF"
+    },
+    {
+      "name": "Noha Tiehi",
+      "rank": 85,
+      "team": "FRA",
+      "goals": 1,
+      "assists": 1,
+      "minutes": 222,
+      "position": "FW"
+    },
+    {
+      "name": "Joao Couto",
+      "rank": 86,
+      "team": "BRA",
+      "goals": 1,
+      "assists": 1,
+      "minutes": 227,
+      "position": "FW"
+    },
+    {
+      "name": "Komiljon Sharipov",
+      "rank": 87,
+      "team": "TJK",
+      "goals": 1,
+      "assists": 1,
+      "minutes": 245,
+      "position": "MF"
+    },
+    {
+      "name": "Kamil Castillo",
+      "rank": 88,
+      "team": "DOM",
+      "goals": 1,
+      "assists": 1,
+      "minutes": 246,
+      "position": "FW"
+    },
+    {
+      "name": "Bikhishti Radzhabzod",
+      "rank": 89,
+      "team": "TJK",
+      "goals": 1,
+      "assists": 1,
+      "minutes": 269,
+      "position": "FW"
+    },
+    {
+      "name": "Gioele Giammattei",
+      "rank": 90,
+      "team": "ITA",
+      "goals": 1,
+      "assists": 1,
+      "minutes": 274,
+      "position": "MF"
+    },
+    {
+      "name": "El Hadji Sow",
+      "rank": 91,
+      "team": "SEN",
+      "goals": 1,
+      "assists": 1,
+      "minutes": 282,
+      "position": "MF"
+    },
+    {
+      "name": "Jordi Pesquer",
+      "rank": 92,
+      "team": "ESP",
+      "goals": 1,
+      "assists": 1,
+      "minutes": 284,
+      "position": "DF"
+    },
+    {
+      "name": "Makan Sacko",
+      "rank": 93,
+      "team": "MLI",
+      "goals": 1,
+      "assists": 1,
+      "minutes": 284,
+      "position": "DF"
+    },
+    {
+      "name": "Luka Bartolovic",
+      "rank": 94,
+      "team": "CRO",
+      "goals": 1,
+      "assists": 1,
+      "minutes": 284,
+      "position": "FW"
+    },
+    {
+      "name": "Harafat Diabate",
+      "rank": 95,
+      "team": "CIV",
+      "goals": 1,
+      "assists": 1,
+      "minutes": 328,
+      "position": "FW"
+    },
+    {
+      "name": "Xander Dierckx",
+      "rank": 96,
+      "team": "BEL",
+      "goals": 1,
+      "assists": 1,
+      "minutes": 343,
+      "position": "MF"
+    },
+    {
+      "name": "Liang Shiyu",
+      "rank": 97,
+      "team": "CHN",
+      "goals": 1,
+      "assists": 0,
+      "minutes": 46,
+      "position": "MF"
+    },
+    {
+      "name": "Zhang Junhao",
+      "rank": 98,
+      "team": "CHN",
+      "goals": 1,
+      "assists": 0,
+      "minutes": 46,
+      "position": "DF"
+    },
+    {
+      "name": "Abdoulaye Ndiaye",
+      "rank": 99,
+      "team": "QAT",
+      "goals": 1,
+      "assists": 0,
+      "minutes": 60,
+      "position": "FW"
+    },
+    {
+      "name": "Mubai",
+      "rank": 100,
+      "team": "MOZ",
+      "goals": 1,
+      "assists": 0,
+      "minutes": 66,
+      "position": "MF"
+    },
+    {
+      "name": "Denis Aevoaei",
+      "rank": 101,
+      "team": "ROU",
+      "goals": 1,
+      "assists": 0,
+      "minutes": 78,
+      "position": "MF"
+    },
+    {
+      "name": "Georgio Hassarati",
+      "rank": 102,
+      "team": "AUS",
+      "goals": 1,
+      "assists": 0,
+      "minutes": 78,
+      "position": "FW"
+    },
+    {
+      "name": "Nicolas Rodriguez",
+      "rank": 103,
+      "team": "URU",
+      "goals": 1,
+      "assists": 0,
+      "minutes": 80,
+      "position": "MF"
+    },
+    {
+      "name": "Sanaba Keita",
+      "rank": 104,
+      "team": "MLI",
+      "goals": 1,
+      "assists": 0,
+      "minutes": 90,
+      "position": "FW"
+    },
+    {
+      "name": "Tommaso Casagrande",
+      "rank": 105,
+      "team": "ITA",
+      "goals": 1,
+      "assists": 0,
+      "minutes": 98,
+      "position": "FW"
+    },
+    {
+      "name": "Sarafianos Papasarafianos",
+      "rank": 106,
+      "team": "GRE",
+      "goals": 1,
+      "assists": 0,
+      "minutes": 103,
+      "position": "MF"
+    },
+    {
+      "name": "Ziad Souidi",
+      "rank": 107,
+      "team": "EGY",
+      "goals": 1,
+      "assists": 0,
+      "minutes": 105,
+      "position": "FW"
+    },
+    {
+      "name": "Ilyes Mekkaoui",
+      "rank": 108,
+      "team": "ALG",
+      "goals": 1,
+      "assists": 0,
+      "minutes": 108,
+      "position": "DF"
+    },
+    {
+      "name": "Nebojsa Grujic",
+      "rank": 109,
+      "team": "SRB",
+      "goals": 1,
+      "assists": 0,
+      "minutes": 108,
+      "position": "FW"
+    },
+    {
+      "name": "John Woldegiorgis",
+      "rank": 110,
+      "team": "NZL",
+      "goals": 1,
+      "assists": 0,
+      "minutes": 111,
+      "position": "FW"
+    },
+    {
+      "name": "Matei Padure",
+      "rank": 111,
+      "team": "ROU",
+      "goals": 1,
+      "assists": 0,
+      "minutes": 116,
+      "position": "MF"
+    },
+    {
+      "name": "Argyrios Argyriou",
+      "rank": 112,
+      "team": "GRE",
+      "goals": 1,
+      "assists": 0,
+      "minutes": 123,
+      "position": "FW"
+    },
+    {
+      "name": "Anass El Khazri",
+      "rank": 113,
+      "team": "MAR",
+      "goals": 1,
+      "assists": 0,
+      "minutes": 124,
+      "position": "FW"
+    },
+    {
+      "name": "Duy Khang",
+      "rank": 114,
+      "team": "VIE",
+      "goals": 1,
+      "assists": 0,
+      "minutes": 136,
+      "position": "MF"
+    },
+    {
+      "name": "Maurice Biaye",
+      "rank": 115,
+      "team": "SEN",
+      "goals": 1,
+      "assists": 0,
+      "minutes": 139,
+      "position": "MF"
+    },
+    {
+      "name": "Yeremaiah Ramos",
+      "rank": 116,
+      "team": "ESP",
+      "goals": 1,
+      "assists": 0,
+      "minutes": 141,
+      "position": "FW"
+    },
+    {
+      "name": "Jorshuad Pilarte",
+      "rank": 117,
+      "team": "CRC",
+      "goals": 1,
+      "assists": 0,
+      "minutes": 142,
+      "position": "MF"
+    },
+    {
+      "name": "Luqman Mbalasalu",
+      "rank": 118,
+      "team": "TAN",
+      "goals": 1,
+      "assists": 0,
+      "minutes": 144,
+      "position": "FW"
+    },
+    {
+      "name": "Omran Khatar",
+      "rank": 119,
       "team": "DEN",
-      "position": "MF",
+      "goals": 1,
+      "assists": 0,
+      "minutes": 144,
+      "position": "FW"
+    },
+    {
+      "name": "Rodrigo Catalan",
+      "rank": 120,
+      "team": "CHI",
+      "goals": 1,
+      "assists": 0,
+      "minutes": 145,
+      "position": "MF"
+    },
+    {
+      "name": "Ibrahima Konte",
+      "rank": 121,
+      "team": "SEN",
+      "goals": 1,
+      "assists": 0,
+      "minutes": 147,
+      "position": "MF"
+    },
+    {
+      "name": "Eduardo Bodnar",
+      "rank": 122,
+      "team": "ROU",
+      "goals": 1,
+      "assists": 0,
+      "minutes": 152,
+      "position": "FW"
+    },
+    {
+      "name": "Nam Ian",
+      "rank": 123,
+      "team": "KOR",
+      "goals": 1,
+      "assists": 0,
+      "minutes": 163,
+      "position": "FW"
+    },
+    {
+      "name": "Kim Jiho",
+      "rank": 124,
+      "team": "KOR",
+      "goals": 1,
+      "assists": 0,
+      "minutes": 163,
+      "position": "MF"
+    },
+    {
+      "name": "Bassirou Nkoto",
+      "rank": 125,
+      "team": "CMR",
+      "goals": 1,
+      "assists": 0,
+      "minutes": 175,
+      "position": "MF"
+    },
+    {
+      "name": "Dragan Anokic",
+      "rank": 126,
+      "team": "SRB",
+      "goals": 1,
+      "assists": 0,
+      "minutes": 175,
+      "position": "MF"
+    },
+    {
+      "name": "Santiago Sanchez",
+      "rank": 127,
+      "team": "VEN",
+      "goals": 1,
+      "assists": 0,
+      "minutes": 175,
+      "position": "FW"
+    },
+    {
+      "name": "Niels Filippo",
+      "rank": 128,
+      "team": "BEL",
+      "goals": 1,
+      "assists": 0,
+      "minutes": 179,
+      "position": "FW"
+    },
+    {
+      "name": "Omar Ayman",
+      "rank": 129,
+      "team": "QAT",
+      "goals": 1,
+      "assists": 0,
+      "minutes": 182,
+      "position": "MF"
+    },
+    {
+      "name": "Georgios Siozios",
+      "rank": 130,
+      "team": "GRE",
+      "goals": 1,
+      "assists": 0,
+      "minutes": 185,
+      "position": "DF"
+    },
+    {
+      "name": "Mark Djokaj",
+      "rank": 131,
+      "team": "MNE",
+      "goals": 1,
+      "assists": 0,
+      "minutes": 187,
+      "position": "MF"
+    },
+    {
+      "name": "Jack Clegg",
+      "rank": 132,
+      "team": "NZL",
+      "goals": 1,
+      "assists": 0,
+      "minutes": 190,
+      "position": "FW"
+    },
+    {
+      "name": "Ekene Chukwuani",
+      "rank": 133,
+      "team": "DEN",
+      "goals": 1,
+      "assists": 0,
+      "minutes": 190,
+      "position": "FW"
+    },
+    {
+      "name": "Junior Ofoyrwth",
+      "rank": 134,
+      "team": "UGA",
+      "goals": 1,
+      "assists": 0,
+      "minutes": 191,
+      "position": "FW"
+    },
+    {
+      "name": "Luis Fragozo",
+      "rank": 135,
+      "team": "ECU",
+      "goals": 1,
+      "assists": 0,
+      "minutes": 193,
+      "position": "FW"
+    },
+    {
+      "name": "Jonathan Guerrero",
+      "rank": 136,
+      "team": "CHI",
+      "goals": 1,
+      "assists": 0,
+      "minutes": 194,
+      "position": "FW"
+    },
+    {
+      "name": "Yaya Niang",
+      "rank": 137,
+      "team": "MLI",
+      "goals": 1,
+      "assists": 0,
+      "minutes": 194,
+      "position": "FW"
+    },
+    {
+      "name": "Abass Diarrassouba",
+      "rank": 138,
+      "team": "CIV",
+      "goals": 1,
+      "assists": 0,
+      "minutes": 194,
+      "position": "FW"
+    },
+    {
+      "name": "Matias Caicedo",
+      "rank": 139,
+      "team": "COL",
+      "goals": 1,
+      "assists": 0,
+      "minutes": 196,
+      "position": "FW"
+    },
+    {
+      "name": "Laziz Abduraimov",
+      "rank": 140,
+      "team": "UZB",
+      "goals": 1,
+      "assists": 0,
+      "minutes": 196,
+      "position": "FW"
+    },
+    {
+      "name": "Tobias Goytia",
+      "rank": 141,
+      "team": "ARG",
+      "goals": 1,
+      "assists": 0,
+      "minutes": 203,
+      "position": "FW"
+    },
+    {
+      "name": "Joseph Dorongin",
+      "rank": 142,
+      "team": "UGA",
+      "goals": 1,
+      "assists": 0,
+      "minutes": 204,
+      "position": "FW"
+    },
+    {
+      "name": "Luke Becvinovski",
+      "rank": 143,
+      "team": "AUS",
+      "goals": 1,
+      "assists": 0,
+      "minutes": 216,
+      "position": "FW"
+    },
+    {
+      "name": "Mouhamed Faye",
+      "rank": 144,
+      "team": "SEN",
+      "goals": 1,
+      "assists": 0,
+      "minutes": 217,
+      "position": "MF"
+    },
+    {
+      "name": "Sy Bach",
+      "rank": 145,
+      "team": "VIE",
+      "goals": 1,
+      "assists": 0,
+      "minutes": 217,
+      "position": "FW"
+    },
+    {
+      "name": "Anthony Philips",
+      "rank": 146,
+      "team": "BEL",
+      "goals": 1,
+      "assists": 0,
+      "minutes": 220,
+      "position": "FW"
+    },
+    {
+      "name": "Dai Nhan",
+      "rank": 147,
+      "team": "VIE",
+      "goals": 1,
+      "assists": 0,
+      "minutes": 225,
+      "position": "FW"
+    },
+    {
+      "name": "Vito Jakovljevic",
+      "rank": 148,
+      "team": "CRO",
+      "goals": 1,
+      "assists": 0,
+      "minutes": 229,
+      "position": "FW"
+    },
+    {
+      "name": "Davide Rigo",
+      "rank": 149,
+      "team": "ITA",
+      "goals": 1,
+      "assists": 0,
+      "minutes": 240,
+      "position": "DF"
+    },
+    {
+      "name": "Miguel Agamez",
+      "rank": 150,
+      "team": "COL",
+      "goals": 1,
+      "assists": 0,
+      "minutes": 244,
+      "position": "MF"
+    },
+    {
+      "name": "Akol Akon",
+      "rank": 151,
+      "team": "AUS",
+      "goals": 1,
+      "assists": 0,
+      "minutes": 244,
+      "position": "FW"
+    },
+    {
+      "name": "Marvenly Exilas",
+      "rank": 152,
+      "team": "HAI",
+      "goals": 1,
+      "assists": 0,
+      "minutes": 246,
+      "position": "FW"
+    },
+    {
+      "name": "Thiago Chalmers",
+      "rank": 153,
+      "team": "PAN",
+      "goals": 1,
+      "assists": 0,
+      "minutes": 250,
+      "position": "FW"
+    },
+    {
+      "name": "Francesco Olivieri",
+      "rank": 154,
+      "team": "ITA",
+      "goals": 1,
+      "assists": 0,
+      "minutes": 250,
+      "position": "MF"
+    },
+    {
+      "name": "Maxim Afonin",
+      "rank": 155,
+      "team": "IRL",
+      "goals": 1,
+      "assists": 0,
+      "minutes": 252,
+      "position": "DF"
+    },
+    {
+      "name": "Han Seungmin",
+      "rank": 156,
+      "team": "KOR",
+      "goals": 1,
+      "assists": 0,
+      "minutes": 253,
+      "position": "MF"
+    },
+    {
+      "name": "Yankarlos Iglesias",
+      "rank": 158,
+      "team": "CUB",
+      "goals": 1,
+      "assists": 0,
+      "minutes": 257,
+      "position": "FW"
+    },
+    {
+      "name": "Matheo Machuca",
+      "rank": 159,
+      "team": "ARG",
+      "goals": 1,
+      "assists": 0,
+      "minutes": 261,
+      "position": "MF"
+    },
+    {
+      "name": "Mohamed Gamal",
+      "rank": 160,
+      "team": "EGY",
+      "goals": 1,
+      "assists": 0,
+      "minutes": 268,
+      "position": "FW"
+    },
+    {
+      "name": "Idrissa Dia",
+      "rank": 161,
+      "team": "FRA",
+      "goals": 1,
+      "assists": 0,
+      "minutes": 273,
+      "position": "MF"
+    },
+    {
+      "name": "Gabriel Florentino",
+      "rank": 162,
+      "team": "DOM",
+      "goals": 1,
+      "assists": 0,
+      "minutes": 274,
+      "position": "DF"
+    },
+    {
+      "name": "Jamone Lyle",
+      "rank": 163,
+      "team": "JAM",
+      "goals": 1,
+      "assists": 0,
+      "minutes": 276,
+      "position": "FW"
+    },
+    {
+      "name": "Aymen Amaaouch",
+      "rank": 164,
+      "team": "FRA",
+      "goals": 1,
+      "assists": 0,
+      "minutes": 279,
+      "position": "MF"
+    },
+    {
+      "name": "Imran Talai",
+      "rank": 165,
+      "team": "MAR",
+      "goals": 1,
+      "assists": 0,
+      "minutes": 280,
+      "position": "MF"
+    },
+    {
+      "name": "Stephen Ramos",
+      "rank": 166,
+      "team": "HAI",
+      "goals": 1,
+      "assists": 0,
+      "minutes": 281,
+      "position": "FW"
+    },
+    {
+      "name": "Ethan Dyer",
+      "rank": 167,
+      "team": "NZL",
+      "goals": 1,
+      "assists": 0,
+      "minutes": 286,
+      "position": "DF"
+    },
+    {
+      "name": "Daniel Fernandez",
+      "rank": 168,
+      "team": "DOM",
+      "goals": 1,
+      "assists": 0,
+      "minutes": 288,
+      "position": "DF"
+    },
+    {
+      "name": "Jefrey Urbina",
+      "rank": 169,
+      "team": "CRC",
+      "goals": 1,
+      "assists": 0,
+      "minutes": 288,
+      "position": "FW"
+    },
+    {
+      "name": "Taha Nassir",
+      "rank": 170,
+      "team": "QAT",
+      "goals": 1,
+      "assists": 0,
+      "minutes": 289,
+      "position": "DF"
+    },
+    {
+      "name": "Jose Escorcia",
+      "rank": 171,
+      "team": "COL",
+      "goals": 1,
+      "assists": 0,
+      "minutes": 290,
+      "position": "MF"
+    },
+    {
+      "name": "Preben Blondeel",
+      "rank": 172,
+      "team": "BEL",
+      "goals": 1,
+      "assists": 0,
+      "minutes": 293,
+      "position": "DF"
+    },
+    {
+      "name": "Estevis Lopez",
+      "rank": 173,
+      "team": "PAN",
+      "goals": 1,
+      "assists": 0,
+      "minutes": 296,
+      "position": "MF"
+    },
+    {
+      "name": "Noah Madsen",
+      "rank": 174,
+      "team": "DEN",
+      "goals": 1,
+      "assists": 0,
+      "minutes": 297,
+      "position": "DF"
+    },
+    {
+      "name": "Desmond Armstrong",
+      "rank": 175,
+      "team": "IRL",
+      "goals": 1,
+      "assists": 0,
+      "minutes": 297,
+      "position": "FW"
+    },
+    {
+      "name": "Jakov Dedic",
+      "rank": 176,
+      "team": "CRO",
+      "goals": 1,
+      "assists": 0,
+      "minutes": 298,
+      "position": "FW"
+    },
+    {
+      "name": "Eduardo Conceicao",
+      "rank": 177,
+      "team": "BRA",
+      "goals": 1,
+      "assists": 0,
+      "minutes": 312,
+      "position": "MF"
+    },
+    {
+      "name": "Abdoul Doumbia",
+      "rank": 178,
+      "team": "CIV",
+      "goals": 1,
+      "assists": 0,
+      "minutes": 323,
+      "position": "MF"
+    },
+    {
+      "name": "Shaman Alkahtani",
+      "rank": 179,
+      "team": "KSA",
+      "goals": 1,
+      "assists": 0,
+      "minutes": 328,
+      "position": "MF"
+    },
+    {
+      "name": "Lautaro Muniz",
+      "rank": 180,
+      "team": "URU",
+      "goals": 1,
+      "assists": 0,
+      "minutes": 335,
+      "position": "DF"
+    },
+    {
+      "name": "Alan Soares De Lima",
+      "rank": 181,
+      "team": "URU",
+      "goals": 1,
+      "assists": 0,
+      "minutes": 351,
+      "position": "FW"
+    },
+    {
+      "name": "Nhampule Junior",
+      "rank": 182,
+      "team": "MOZ",
+      "goals": 1,
+      "assists": 0,
+      "minutes": 351,
+      "position": "FW"
+    },
+    {
+      "name": "Parviz Bobonazarov",
+      "rank": 183,
+      "team": "TJK",
+      "goals": 1,
+      "assists": 0,
+      "minutes": 372,
+      "position": "MF"
+    },
+    {
+      "name": "Abdullah Aldawsari",
+      "rank": 184,
+      "team": "KSA",
+      "goals": 1,
+      "assists": 0,
+      "minutes": 378,
+      "position": "FW"
+    },
+    {
+      "name": "Lucas Lopez",
+      "rank": 185,
+      "team": "CHI",
+      "goals": 1,
+      "assists": 0,
+      "minutes": 382,
+      "position": "DF"
+    },
+    {
+      "name": "Baltazar Orostica",
+      "rank": 186,
+      "team": "CHI",
+      "goals": 1,
+      "assists": 0,
+      "minutes": 382,
+      "position": "DF"
+    },
+    {
+      "name": "Amirkhon Erkinov",
+      "rank": 187,
+      "team": "UZB",
+      "goals": 1,
+      "assists": 0,
+      "minutes": 386,
+      "position": "MF"
+    },
+    {
+      "name": "Iu Martinez",
+      "rank": 188,
+      "team": "ESP",
+      "goals": 0,
+      "assists": 4,
+      "minutes": 221,
+      "position": "FW"
+    },
+    {
+      "name": "Lee Inwoo",
+      "rank": 189,
+      "team": "KOR",
+      "goals": 0,
+      "assists": 3,
+      "minutes": 229,
+      "position": "MF"
+    },
+    {
+      "name": "Holger Quintero",
+      "rank": 190,
+      "team": "ECU",
+      "goals": 0,
+      "assists": 3,
+      "minutes": 249,
+      "position": "FW"
+    },
+    {
+      "name": "Asilbek Aliev",
+      "rank": 191,
+      "team": "UZB",
+      "goals": 0,
+      "assists": 3,
+      "minutes": 302,
+      "position": "FW"
+    },
+    {
+      "name": "Adam Soudi",
+      "rank": 192,
+      "team": "MAR",
+      "goals": 0,
+      "assists": 3,
+      "minutes": 385,
+      "position": "DF"
+    },
+    {
+      "name": "Denys Muntean",
+      "rank": 193,
+      "team": "ROU",
+      "goals": 0,
+      "assists": 2,
+      "minutes": 110,
+      "position": "MF"
+    },
+    {
+      "name": "Marcello Fugazzola",
+      "rank": 194,
+      "team": "ITA",
+      "goals": 0,
+      "assists": 2,
+      "minutes": 153,
+      "position": "FW"
+    },
+    {
+      "name": "Mateo Sobral",
+      "rank": 195,
+      "team": "ESP",
+      "goals": 0,
+      "assists": 2,
+      "minutes": 162,
+      "position": "MF"
+    },
+    {
+      "name": "Nikolaos Chaldezos",
+      "rank": 196,
+      "team": "GRE",
+      "goals": 0,
+      "assists": 2,
+      "minutes": 183,
+      "position": "DF"
+    },
+    {
+      "name": "Andy Saavedra",
+      "rank": 197,
+      "team": "VEN",
+      "goals": 0,
+      "assists": 2,
+      "minutes": 192,
+      "position": "MF"
+    },
+    {
+      "name": "Bayron Barrera",
+      "rank": 198,
+      "team": "CHI",
+      "goals": 0,
+      "assists": 2,
+      "minutes": 193,
+      "position": "FW"
+    },
+    {
+      "name": "Issiaka Kone",
+      "rank": 199,
+      "team": "MLI",
+      "goals": 0,
+      "assists": 2,
+      "minutes": 232,
+      "position": "FW"
+    },
+    {
+      "name": "Davian Kimbrough",
+      "rank": 200,
+      "team": "MEX",
+      "goals": 0,
+      "assists": 2,
+      "minutes": 247,
+      "position": "FW"
+    },
+    {
+      "name": "Luka Posavec",
+      "rank": 201,
+      "team": "CRO",
+      "goals": 0,
+      "assists": 2,
+      "minutes": 268,
+      "position": "DF"
+    },
+    {
+      "name": "Deiby Borrell",
+      "rank": 202,
+      "team": "CUB",
+      "goals": 0,
+      "assists": 2,
+      "minutes": 276,
+      "position": "MF"
+    },
+    {
+      "name": "Besian Kutleshi",
+      "rank": 203,
+      "team": "AUS",
+      "goals": 0,
+      "assists": 2,
+      "minutes": 278,
+      "position": "MF"
+    },
+    {
+      "name": "Mirkomilbek Murodov",
+      "rank": 204,
+      "team": "UZB",
+      "goals": 0,
+      "assists": 2,
+      "minutes": 280,
+      "position": "MF"
+    },
+    {
+      "name": "Ahmed Beshir",
+      "rank": 205,
+      "team": "EGY",
+      "goals": 0,
+      "assists": 2,
+      "minutes": 291,
+      "position": "MF"
+    },
+    {
+      "name": "Sergi Mayans",
+      "rank": 206,
+      "team": "ESP",
+      "goals": 0,
+      "assists": 2,
+      "minutes": 330,
+      "position": "DF"
+    },
+    {
+      "name": "Wael Jolissaint",
+      "rank": 207,
+      "team": "MAR",
+      "goals": 0,
+      "assists": 1,
+      "minutes": 32,
+      "position": "DF"
+    },
+    {
+      "name": "Walid Nechab",
+      "rank": 208,
+      "team": "ALG",
+      "goals": 0,
+      "assists": 1,
+      "minutes": 67,
+      "position": "MF"
+    },
+    {
+      "name": "Aboubacar Keita",
+      "rank": 209,
+      "team": "MLI",
+      "goals": 0,
+      "assists": 1,
+      "minutes": 71,
+      "position": "FW"
+    },
+    {
+      "name": "Riquelme",
+      "rank": 210,
+      "team": "BRA",
+      "goals": 0,
+      "assists": 1,
+      "minutes": 87,
+      "position": "FW"
+    },
+    {
+      "name": "Baba Kourouma",
+      "rank": 211,
+      "team": "ESP",
+      "goals": 0,
+      "assists": 1,
+      "minutes": 91,
+      "position": "DF"
+    },
+    {
+      "name": "Eito Takaki",
+      "rank": 212,
+      "team": "JPN",
+      "goals": 0,
+      "assists": 1,
+      "minutes": 94,
+      "position": "FW"
+    },
+    {
+      "name": "Salia Traore",
+      "rank": 213,
+      "team": "CIV",
+      "goals": 0,
+      "assists": 1,
+      "minutes": 98,
+      "position": "MF"
+    },
+    {
+      "name": "Jerome Albis",
+      "rank": 214,
+      "team": "SEN",
+      "goals": 0,
+      "assists": 1,
+      "minutes": 106,
+      "position": "FW"
+    },
+    {
+      "name": "Kerim Sejdic",
+      "rank": 215,
+      "team": "DEN",
+      "goals": 0,
+      "assists": 1,
+      "minutes": 107,
+      "position": "FW"
+    },
+    {
+      "name": "Shaher Roustom",
+      "rank": 216,
+      "team": "QAT",
+      "goals": 0,
+      "assists": 1,
+      "minutes": 107,
+      "position": "MF"
+    },
+    {
+      "name": "Jelani Bradshaw",
+      "rank": 217,
+      "team": "JAM",
+      "goals": 0,
+      "assists": 1,
+      "minutes": 108,
+      "position": "DF"
+    },
+    {
+      "name": "Seydou Konate",
+      "rank": 218,
+      "team": "FRA",
+      "goals": 0,
+      "assists": 1,
+      "minutes": 122,
+      "position": "FW"
+    },
+    {
+      "name": "Mateo Sanchez",
+      "rank": 219,
+      "team": "ARG",
+      "goals": 0,
+      "assists": 1,
+      "minutes": 125,
+      "position": "MF"
+    },
+    {
+      "name": "Juan Martinez Jr",
+      "rank": 220,
+      "team": "MEX",
+      "goals": 0,
+      "assists": 1,
+      "minutes": 129,
+      "position": "MF"
+    },
+    {
+      "name": "Carlos Martinez",
+      "rank": 221,
+      "team": "DOM",
+      "goals": 0,
+      "assists": 1,
+      "minutes": 135,
+      "position": "MF"
+    },
+    {
+      "name": "Al Hassan Kamara",
+      "rank": 222,
+      "team": "BEL",
+      "goals": 0,
+      "assists": 1,
+      "minutes": 141,
+      "position": "FW"
+    },
+    {
+      "name": "James Wenceslao",
+      "rank": 223,
+      "team": "NZL",
+      "goals": 0,
+      "assists": 1,
+      "minutes": 149,
+      "position": "FW"
+    },
+    {
+      "name": "Saif Algareh",
+      "rank": 224,
+      "team": "KSA",
+      "goals": 0,
+      "assists": 1,
+      "minutes": 159,
+      "position": "MF"
+    },
+    {
+      "name": "Adrian Mosquera",
+      "rank": 225,
+      "team": "COL",
+      "goals": 0,
+      "assists": 1,
+      "minutes": 164,
+      "position": "FW"
+    },
+    {
+      "name": "Bashiri Kibaila",
+      "rank": 226,
+      "team": "TAN",
+      "goals": 0,
+      "assists": 1,
+      "minutes": 166,
+      "position": "MF"
+    },
+    {
+      "name": "Pan Chaowei",
+      "rank": 227,
+      "team": "CHN",
+      "goals": 0,
+      "assists": 1,
+      "minutes": 171,
+      "position": "MF"
+    },
+    {
+      "name": "Ognjen Matanovic",
+      "rank": 228,
+      "team": "SRB",
+      "goals": 0,
+      "assists": 1,
+      "minutes": 175,
+      "position": "MF"
+    },
+    {
+      "name": "Emmanuel Eone",
+      "rank": 229,
+      "team": "CMR",
+      "goals": 0,
+      "assists": 1,
+      "minutes": 180,
+      "position": "MF"
+    },
+    {
+      "name": "Romie Henry",
+      "rank": 230,
+      "team": "JAM",
+      "goals": 0,
+      "assists": 1,
+      "minutes": 184,
+      "position": "DF"
+    },
+    {
+      "name": "Firmin Thetiot",
+      "rank": 231,
+      "team": "FRA",
+      "goals": 0,
+      "assists": 1,
+      "minutes": 190,
+      "position": "DF"
+    },
+    {
+      "name": "Emile Sadio",
+      "rank": 232,
+      "team": "SEN",
+      "goals": 0,
+      "assists": 1,
+      "minutes": 191,
+      "position": "MF"
+    },
+    {
+      "name": "Mehdi Lahmadi",
+      "rank": 233,
+      "team": "MAR",
+      "goals": 0,
+      "assists": 1,
+      "minutes": 193,
+      "position": "DF"
+    },
+    {
+      "name": "Minh Thuy",
+      "rank": 234,
+      "team": "VIE",
+      "goals": 0,
+      "assists": 1,
+      "minutes": 220,
+      "position": "MF"
+    },
+    {
+      "name": "Razaki Mbegelendi",
+      "rank": 235,
+      "team": "TAN",
+      "goals": 0,
+      "assists": 1,
+      "minutes": 221,
+      "position": "MF"
+    },
+    {
+      "name": "Danny Burke",
+      "rank": 236,
+      "team": "IRL",
+      "goals": 0,
+      "assists": 1,
+      "minutes": 222,
+      "position": "DF"
+    },
+    {
+      "name": "Sora Iwatsuchi",
+      "rank": 237,
+      "team": "JPN",
+      "goals": 0,
+      "assists": 1,
+      "minutes": 224,
+      "position": "MF"
+    },
+    {
+      "name": "Hector Lux",
+      "rank": 238,
+      "team": "DEN",
+      "goals": 0,
+      "assists": 1,
+      "minutes": 230,
+      "position": "MF"
+    },
+    {
+      "name": "Matej Strika",
+      "rank": 239,
+      "team": "SRB",
+      "goals": 0,
+      "assists": 1,
+      "minutes": 234,
+      "position": "DF"
+    },
+    {
+      "name": "Adrian Jaquez",
+      "rank": 240,
+      "team": "DOM",
+      "goals": 0,
+      "assists": 1,
+      "minutes": 236,
+      "position": "MF"
+    },
+    {
+      "name": "Ismail Kamissoko",
+      "rank": 241,
+      "team": "MLI",
+      "goals": 0,
+      "assists": 1,
+      "minutes": 240,
+      "position": "MF"
+    },
+    {
+      "name": "He Sifan",
+      "rank": 242,
+      "team": "CHN",
+      "goals": 0,
+      "assists": 1,
+      "minutes": 243,
+      "position": "MF"
+    },
+    {
+      "name": "Juan Gancheff",
+      "rank": 243,
+      "team": "URU",
+      "goals": 0,
+      "assists": 1,
+      "minutes": 245,
+      "position": "FW"
+    },
+    {
+      "name": "Kouassi Koffi",
+      "rank": 244,
+      "team": "CIV",
+      "goals": 0,
+      "assists": 1,
+      "minutes": 249,
+      "position": "FW"
+    },
+    {
+      "name": "Cheikh Thior",
+      "rank": 245,
+      "team": "SEN",
+      "goals": 0,
+      "assists": 1,
+      "minutes": 257,
+      "position": "DF"
+    },
+    {
+      "name": "Ramy Benkhiat",
+      "rank": 246,
+      "team": "ALG",
+      "goals": 0,
+      "assists": 1,
+      "minutes": 263,
+      "position": "MF"
+    },
+    {
+      "name": "Guivens Barjon",
+      "rank": 247,
+      "team": "HAI",
+      "goals": 0,
+      "assists": 1,
+      "minutes": 268,
+      "position": "DF"
+    },
+    {
+      "name": "Andher Gonzalez",
+      "rank": 248,
+      "team": "CHI",
+      "goals": 0,
+      "assists": 1,
+      "minutes": 270,
+      "position": "MF"
+    },
+    {
+      "name": "Emmett Shaw",
+      "rank": 249,
+      "team": "AUS",
+      "goals": 0,
+      "assists": 1,
+      "minutes": 271,
+      "position": "MF"
+    },
+    {
+      "name": "Matias Nunez",
+      "rank": 250,
+      "team": "NZL",
+      "goals": 0,
+      "assists": 1,
+      "minutes": 271,
+      "position": "FW"
+    },
+    {
+      "name": "Chauson",
+      "rank": 251,
+      "team": "MOZ",
+      "goals": 0,
+      "assists": 1,
+      "minutes": 271,
+      "position": "MF"
+    },
+    {
+      "name": "John Owino",
+      "rank": 252,
+      "team": "UGA",
+      "goals": 0,
+      "assists": 1,
+      "minutes": 272,
+      "position": "MF"
+    },
+    {
+      "name": "Stefanos Tsigkas",
+      "rank": 253,
+      "team": "GRE",
+      "goals": 0,
+      "assists": 1,
+      "minutes": 273,
+      "position": "DF"
+    },
+    {
+      "name": "Sena Vesty",
+      "rank": 254,
+      "team": "NZL",
+      "goals": 0,
+      "assists": 1,
+      "minutes": 275,
+      "position": "MF"
+    },
+    {
+      "name": "Kazato Kimura",
+      "rank": 255,
+      "team": "JPN",
+      "goals": 0,
+      "assists": 1,
+      "minutes": 276,
+      "position": "MF"
+    },
+    {
+      "name": "Ayoub Dahmas",
+      "rank": 256,
+      "team": "ALG",
+      "goals": 0,
+      "assists": 1,
+      "minutes": 276,
+      "position": "DF"
+    },
+    {
+      "name": "Mohamed Zinbi",
+      "rank": 257,
+      "team": "MAR",
+      "goals": 0,
+      "assists": 1,
+      "minutes": 277,
+      "position": "DF"
+    },
+    {
+      "name": "Miguel Joseph",
+      "rank": 258,
+      "team": "HAI",
+      "goals": 0,
+      "assists": 1,
+      "minutes": 288,
+      "position": "MF"
+    },
+    {
+      "name": "Joao",
+      "rank": 259,
+      "team": "MOZ",
+      "goals": 0,
+      "assists": 1,
+      "minutes": 291,
+      "position": "GK"
+    },
+    {
+      "name": "Lamine Mbengue",
+      "rank": 260,
+      "team": "SEN",
+      "goals": 0,
+      "assists": 1,
+      "minutes": 291,
+      "position": "DF"
+    },
+    {
+      "name": "Eloi Gomez",
+      "rank": 261,
+      "team": "ESP",
+      "goals": 0,
+      "assists": 1,
+      "minutes": 294,
+      "position": "MF"
+    },
+    {
+      "name": "Enmanuel Brito",
+      "rank": 262,
+      "team": "VEN",
+      "goals": 0,
+      "assists": 1,
+      "minutes": 295,
+      "position": "DF"
+    },
+    {
+      "name": "Petar Vujovic",
+      "rank": 263,
+      "team": "MNE",
+      "goals": 0,
+      "assists": 1,
+      "minutes": 297,
+      "position": "MF"
+    },
+    {
+      "name": "Zhang Xuyao",
+      "rank": 264,
+      "team": "CHN",
+      "goals": 0,
+      "assists": 1,
+      "minutes": 297,
+      "position": "DF"
+    },
+    {
+      "name": "Ludovico Varali",
+      "rank": 265,
+      "team": "ITA",
+      "goals": 0,
+      "assists": 1,
+      "minutes": 298,
+      "position": "DF"
+    },
+    {
+      "name": "Sebastian Melgarejo",
+      "rank": 266,
+      "team": "CHI",
+      "goals": 0,
+      "assists": 1,
+      "minutes": 305,
+      "position": "MF"
+    },
+    {
+      "name": "Ivan Paunovic",
+      "rank": 267,
+      "team": "CRO",
+      "goals": 0,
+      "assists": 1,
+      "minutes": 318,
+      "position": "DF"
+    },
+    {
+      "name": "Thiago Brizuela",
+      "rank": 268,
+      "team": "URU",
+      "goals": 0,
+      "assists": 1,
+      "minutes": 319,
+      "position": "MF"
+    },
+    {
+      "name": "Louie Van Gelder",
+      "rank": 269,
+      "team": "BEL",
+      "goals": 0,
+      "assists": 1,
+      "minutes": 333,
+      "position": "MF"
+    },
+    {
+      "name": "Nassim Laarej",
+      "rank": 270,
+      "team": "MAR",
+      "goals": 0,
+      "assists": 1,
+      "minutes": 340,
+      "position": "MF"
+    },
+    {
+      "name": "Furqon Rahimzoda",
+      "rank": 271,
+      "team": "TJK",
+      "goals": 0,
+      "assists": 1,
+      "minutes": 368,
+      "position": "DF"
+    },
+    {
+      "name": "Antonio Cannoni",
+      "rank": 272,
+      "team": "CHI",
+      "goals": 0,
+      "assists": 1,
+      "minutes": 368,
+      "position": "DF"
+    },
+    {
+      "name": "Vicente Villegas",
+      "rank": 273,
+      "team": "CHI",
+      "goals": 0,
+      "assists": 1,
+      "minutes": 382,
+      "position": "GK"
+    },
+    {
+      "name": "Allan",
+      "rank": 274,
+      "team": "MOZ",
+      "goals": 0,
+      "assists": 1,
+      "minutes": 384,
+      "position": "DF"
+    },
+    {
+      "name": "Mirjamol Anvarov",
+      "rank": 275,
+      "team": "UZB",
+      "goals": 0,
+      "assists": 1,
+      "minutes": 394,
+      "position": "DF"
+    },
+    {
+      "name": "Abdelaziz Mahmoud",
+      "rank": 276,
+      "team": "EGY",
       "goals": 0,
       "assists": 0,
-      "minutes": 0
+      "minutes": 0,
+      "position": "GK"
+    },
+    {
+      "name": "Ramazon Abdulozoda",
+      "rank": 276,
+      "team": "TJK",
+      "goals": 0,
+      "assists": 0,
+      "minutes": 0,
+      "position": "GK"
+    },
+    {
+      "name": "Husam Haider",
+      "rank": 276,
+      "team": "QAT",
+      "goals": 0,
+      "assists": 0,
+      "minutes": 0,
+      "position": "GK"
+    },
+    {
+      "name": "Lachlan Allen",
+      "rank": 276,
+      "team": "AUS",
+      "goals": 0,
+      "assists": 0,
+      "minutes": 0,
+      "position": "GK"
+    },
+    {
+      "name": "Abdullah Alnakhli",
+      "rank": 276,
+      "team": "KSA",
+      "goals": 0,
+      "assists": 0,
+      "minutes": 0,
+      "position": "GK"
+    },
+    {
+      "name": "Naif Alqahtani",
+      "rank": 276,
+      "team": "KSA",
+      "goals": 0,
+      "assists": 0,
+      "minutes": 0,
+      "position": "DF"
+    },
+    {
+      "name": "Musaad Alshammari",
+      "rank": 276,
+      "team": "KSA",
+      "goals": 0,
+      "assists": 0,
+      "minutes": 0,
+      "position": "GK"
+    },
+    {
+      "name": "Joshmark Arias",
+      "rank": 276,
+      "team": "CRC",
+      "goals": 0,
+      "assists": 0,
+      "minutes": 0,
+      "position": "GK"
+    },
+    {
+      "name": "Kevin Baez",
+      "rank": 276,
+      "team": "ARG",
+      "goals": 0,
+      "assists": 0,
+      "minutes": 0,
+      "position": "GK"
+    },
+    {
+      "name": "Shabani Bakari",
+      "rank": 276,
+      "team": "TAN",
+      "goals": 0,
+      "assists": 0,
+      "minutes": 0,
+      "position": "GK"
+    },
+    {
+      "name": "Roko Banovac",
+      "rank": 276,
+      "team": "CRO",
+      "goals": 0,
+      "assists": 0,
+      "minutes": 0,
+      "position": "GK"
+    },
+    {
+      "name": "Christopher Batiz",
+      "rank": 276,
+      "team": "HON",
+      "goals": 0,
+      "assists": 0,
+      "minutes": 0,
+      "position": "FW"
+    },
+    {
+      "name": "Nazim Benmedjdoub",
+      "rank": 276,
+      "team": "ALG",
+      "goals": 0,
+      "assists": 0,
+      "minutes": 0,
+      "position": "GK"
+    },
+    {
+      "name": "Villads Bertelsen",
+      "rank": 276,
+      "team": "DEN",
+      "goals": 0,
+      "assists": 0,
+      "minutes": 0,
+      "position": "GK"
+    },
+    {
+      "name": "Jose Blanco",
+      "rank": 276,
+      "team": "VEN",
+      "goals": 0,
+      "assists": 0,
+      "minutes": 0,
+      "position": "GK"
+    },
+    {
+      "name": "Camilo Blandon",
+      "rank": 276,
+      "team": "COL",
+      "goals": 0,
+      "assists": 0,
+      "minutes": 0,
+      "position": "GK"
+    },
+    {
+      "name": "German Bracho",
+      "rank": 276,
+      "team": "VEN",
+      "goals": 0,
+      "assists": 0,
+      "minutes": 0,
+      "position": "GK"
+    },
+    {
+      "name": "Vasileios Branis",
+      "rank": 276,
+      "team": "GRE",
+      "goals": 0,
+      "assists": 0,
+      "minutes": 0,
+      "position": "GK"
+    },
+    {
+      "name": "Jefferson Camacho",
+      "rank": 276,
+      "team": "ECU",
+      "goals": 0,
+      "assists": 0,
+      "minutes": 0,
+      "position": "GK"
+    },
+    {
+      "name": "Ba Huan",
+      "rank": 276,
+      "team": "VIE",
+      "goals": 0,
+      "assists": 0,
+      "minutes": 0,
+      "position": "GK"
+    },
+    {
+      "name": "Lorenzo Costoli",
+      "rank": 276,
+      "team": "ITA",
+      "goals": 0,
+      "assists": 0,
+      "minutes": 0,
+      "position": "GK"
+    },
+    {
+      "name": "Moulaye Coulibaly",
+      "rank": 276,
+      "team": "MLI",
+      "goals": 0,
+      "assists": 0,
+      "minutes": 0,
+      "position": "GK"
+    },
+    {
+      "name": "Yanis Croitor",
+      "rank": 276,
+      "team": "ROU",
+      "goals": 0,
+      "assists": 0,
+      "minutes": 0,
+      "position": "GK"
+    },
+    {
+      "name": "Johan Cuenca",
+      "rank": 276,
+      "team": "MEX",
+      "goals": 0,
+      "assists": 0,
+      "minutes": 0,
+      "position": "GK"
+    },
+    {
+      "name": "Claudio Daisson",
+      "rank": 276,
+      "team": "CUB",
+      "goals": 0,
+      "assists": 0,
+      "minutes": 0,
+      "position": "GK"
+    },
+    {
+      "name": "Axel Decrenisse",
+      "rank": 276,
+      "team": "FRA",
+      "goals": 0,
+      "assists": 0,
+      "minutes": 0,
+      "position": "GK"
+    },
+    {
+      "name": "Cristobal Del Rio",
+      "rank": 276,
+      "team": "CHI",
+      "goals": 0,
+      "assists": 0,
+      "minutes": 0,
+      "position": "GK"
+    },
+    {
+      "name": "Malick Diallo",
+      "rank": 276,
+      "team": "SEN",
+      "goals": 0,
+      "assists": 0,
+      "minutes": 0,
+      "position": "DF"
+    },
+    {
+      "name": "Bocar Diarra",
+      "rank": 276,
+      "team": "MLI",
+      "goals": 0,
+      "assists": 0,
+      "minutes": 0,
+      "position": "GK"
+    },
+    {
+      "name": "Mateo Diaz",
+      "rank": 276,
+      "team": "URU",
+      "goals": 0,
+      "assists": 0,
+      "minutes": 0,
+      "position": "GK"
+    },
+    {
+      "name": "Lilian Djeudje",
+      "rank": 276,
+      "team": "CMR",
+      "goals": 0,
+      "assists": 0,
+      "minutes": 0,
+      "position": "DF"
+    },
+    {
+      "name": "Arthur Vale",
+      "rank": 276,
+      "team": "BRA",
+      "goals": 0,
+      "assists": 0,
+      "minutes": 0,
+      "position": "GK"
+    },
+    {
+      "name": "Mohamed Ebied",
+      "rank": 276,
+      "team": "EGY",
+      "goals": 0,
+      "assists": 0,
+      "minutes": 0,
+      "position": "GK"
+    },
+    {
+      "name": "Mohamed Fadil",
+      "rank": 276,
+      "team": "QAT",
+      "goals": 0,
+      "assists": 0,
+      "minutes": 0,
+      "position": "GK"
+    },
+    {
+      "name": "Ahmed Fathy",
+      "rank": 276,
+      "team": "QAT",
+      "goals": 0,
+      "assists": 0,
+      "minutes": 0,
+      "position": "DF"
+    },
+    {
+      "name": "Chelsea Festus",
+      "rank": 276,
+      "team": "CMR",
+      "goals": 0,
+      "assists": 0,
+      "minutes": 0,
+      "position": "GK"
+    },
+    {
+      "name": "Ian Flores",
+      "rank": 276,
+      "team": "DOM",
+      "goals": 0,
+      "assists": 0,
+      "minutes": 0,
+      "position": "GK"
+    },
+    {
+      "name": "Marc Garcia",
+      "rank": 276,
+      "team": "DOM",
+      "goals": 0,
+      "assists": 0,
+      "minutes": 0,
+      "position": "MF"
+    },
+    {
+      "name": "Bautista Gavary",
+      "rank": 276,
+      "team": "URU",
+      "goals": 0,
+      "assists": 0,
+      "minutes": 0,
+      "position": "GK"
+    },
+    {
+      "name": "Stephane Gilles",
+      "rank": 276,
+      "team": "HAI",
+      "goals": 0,
+      "assists": 0,
+      "minutes": 0,
+      "position": "GK"
+    },
+    {
+      "name": "Xander Grieves",
+      "rank": 276,
+      "team": "IRL",
+      "goals": 0,
+      "assists": 0,
+      "minutes": 0,
+      "position": "GK"
+    },
+    {
+      "name": "Ivan Guemdani",
+      "rank": 276,
+      "team": "ALG",
+      "goals": 0,
+      "assists": 0,
+      "minutes": 0,
+      "position": "GK"
+    },
+    {
+      "name": "Han Kwanho",
+      "rank": 276,
+      "team": "KOR",
+      "goals": 0,
+      "assists": 0,
+      "minutes": 0,
+      "position": "GK"
+    },
+    {
+      "name": "Mohamed Harouch",
+      "rank": 276,
+      "team": "MAR",
+      "goals": 0,
+      "assists": 0,
+      "minutes": 0,
+      "position": "GK"
+    },
+    {
+      "name": "Maximo Hernandez",
+      "rank": 276,
+      "team": "CHI",
+      "goals": 0,
+      "assists": 0,
+      "minutes": 0,
+      "position": "GK"
+    },
+    {
+      "name": "Marc James",
+      "rank": 276,
+      "team": "NZL",
+      "goals": 0,
+      "assists": 0,
+      "minutes": 0,
+      "position": "GK"
+    },
+    {
+      "name": "Jiang Chengen",
+      "rank": 276,
+      "team": "CHN",
+      "goals": 0,
+      "assists": 0,
+      "minutes": 0,
+      "position": "GK"
+    },
+    {
+      "name": "Fred Josme",
+      "rank": 276,
+      "team": "HAI",
+      "goals": 0,
+      "assists": 0,
+      "minutes": 0,
+      "position": "GK"
+    },
+    {
+      "name": "Kameli Keresoni",
+      "rank": 276,
+      "team": "FIJ",
+      "goals": 0,
+      "assists": 0,
+      "minutes": 0,
+      "position": "GK"
+    },
+    {
+      "name": "Rento Kida",
+      "rank": 276,
+      "team": "JPN",
+      "goals": 0,
+      "assists": 0,
+      "minutes": 0,
+      "position": "GK"
+    },
+    {
+      "name": "Kim Gunho",
+      "rank": 276,
+      "team": "KOR",
+      "goals": 0,
+      "assists": 0,
+      "minutes": 0,
+      "position": "GK"
+    },
+    {
+      "name": "Pierrick Konan",
+      "rank": 276,
+      "team": "CIV",
+      "goals": 0,
+      "assists": 0,
+      "minutes": 0,
+      "position": "GK"
+    },
+    {
+      "name": "Victor Kroes",
+      "rank": 276,
+      "team": "ROU",
+      "goals": 0,
+      "assists": 0,
+      "minutes": 0,
+      "position": "GK"
+    },
+    {
+      "name": "Sebastian Leiva",
+      "rank": 276,
+      "team": "CRC",
+      "goals": 0,
+      "assists": 0,
+      "minutes": 0,
+      "position": "GK"
+    },
+    {
+      "name": "Esteban Levaux",
+      "rank": 276,
+      "team": "BEL",
+      "goals": 0,
+      "assists": 0,
+      "minutes": 0,
+      "position": "GK"
+    },
+    {
+      "name": "Luis Lopez",
+      "rank": 276,
+      "team": "PAN",
+      "goals": 0,
+      "assists": 0,
+      "minutes": 0,
+      "position": "GK"
+    },
+    {
+      "name": "Christian Lupo",
+      "rank": 276,
+      "team": "ITA",
+      "goals": 0,
+      "assists": 0,
+      "minutes": 0,
+      "position": "GK"
+    },
+    {
+      "name": "Alhousseini Maiga",
+      "rank": 276,
+      "team": "MLI",
+      "goals": 0,
+      "assists": 0,
+      "minutes": 0,
+      "position": "FW"
+    },
+    {
+      "name": "Will Martin",
+      "rank": 276,
+      "team": "NZL",
+      "goals": 0,
+      "assists": 0,
+      "minutes": 0,
+      "position": "GK"
+    },
+    {
+      "name": "Kemal Mattocks",
+      "rank": 276,
+      "team": "JAM",
+      "goals": 0,
+      "assists": 0,
+      "minutes": 0,
+      "position": "GK"
+    },
+    {
+      "name": "Danilo Mijatovic",
+      "rank": 276,
+      "team": "MNE",
+      "goals": 0,
+      "assists": 0,
+      "minutes": 0,
+      "position": "GK"
+    },
+    {
+      "name": "George Moloney",
+      "rank": 276,
+      "team": "IRL",
+      "goals": 0,
+      "assists": 0,
+      "minutes": 0,
+      "position": "GK"
+    },
+    {
+      "name": "Bertram Morgenstjaerne",
+      "rank": 276,
+      "team": "DEN",
+      "goals": 0,
+      "assists": 0,
+      "minutes": 0,
+      "position": "GK"
+    },
+    {
+      "name": "Adrian Mukwanga",
+      "rank": 276,
+      "team": "UGA",
+      "goals": 0,
+      "assists": 0,
+      "minutes": 0,
+      "position": "GK"
+    },
+    {
+      "name": "Ssali Mwesigwa",
+      "rank": 276,
+      "team": "UGA",
+      "goals": 0,
+      "assists": 0,
+      "minutes": 0,
+      "position": "DF"
+    },
+    {
+      "name": "Abrahman Vuai Nassoro",
+      "rank": 276,
+      "team": "TAN",
+      "goals": 0,
+      "assists": 0,
+      "minutes": 0,
+      "position": "GK"
+    },
+    {
+      "name": "Ratu Natirivi",
+      "rank": 276,
+      "team": "FIJ",
+      "goals": 0,
+      "assists": 0,
+      "minutes": 0,
+      "position": "GK"
+    },
+    {
+      "name": "Hugo Ng",
+      "rank": 276,
+      "team": "AUS",
+      "goals": 0,
+      "assists": 0,
+      "minutes": 0,
+      "position": "GK"
+    },
+    {
+      "name": "Viet Dung",
+      "rank": 276,
+      "team": "VIE",
+      "goals": 0,
+      "assists": 0,
+      "minutes": 0,
+      "position": "GK"
+    },
+    {
+      "name": "Georgios Nikolaidis",
+      "rank": 276,
+      "team": "GRE",
+      "goals": 0,
+      "assists": 0,
+      "minutes": 0,
+      "position": "GK"
+    },
+    {
+      "name": "Josip Panduric",
+      "rank": 276,
+      "team": "CRO",
+      "goals": 0,
+      "assists": 0,
+      "minutes": 0,
+      "position": "GK"
+    },
+    {
+      "name": "Thiago Parga",
+      "rank": 276,
+      "team": "ARG",
+      "goals": 0,
+      "assists": 0,
+      "minutes": 0,
+      "position": "GK"
+    },
+    {
+      "name": "Cruz Pietersen",
+      "rank": 276,
+      "team": "NZL",
+      "goals": 0,
+      "assists": 0,
+      "minutes": 0,
+      "position": "FW"
+    },
+    {
+      "name": "Matej Pribisic",
+      "rank": 276,
+      "team": "SRB",
+      "goals": 0,
+      "assists": 0,
+      "minutes": 0,
+      "position": "GK"
+    },
+    {
+      "name": "Paul Qaeze",
+      "rank": 276,
+      "team": "NCL",
+      "goals": 0,
+      "assists": 0,
+      "minutes": 0,
+      "position": "GK"
+    },
+    {
+      "name": "Qin Ziniu",
+      "rank": 276,
+      "team": "CHN",
+      "goals": 0,
+      "assists": 0,
+      "minutes": 0,
+      "position": "GK"
+    },
+    {
+      "name": "Juan Quesada",
+      "rank": 276,
+      "team": "HON",
+      "goals": 0,
+      "assists": 0,
+      "minutes": 0,
+      "position": "GK"
+    },
+    {
+      "name": "Muhammadrahim Rahmonov",
+      "rank": 276,
+      "team": "TJK",
+      "goals": 0,
+      "assists": 0,
+      "minutes": 0,
+      "position": "GK"
     }
   ]
 }
