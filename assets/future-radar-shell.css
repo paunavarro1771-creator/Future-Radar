@@ -1,3 +1,4 @@
+@import url("https://fonts.googleapis.com/css2?family=Inter:wght@400;500;600&family=Space+Grotesk:wght@600;700&display=swap");
 /* Future Radar FC · compact scouting shell. Preserves existing palette. */
 :root{--fr-accent:var(--green,#2de58b);--fr-muted:#91a59a}
 html{scroll-padding-top:92px}
