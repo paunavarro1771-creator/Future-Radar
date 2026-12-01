@@ -5,11 +5,19 @@
  const norm=s=>String(s??'').normalize('NFD').replace(/[\u0300-\u036f]/g,'').toLowerCase();
  const safe=s=>String(s??'').replace(/[&<>"']/g,c=>({'&':'&amp;','<':'&lt;','>':'&gt;','"':'&quot;',"'":'&#39;'}[c]));
  const wrapper=document.createElement('div');wrapper.className='fr-search';
- wrapper.innerHTML='<label class="fr-sr" for="fr-global-search">Buscar jugadores, canteras o selecciones</label><input id="fr-global-search" class="fr-search-input" type="search" placeholder="Buscar en Future Radar…  /" autocomplete="off" aria-controls="fr-search-results" aria-expanded="false"><div id="fr-search-results" class="fr-search-panel" role="listbox" hidden></div>';
+ wrapper.innerHTML='<label class="fr-sr" for="fr-global-search">Buscar jugadores, canteras o selecciones</label><input id="fr-global-search" class="fr-search-input" type="search" placeholder="Jugador, club o selección" autocomplete="off" aria-controls="fr-search-results" aria-expanded="false"><div id="fr-search-results" class="fr-search-panel" role="listbox" hidden></div>';
  nav.append(wrapper);
  const input=$('input',wrapper),panel=$('.fr-search-panel',wrapper);
  for(const a of document.querySelectorAll('header .navlinks a'))if(new URL(a.href,location.href).pathname===location.pathname)a.setAttribute('aria-current','page');
- const season=document.createElement('span');season.className='fr-season';season.textContent='SEASON 2026/27';nav.append(season);
+ const links=$('.navlinks',nav);
+ if(links){
+ const items=[['Inicio','/','M3 10 12 3 21 10V21H3Z'],['Ranking','/rankings/','M4 20V12H8V20M10 20V4H14V20M16 20V8H20V20'],['Jugadores','/players/','M12 12a4 4 0 1 0 0-8 4 4 0 0 0 0 8M4 21v-2a8 8 0 0 1 16 0v2'],['Canteras','/academies/','M3 21V7L12 3 21 7V21ZM9 21V14H15V21'],['Competiciones','/competitions/','M7 3H17V10a5 5 0 0 1-10 0ZM7 5H3V8a4 4 0 0 0 4 4M17 5H21V8a4 4 0 0 1-4 4M12 15V21M8 21H16'],['Informes','/reports/','M5 3H19V21H5ZM8 8H16M8 12H16M8 16H13']];
+ links.innerHTML=items.map(([name,url,d])=>'<a href="'+url+'" '+(name==='Canteras'?'class="fr-desktop-only" ':'')+((url==='/'?location.pathname==='/':location.pathname.startsWith(url))||(name==='Competiciones'&&location.pathname.startsWith('/matches'))?'aria-current="page"':'')+'><svg viewBox="0 0 24 24" fill="none" stroke="currentColor" stroke-width="1.6" aria-hidden="true"><path d="'+d+'"/></svg><span>'+name+'</span></a>').join('');
+ }
+ const toggle=document.createElement('button');toggle.type='button';toggle.className='fr-search-toggle';toggle.setAttribute('aria-label','Abrir buscador');toggle.innerHTML='<svg viewBox="0 0 24 24" width="22" height="22" fill="none" stroke="currentColor" stroke-width="2" aria-hidden="true"><circle cx="10" cy="10" r="6"/><path d="m15 15 6 6"/></svg>';nav.append(toggle);
+ function openSearch(){wrapper.classList.add('fr-search-open');input.focus()}
+ toggle.addEventListener('click',()=>{if(wrapper.classList.contains('fr-search-open')){wrapper.classList.remove('fr-search-open');panel.hidden=true;input.setAttribute('aria-expanded','false')}else openSearch()});
+ const brand=$('.brand',nav);if(brand)brand.innerHTML='<svg width="36" height="36" viewBox="0 0 36 36" aria-hidden="true"><circle cx="18" cy="18" r="16" fill="none" stroke="#2A3530"/><circle cx="18" cy="18" r="9" fill="none" stroke="#2A3530"/><path d="M18 18V2A16 16 0 0 1 31 9Z" fill="#00FF88" opacity=".18"/><path d="M18 18 31 9" stroke="#00FF88"/><circle cx="25" cy="13" r="2" fill="#00FF88"/></svg><span class="brand-name">FUTURE RADAR</span>';
  let index=[],loaded=false,pending=null;
  async function load(){
   if(loaded)return;
@@ -45,7 +53,7 @@
  }
  input.addEventListener('focus',()=>{load().then(render).catch(()=>{panel.innerHTML='<div class="fr-search-empty">No se han podido cargar los datos</div>';panel.hidden=false})});
  input.addEventListener('input',render);
- document.addEventListener('keydown',e=>{if(e.key==='/'&&!/input|textarea/i.test(document.activeElement.tagName)){e.preventDefault();input.focus()}if(e.key==='Escape'){panel.hidden=true;input.setAttribute('aria-expanded','false')}});
+ document.addEventListener('keydown',e=>{if(((e.metaKey||e.ctrlKey)&&e.key.toLowerCase()==='k')||(e.key==='/'&&!/input|textarea/i.test(document.activeElement.tagName))){e.preventDefault();openSearch()}if(e.key==='Escape'){wrapper.classList.remove('fr-search-open');panel.hidden=true;input.setAttribute('aria-expanded','false')}});
  document.addEventListener('pointerdown',e=>{if(!wrapper.contains(e.target)){panel.hidden=true;input.setAttribute('aria-expanded','false')}});
  const urlQ=new URLSearchParams(location.search).get('q');
  if(urlQ){const local=location.pathname.startsWith('/players')?'playerSearch':location.pathname.startsWith('/academies')?'academySearch':location.pathname.startsWith('/competitions/fifa-u17-world-cup')?'u17TeamSearch':null;
