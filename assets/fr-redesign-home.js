@@ -1,0 +1,17 @@
+(()=>{'use strict';
+const $=id=>document.getElementById(id),esc=v=>String(v??'—').replace(/[&<>"']/g,c=>({'&':'&amp;','<':'&lt;','>':'&gt;','"':'&quot;',"'":'&#39;'}[c])),num=v=>typeof v==='number'&&Number.isFinite(v)&&v>=0&&v<=100,slug=p=>String(p.name).normalize('NFD').replace(/[\u0300-\u036f]/g,'').toLowerCase().replace(/[^a-z0-9]+/g,'-').replace(/^-|-$/g,'')+'-'+String(p.dateOfBirth||'').replace(/[^0-9]/g,'');
+let players=[];
+function rank(age){const rows=players.filter(p=>num(p.currentLevel)&&num(p.prospectScore)&&(age==='all'||(typeof p.age==='number'&&p.age<=Number(age)))).map(p=>({...p,score:(p.currentLevel+p.prospectScore)/2})).sort((a,b)=>b.score-a.score).slice(0,10);$('fr-home-ranking').innerHTML=rows.length?rows.map((p,i)=>'<a class="fr-home-rank" href="/players/'+esc(slug(p))+'/"><span>'+ (i+1)+'</span><span>'+esc(p.name)+'<br><small>'+esc(p.club)+' · '+esc(p.position)+' · '+esc(p.age)+'</small></span><span><strong>'+p.score.toFixed(1)+'</strong><br><small>≈ Estimación FR</small></span></a>').join(''):'<p>— <span class="fr-data-insufficient">Datos insuficientes</span></p><p>No hay evaluaciones completas de nivel actual y proyección para esta categoría.</p>'}
+document.querySelectorAll('[data-age]').forEach(b=>b.addEventListener('click',()=>{document.querySelectorAll('[data-age]').forEach(x=>x.setAttribute('aria-pressed',String(x===b)));rank(b.dataset.age)}));
+Promise.allSettled(['players','youth','u17'].map(k=>FutureRadarData.load(k))).then(([p,y,u])=>{
+players=p.status==='fulfilled'&&Array.isArray(p.value)?p.value:[];if(p.status==='fulfilled')$('fr-count').textContent=players.length.toLocaleString('es-ES');rank('all');
+const youth=y.status==='fulfilled'?y.value:null,world=u.status==='fulfilled'?u.value:null;
+$('fr-competitions-count').textContent=[youth,world].filter(Boolean).length||'—';
+$('fr-updated').textContent=[youth?.lastUpdated,world?.lastVerified].filter(Boolean).sort().pop()||'—';
+$('fr-youth-phase').textContent=youth?.phase||'no disponible';$('fr-youth-count').textContent=p.status==='fulfilled'?players.filter(x=>x.youthLeagueStats).length+' perfiles con estadísticas':'—';
+const teams=new Map((world?.teams||[]).map(t=>[t.code,t.name]));const matches=[...(youth?.matches||[]).map(m=>({...m,competition:'UEFA Youth League',phase:'Jornada '+m.matchday})),...(world?.matches||[]).map(m=>({...m,home:teams.get(m.home)||m.home,away:teams.get(m.away)||m.away,competition:'FIFA U-17 World Cup',phase:m.stage}))];
+const today=new Date().toISOString().slice(0,10),finished=m=>Number.isInteger(m.homeScore)&&Number.isInteger(m.awayScore)&&['FT','finished','completed','final'].includes(m.status);
+function render(id,rows,done){$(id).innerHTML=rows.length?rows.map(m=>'<div class="fr-home-match"><span>'+esc(m.home)+'</span><b>'+esc(done?m.homeScore+' – '+m.awayScore:m.timeQatar?m.timeQatar+' AST':m.time?m.time+' CET':'—')+'</b><span>'+esc(m.away)+'</span><small>'+esc(m.date)+' · '+esc(m.competition)+' · '+esc(m.phase)+'</small></div>').join(''):'<p>— No disponible</p>'}
+render('fr-recent',matches.filter(finished).sort((a,b)=>b.date.localeCompare(a.date)).slice(0,5),true);render('fr-upcoming',matches.filter(m=>!finished(m)&&m.date>=today&&['scheduled','UPCOMING'].includes(m.status)).sort((a,b)=>a.date.localeCompare(b.date)).slice(0,5),false);
+}).catch(()=>{['fr-home-ranking','fr-recent','fr-upcoming'].forEach(id=>$(id).textContent='— No disponible')});
+})();
