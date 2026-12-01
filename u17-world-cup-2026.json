@@ -1016,6 +1016,182 @@
       "pitch": 9,
       "status": "scheduled",
       "stage": "group"
+    },
+    {
+      "number": 73,
+      "date": "2026-11-30",
+      "home": "ESP",
+      "away": "UZB",
+      "timeQatar": "18:30",
+      "pitch": 8,
+      "status": "scheduled",
+      "stage": "round-of-32",
+      "sourceUrl": "https://www.fifa.com/en/tournaments/mens/u17worldcup/qatar-2026/articles/last-32-fixtures-confirmed"
+    },
+    {
+      "number": 74,
+      "date": "2026-12-01",
+      "home": "KOR",
+      "away": "JPN",
+      "timeQatar": "16:00",
+      "pitch": 1,
+      "status": "scheduled",
+      "stage": "round-of-32",
+      "sourceUrl": "https://www.fifa.com/en/tournaments/mens/u17worldcup/qatar-2026/articles/last-32-fixtures-confirmed"
+    },
+    {
+      "number": 75,
+      "date": "2026-11-30",
+      "home": "ITA",
+      "away": "TJK",
+      "timeQatar": "15:30",
+      "pitch": 4,
+      "status": "scheduled",
+      "stage": "round-of-32",
+      "sourceUrl": "https://www.fifa.com/en/tournaments/mens/u17worldcup/qatar-2026/articles/last-32-fixtures-confirmed"
+    },
+    {
+      "number": 76,
+      "date": "2026-12-01",
+      "home": "MLI",
+      "away": "DOM",
+      "timeQatar": "15:30",
+      "pitch": 9,
+      "status": "scheduled",
+      "stage": "round-of-32",
+      "sourceUrl": "https://www.fifa.com/en/tournaments/mens/u17worldcup/qatar-2026/articles/last-32-fixtures-confirmed"
+    },
+    {
+      "number": 77,
+      "date": "2026-12-01",
+      "home": "GRE",
+      "away": "ECU",
+      "timeQatar": "17:30",
+      "pitch": 3,
+      "status": "scheduled",
+      "stage": "round-of-32",
+      "sourceUrl": "https://www.fifa.com/en/tournaments/mens/u17worldcup/qatar-2026/articles/last-32-fixtures-confirmed"
+    },
+    {
+      "number": 78,
+      "date": "2026-11-30",
+      "home": "BRA",
+      "away": "MOZ",
+      "timeQatar": "16:00",
+      "pitch": 1,
+      "status": "scheduled",
+      "stage": "round-of-32",
+      "sourceUrl": "https://www.fifa.com/en/tournaments/mens/u17worldcup/qatar-2026/articles/last-32-fixtures-confirmed"
+    },
+    {
+      "number": 79,
+      "date": "2026-12-01",
+      "home": "SRB",
+      "away": "CHN",
+      "timeQatar": "16:30",
+      "pitch": 5,
+      "status": "scheduled",
+      "stage": "round-of-32",
+      "sourceUrl": "https://www.fifa.com/en/tournaments/mens/u17worldcup/qatar-2026/articles/last-32-fixtures-confirmed"
+    },
+    {
+      "number": 80,
+      "date": "2026-11-30",
+      "home": "CRO",
+      "away": "URU",
+      "timeQatar": "15:30",
+      "pitch": 9,
+      "status": "scheduled",
+      "stage": "round-of-32",
+      "sourceUrl": "https://www.fifa.com/en/tournaments/mens/u17worldcup/qatar-2026/articles/last-32-fixtures-confirmed"
+    },
+    {
+      "number": 81,
+      "date": "2026-11-30",
+      "home": "MEX",
+      "away": "ARG",
+      "timeQatar": "18:00",
+      "pitch": 2,
+      "status": "scheduled",
+      "stage": "round-of-32",
+      "sourceUrl": "https://www.fifa.com/en/tournaments/mens/u17worldcup/qatar-2026/articles/last-32-fixtures-confirmed"
+    },
+    {
+      "number": 82,
+      "date": "2026-12-01",
+      "home": "FRA",
+      "away": "UGA",
+      "timeQatar": "18:30",
+      "pitch": 7,
+      "status": "scheduled",
+      "stage": "round-of-32",
+      "sourceUrl": "https://www.fifa.com/en/tournaments/mens/u17worldcup/qatar-2026/articles/last-32-fixtures-confirmed"
+    },
+    {
+      "number": 83,
+      "date": "2026-11-30",
+      "home": "CHI",
+      "away": "MAR",
+      "timeQatar": "18:30",
+      "pitch": 7,
+      "status": "scheduled",
+      "stage": "round-of-32",
+      "sourceUrl": "https://www.fifa.com/en/tournaments/mens/u17worldcup/qatar-2026/articles/last-32-fixtures-confirmed"
+    },
+    {
+      "number": 84,
+      "date": "2026-12-01",
+      "home": "AUS",
+      "away": "SEN",
+      "timeQatar": "15:30",
+      "pitch": 4,
+      "status": "scheduled",
+      "stage": "round-of-32",
+      "sourceUrl": "https://www.fifa.com/en/tournaments/mens/u17worldcup/qatar-2026/articles/last-32-fixtures-confirmed"
+    },
+    {
+      "number": 85,
+      "date": "2026-12-01",
+      "home": "VEN",
+      "away": "ALG",
+      "timeQatar": "18:30",
+      "pitch": 8,
+      "status": "scheduled",
+      "stage": "round-of-32",
+      "sourceUrl": "https://www.fifa.com/en/tournaments/mens/u17worldcup/qatar-2026/articles/last-32-fixtures-confirmed"
+    },
+    {
+      "number": 86,
+      "date": "2026-11-30",
+      "home": "BEL",
+      "away": "KSA",
+      "timeQatar": "16:30",
+      "pitch": 5,
+      "status": "scheduled",
+      "stage": "round-of-32",
+      "sourceUrl": "https://www.fifa.com/en/tournaments/mens/u17worldcup/qatar-2026/articles/last-32-fixtures-confirmed"
+    },
+    {
+      "number": 87,
+      "date": "2026-12-01",
+      "home": "EGY",
+      "away": "COL",
+      "timeQatar": "18:00",
+      "pitch": 2,
+      "status": "scheduled",
+      "stage": "round-of-32",
+      "sourceUrl": "https://www.fifa.com/en/tournaments/mens/u17worldcup/qatar-2026/articles/last-32-fixtures-confirmed"
+    },
+    {
+      "number": 88,
+      "date": "2026-11-30",
+      "home": "IRL",
+      "away": "CIV",
+      "timeQatar": "17:30",
+      "pitch": 3,
+      "status": "scheduled",
+      "stage": "round-of-32",
+      "sourceUrl": "https://www.fifa.com/en/tournaments/mens/u17worldcup/qatar-2026/articles/last-32-fixtures-confirmed"
     }
   ],
   "officialSources": {
@@ -1026,5 +1202,5 @@
     "fifaSquads": "https://fdp.fifa.org/assetspublic/ce303/pdf/SquadLists-Spanish.pdf"
   },
   "squadStatus": "official_fifa_pdf_imported_on_demand",
-  "lastVerified": "2026-11-17"
+  "lastVerified": "2026-12-01"
 }
