@@ -193,16 +193,16 @@ function u17Flag(team,extraClass='u17-flag'){return '<img class="'+extraClass+'"
 function renderU17Fixtures(){
  const date=document.getElementById('u17Date').value,group=document.getElementById('u17Group').value,term=document.getElementById('u17TeamSearch').value.trim().toLowerCase();
  const groups=new Map(u17Data.teams.map(t=>[t.code,t.group]));
- const list=u17Data.matches.filter(m=>(date==='ALL'||m.date===date)&&(group==='ALL'||groups.get(m.home)===group)&&(!term||[m.home,m.away].some(code=>{const t=u17Team(code);return (t?.name+' '+code).toLowerCase().includes(term)})));
+ const list=u17Data.matches.filter(m=>(date==='ALL'||m.date===date)&&(group==='ALL'||(group==='KO'?m.stage!=='group':m.stage==='group'&&groups.get(m.home)===group))&&(!term||[m.home,m.away].some(code=>{const t=u17Team(code);return (t?.name+' '+code).toLowerCase().includes(term)})));
  document.getElementById('u17Fixtures').innerHTML=list.length?list.map(m=>{
   const home=u17Team(m.home),away=u17Team(m.away),live=u17CompetitionLiveMatches[u17CompetitionMatchKey(m.date,m.home,m.away)];
   const hasScore=live&&live.homeScore!==null&&live.awayScore!==null;
-  const score=hasScore?live.homeScore+' - '+live.awayScore:'VS';
+  const score=hasScore?live.homeScore+' - '+live.awayScore+(live.homePenalties!=null?' ('+live.homePenalties+'-'+live.awayPenalties+' pen.)':''):'VS';
   const isLive=live?.status==='LIVE',finished=live?.status==='FT';
   const state=isLive?(live.statusDescription||'EN DIRECTO'):(finished?'FINALIZADO':live?.status==='POSTPONED'?'APLAZADO':live?.status==='CANCELLED'?'CANCELADO':'PROGRAMADO');
   const minute=isLive&&live.minute!==null?' · '+live.minute+"'":'';
   const matchIndex=u17Data.matches.indexOf(m);
-  return '<article class="u17-match '+(isLive?'u17-match-live':'')+'" tabindex="0" role="button" data-u17-match="'+matchIndex+'"><div class="u17-match-time">'+m.timeQatar+'<small>'+u17DateLabel(m.date)+'</small></div><div class="u17-match-teams"><div class="u17-match-side">'+u17Flag(home,'u17-match-flag')+'<b>'+home.name+'</b></div><span class="u17-match-score-live">'+score+'</span><div class="u17-match-side">'+u17Flag(away,'u17-match-flag')+'<b>'+away.name+'</b></div></div><div class="u17-match-meta">'+state+minute+'<br>Grupo '+groups.get(m.home)+' · Campo '+m.pitch+'<span class="u17-match-open">VER FICHA ↗</span></div></article>';
+  return '<article class="u17-match '+(isLive?'u17-match-live':'')+'" tabindex="0" role="button" data-u17-match="'+matchIndex+'"><div class="u17-match-time">'+m.timeQatar+'<small>'+u17DateLabel(m.date)+'</small></div><div class="u17-match-teams"><div class="u17-match-side">'+u17Flag(home,'u17-match-flag')+'<b>'+home.name+'</b></div><span class="u17-match-score-live">'+score+'</span><div class="u17-match-side">'+u17Flag(away,'u17-match-flag')+'<b>'+away.name+'</b></div></div><div class="u17-match-meta">'+state+minute+'<br>'+(m.stage==='round-of-32'?'Dieciseisavos':m.stage==='group'?'Grupo '+groups.get(m.home):esc(m.stage))+' · Campo '+m.pitch+'<span class="u17-match-open">VER FICHA ↗</span></div></article>';
  }).join(''):'<div class="empty">No hay partidos para estos filtros.</div>';
 }
 function renderU17MatchDetail(payload,m){
