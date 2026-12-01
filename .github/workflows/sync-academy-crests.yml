@@ -1,0 +1,28 @@
+name: Sync academy crests
+on:
+  workflow_dispatch:
+  schedule:
+    - cron: '25 3 * * 1'
+permissions:
+  contents: write
+concurrency:
+  group: academy-crests
+  cancel-in-progress: false
+jobs:
+  sync:
+    runs-on: ubuntu-latest
+    timeout-minutes: 45
+    steps:
+      - uses: actions/checkout@v4
+      - uses: actions/setup-python@v5
+        with:
+          python-version: '3.12'
+      - run: python scripts/sync_academy_crests.py
+      - run: |
+          git add data/academy-crests.json
+          if git diff --cached --quiet; then exit 0; fi
+          git config user.name "future-radar-bot"
+          git config user.email "future-radar-bot@users.noreply.github.com"
+          git commit -m "data: sync academy crest catalogue"
+          git pull --rebase
+          git push
