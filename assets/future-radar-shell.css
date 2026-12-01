@@ -138,3 +138,29 @@ html,body{max-width:100%;overflow-x:clip}
 #u17Groups .u17-group-team .u17-pos{flex:0 0 13px}
 @media(max-width:1050px){#u17Groups.u17-groups{grid-template-columns:repeat(2,minmax(0,1fr))}}
 @media(max-width:650px){#u17Groups.u17-groups{grid-template-columns:minmax(0,1fr)}}
+
+
+/* Mobile-first touch layouts */
+@media(max-width:720px){
+html{scroll-padding-top:120px}body{padding-bottom:calc(94px + env(safe-area-inset-bottom))}
+.wrap{width:calc(100% - 24px)!important;max-width:100%}
+header{backdrop-filter:none!important}
+header .nav{height:auto!important;min-height:0!important;gap:8px!important;padding-block:9px!important;flex-wrap:wrap}
+header .brand-mark{width:34px!important;height:34px!important}
+header .navlinks{position:fixed;bottom:0;left:0;right:0;display:grid!important;grid-template-columns:repeat(4,minmax(0,1fr));gap:2px!important;padding:5px 6px calc(5px + env(safe-area-inset-bottom));background:#0b1410;border-top:1px solid #304537;overflow:visible!important;width:100%;z-index:1002}
+header .navlinks a{display:flex;align-items:center;justify-content:center;text-align:center;white-space:normal!important;font-size:11px!important;line-height:1.2;min-height:40px;padding:4px 2px!important}
+.fr-search{flex:1 1 100%;width:100%!important;min-width:0;margin:0}.fr-search-input{font-size:16px!important}.fr-search-panel{width:100%!important;max-height:55dvh}.fr-season,.topline{display:none!important}
+.hero{padding:30px 0!important}.hero-grid,.ranking-intro{grid-template-columns:minmax(0,1fr)!important;gap:16px!important}h1{font-size:clamp(32px,9vw,46px)!important;letter-spacing:-1.5px!important}
+.section{padding:28px 0!important}.section-head{display:flex!important;flex-direction:column;align-items:stretch!important;gap:12px!important}.section-head h2{font-size:26px!important}.section-desc{font-size:13px!important}
+.controls,.ranking-filters,.youth-calendar-filters,.u17-squad-tools{display:grid!important;grid-template-columns:repeat(2,minmax(0,1fr));gap:8px!important;width:100%}
+.controls input,.ranking-filters input,.youth-calendar-filters input,.u17-squad-tools input{grid-column:1/-1}
+.control{width:100%!important;min-width:0!important;max-width:100%;min-height:44px!important;font-size:16px!important}
+.player-grid,#canteras .academy-grid{grid-template-columns:repeat(2,minmax(0,1fr))!important}.player-card{min-width:0;padding:9px!important}.player-name{font-size:13px!important;overflow-wrap:anywhere}.player-main{gap:6px!important}.player-main .crest{width:30px!important;height:30px!important}.player-meta{flex-wrap:wrap;gap:5px!important;font-size:9px!important}
+#canteras .academy-card{min-width:0;padding:8px!important;gap:6px!important}#canteras .academy-card strong{overflow-wrap:anywhere}
+.u17-stats{grid-template-columns:repeat(2,minmax(0,1fr))!important;gap:8px!important}
+.u17-tabs,.ranking-tabs{display:flex!important;overflow-x:auto;flex-wrap:nowrap!important;gap:6px!important;padding-bottom:5px}.u17-tab,.ranking-tab{flex:0 0 auto;min-height:44px;white-space:nowrap}
+.u17-match{grid-template-columns:1fr!important;gap:7px!important;padding:11px!important}.u17-match-time{display:flex;gap:8px;align-items:center}.u17-match-teams{grid-template-columns:minmax(0,1fr) minmax(54px,auto) minmax(0,1fr)!important}.u17-match-side b{white-space:normal!important;overflow-wrap:anywhere;line-height:1.25}.u17-match-side{font-size:12px!important}.u17-match-score-live{white-space:normal!important}.u17-match-meta{grid-column:1;justify-content:space-between}
+.u17-detail-modal,.youth-match-dialog{width:100%!important;max-width:100%!important;max-height:100dvh!important;border-radius:0!important;padding:14px!important}.u17-detail-overlay,.youth-match-modal{padding:0!important}.u17-detail-tabs button,.fr-match-tabs button{min-height:44px}
+.ranking-table-wrap{max-width:100%;overflow-x:auto!important}.ranking-table th{position:static!important}.footer-inner{flex-wrap:wrap;gap:8px}
+}
+@media(max-width:360px){.player-grid,#canteras .academy-grid{grid-template-columns:1fr!important}}
