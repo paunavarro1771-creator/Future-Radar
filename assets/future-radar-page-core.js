@@ -67,6 +67,7 @@ const playerPhotoCache=new Map(),playerPhotoQueue=[];let playerPhotoWorkers=0,pl
 function playerPhotoKey(p){return String(p.name||'').trim()+'|'+String(p.dateOfBirth||'');}
 function normalizePlayerName(v){return String(v||'').normalize('NFD').replace(/[\u0300-\u036f]/g,'').toLowerCase().replace(/[^a-z0-9]+/g,' ').trim();}
 async function findPlayerPhoto(p){
+  if(p.photoUrl && /^https:\/\/assets\.arsenal\.com\//.test(p.photoUrl))return p.photoUrl;
   const name=String(p.name||'').trim();if(!name)return null;
   const officialProfile=officialPlayerProfiles[name];if(officialProfile)return '/api/player-photo?profile='+encodeURIComponent(officialProfile);
   const searchUrl='https://www.wikidata.org/w/api.php?action=wbsearchentities&search='+encodeURIComponent(name)+'&language=en&uselang=en&type=item&limit=8&format=json&origin=*';
