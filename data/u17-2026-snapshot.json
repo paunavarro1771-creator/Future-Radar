@@ -1,7 +1,7 @@
 {
   "competitionId": "fifa-u17-world-cup-2026",
   "schemaVersion": 1,
-  "archivedAt": "2026-12-02T08:55:13.489Z",
+  "archivedAt": "2026-12-02T11:27:44.288Z",
   "source": "Existing Future Radar provider aggregator",
   "realtime": false,
   "partial": true,
@@ -4685,15 +4685,15 @@
         "id": "national:AUS:u17",
         "code": "AUS",
         "name": "Australia Women",
-        "score": 0
+        "score": 1
       },
       "away": {
         "id": "national:COL:u17",
         "code": "COL",
         "name": "Colombia W",
-        "score": 0
+        "score": 1
       },
-      "status": "LIVE",
+      "status": "FT",
       "kickoff": null,
       "source": "existing_u17_aggregator",
       "sourceType": "unofficial_public_endpoint",
@@ -4702,12 +4702,12 @@
         "id": "1886445",
         "home": "Australia Women",
         "away": "Colombia W",
-        "homeScore": 0,
-        "awayScore": 0,
-        "status": "LIVE",
-        "statusDescription": "8'",
-        "minute": "8",
-        "startTimestamp": 1796201691,
+        "homeScore": 1,
+        "awayScore": 1,
+        "status": "FT",
+        "statusDescription": "FT",
+        "minute": null,
+        "startTimestamp": null,
         "date": "2026-12-02",
         "homeCode": "AUS",
         "awayCode": "COL",
@@ -4718,7 +4718,7 @@
         "sourceUrl": "https://www.livescore.com/"
       },
       "scheduleOnly": false,
-      "archivedAt": "2026-12-02T08:55:13.489Z"
+      "archivedAt": "2026-12-02T11:27:44.288Z"
     },
     {
       "id": "2026-12-02:PAN:HAI",
