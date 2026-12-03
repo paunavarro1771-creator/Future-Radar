@@ -1,7 +1,7 @@
 {
   "competitionId": "fifa-u17-world-cup-2026",
   "schemaVersion": 1,
-  "archivedAt": "2026-12-03T14:30:00.295Z",
+  "archivedAt": "2026-12-03T17:15:16.378Z",
   "source": "Existing Future Radar provider aggregator",
   "realtime": false,
   "partial": true,
@@ -4771,15 +4771,15 @@
         "id": "national:BRA:u17",
         "code": "BRA",
         "name": "Brazil U17",
-        "score": null
+        "score": 2
       },
       "away": {
         "id": "national:MAR:u17",
         "code": "MAR",
         "name": "Morocco U17",
-        "score": null
+        "score": 0
       },
-      "status": "SCHEDULED",
+      "status": "FT",
       "kickoff": null,
       "source": "existing_u17_aggregator",
       "sourceType": "unofficial_public_endpoint",
@@ -4788,10 +4788,10 @@
         "id": "1924008",
         "home": "Brazil U17",
         "away": "Morocco U17",
-        "homeScore": null,
-        "awayScore": null,
-        "status": "SCHEDULED",
-        "statusDescription": "NS",
+        "homeScore": 2,
+        "awayScore": 0,
+        "status": "FT",
+        "statusDescription": "FT",
         "minute": null,
         "startTimestamp": null,
         "date": "2026-12-03",
@@ -4804,7 +4804,7 @@
         "sourceUrl": "https://www.livescore.com/"
       },
       "scheduleOnly": false,
-      "archivedAt": "2026-11-30T19:28:14.194Z"
+      "archivedAt": "2026-12-03T17:15:16.378Z"
     },
     {
       "id": "2026-12-03:CRO:ARG",
@@ -4814,15 +4814,15 @@
         "id": "national:CRO:u17",
         "code": "CRO",
         "name": "Croatia U17",
-        "score": 1
+        "score": 2
       },
       "away": {
         "id": "national:ARG:u17",
         "code": "ARG",
         "name": "Argentina U17",
-        "score": 1
+        "score": 4
       },
-      "status": "LIVE",
+      "status": "FT",
       "kickoff": null,
       "source": "existing_u17_aggregator",
       "sourceType": "unofficial_public_endpoint",
@@ -4831,12 +4831,12 @@
         "id": "1924007",
         "home": "Croatia U17",
         "away": "Argentina U17",
-        "homeScore": 1,
-        "awayScore": 1,
-        "status": "LIVE",
-        "statusDescription": "29'",
-        "minute": "29",
-        "startTimestamp": 1796308148,
+        "homeScore": 2,
+        "awayScore": 4,
+        "status": "FT",
+        "statusDescription": "FT",
+        "minute": null,
+        "startTimestamp": null,
         "date": "2026-12-03",
         "homeCode": "CRO",
         "awayCode": "ARG",
@@ -4847,7 +4847,7 @@
         "sourceUrl": "https://www.livescore.com/"
       },
       "scheduleOnly": false,
-      "archivedAt": "2026-12-03T14:30:00.295Z"
+      "archivedAt": "2026-12-03T17:15:16.378Z"
     },
     {
       "id": "2026-12-03:ITA:BEL",
@@ -4865,7 +4865,7 @@
         "name": "Belgium U17",
         "score": 0
       },
-      "status": "LIVE",
+      "status": "FT",
       "kickoff": null,
       "source": "existing_u17_aggregator",
       "sourceType": "unofficial_public_endpoint",
@@ -4876,10 +4876,10 @@
         "away": "Belgium U17",
         "homeScore": 2,
         "awayScore": 0,
-        "status": "LIVE",
-        "statusDescription": "74'",
-        "minute": "74",
-        "startTimestamp": 1796308183,
+        "status": "FT",
+        "statusDescription": "FT",
+        "minute": null,
+        "startTimestamp": null,
         "date": "2026-12-03",
         "homeCode": "ITA",
         "awayCode": "BEL",
@@ -4890,7 +4890,7 @@
         "sourceUrl": "https://www.livescore.com/"
       },
       "scheduleOnly": false,
-      "archivedAt": "2026-12-03T14:30:00.295Z"
+      "archivedAt": "2026-12-03T17:15:16.378Z"
     },
     {
       "id": "2026-12-03:ESP:IRL",
@@ -4900,15 +4900,15 @@
         "id": "national:ESP:u17",
         "code": "ESP",
         "name": "Spain U17",
-        "score": null
+        "score": 1
       },
       "away": {
         "id": "national:IRL:u17",
         "code": "IRL",
         "name": "Ireland U17",
-        "score": null
+        "score": 0
       },
-      "status": "SCHEDULED",
+      "status": "LIVE",
       "kickoff": null,
       "source": "existing_u17_aggregator",
       "sourceType": "unofficial_public_endpoint",
@@ -4917,12 +4917,12 @@
         "id": "1924009",
         "home": "Spain U17",
         "away": "Ireland U17",
-        "homeScore": null,
-        "awayScore": null,
-        "status": "SCHEDULED",
-        "statusDescription": "NS",
-        "minute": null,
-        "startTimestamp": null,
+        "homeScore": 1,
+        "awayScore": 0,
+        "status": "LIVE",
+        "statusDescription": "59'",
+        "minute": "59",
+        "startTimestamp": 1796318108,
         "date": "2026-12-03",
         "homeCode": "ESP",
         "awayCode": "IRL",
@@ -4933,7 +4933,7 @@
         "sourceUrl": "https://www.livescore.com/"
       },
       "scheduleOnly": false,
-      "archivedAt": "2026-11-30T19:28:14.194Z"
+      "archivedAt": "2026-12-03T17:15:16.378Z"
     },
     {
       "id": "2026-12-04:ESP:VEN",
