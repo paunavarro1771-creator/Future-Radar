@@ -1,7 +1,7 @@
 {
   "competitionId": "fifa-u17-world-cup-2026",
   "schemaVersion": 1,
-  "archivedAt": "2026-12-04T22:02:32.868Z",
+  "archivedAt": "2026-12-04T23:07:09.108Z",
   "source": "Existing Future Radar provider aggregator",
   "realtime": false,
   "partial": true,
@@ -5244,15 +5244,15 @@
         "id": "national:ARG:u17",
         "code": "ARG",
         "name": "Argentina W",
-        "score": null
+        "score": 2
       },
       "away": {
         "id": "national:URU:u17",
         "code": "URU",
         "name": "Uruguay W",
-        "score": null
+        "score": 0
       },
-      "status": "SCHEDULED",
+      "status": "LIVE",
       "kickoff": null,
       "source": "existing_u17_aggregator",
       "sourceType": "unofficial_public_endpoint",
@@ -5261,12 +5261,12 @@
         "id": "1925006",
         "home": "Argentina W",
         "away": "Uruguay W",
-        "homeScore": null,
-        "awayScore": null,
-        "status": "SCHEDULED",
-        "statusDescription": "NS",
-        "minute": null,
-        "startTimestamp": null,
+        "homeScore": 2,
+        "awayScore": 0,
+        "status": "LIVE",
+        "statusDescription": "47'",
+        "minute": "47",
+        "startTimestamp": 1796425538,
         "date": "2026-12-04",
         "homeCode": "ARG",
         "awayCode": "URU",
@@ -5277,7 +5277,7 @@
         "sourceUrl": "https://www.livescore.com/"
       },
       "scheduleOnly": false,
-      "archivedAt": "2026-12-03T14:30:00.295Z"
+      "archivedAt": "2026-12-04T23:07:09.108Z"
     },
     {
       "id": "2026-12-05:JPN:BRA",
