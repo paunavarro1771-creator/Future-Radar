@@ -1,7 +1,7 @@
 {
   "competitionId": "fifa-u17-world-cup-2026",
   "schemaVersion": 1,
-  "archivedAt": "2026-12-04T16:15:33.744Z",
+  "archivedAt": "2026-12-04T17:21:40.564Z",
   "source": "Existing Future Radar provider aggregator",
   "realtime": false,
   "partial": true,
@@ -5121,9 +5121,9 @@
         "id": "national:FRA:u17",
         "code": "FRA",
         "name": "France U17",
-        "score": 0
+        "score": 1
       },
-      "status": "LIVE",
+      "status": "FT",
       "kickoff": null,
       "source": "existing_u17_aggregator",
       "sourceType": "unofficial_public_endpoint",
@@ -5133,11 +5133,11 @@
         "home": "Serbia U17",
         "away": "France U17",
         "homeScore": 0,
-        "awayScore": 0,
-        "status": "LIVE",
-        "statusDescription": "60'",
-        "minute": "60",
-        "startTimestamp": 1796400908,
+        "awayScore": 1,
+        "status": "FT",
+        "statusDescription": "FT",
+        "minute": null,
+        "startTimestamp": null,
         "date": "2026-12-04",
         "homeCode": "SRB",
         "awayCode": "FRA",
@@ -5148,7 +5148,7 @@
         "sourceUrl": "https://www.livescore.com/"
       },
       "scheduleOnly": false,
-      "archivedAt": "2026-12-04T16:15:33.744Z"
+      "archivedAt": "2026-12-04T17:21:40.564Z"
     },
     {
       "id": "2026-12-04:JPN:COL",
@@ -5158,7 +5158,7 @@
         "id": "national:JPN:u17",
         "code": "JPN",
         "name": "Japan U17",
-        "score": 1
+        "score": 2
       },
       "away": {
         "id": "national:COL:u17",
@@ -5175,12 +5175,12 @@
         "id": "1924353",
         "home": "Japan U17",
         "away": "Colombia U17",
-        "homeScore": 1,
+        "homeScore": 2,
         "awayScore": 0,
         "status": "LIVE",
-        "statusDescription": "15'",
-        "minute": "15",
-        "startTimestamp": 1796400909,
+        "statusDescription": "64'",
+        "minute": "64",
+        "startTimestamp": 1796404873,
         "date": "2026-12-04",
         "homeCode": "JPN",
         "awayCode": "COL",
@@ -5191,7 +5191,7 @@
         "sourceUrl": "https://www.livescore.com/"
       },
       "scheduleOnly": false,
-      "archivedAt": "2026-12-04T16:15:33.744Z"
+      "archivedAt": "2026-12-04T17:21:40.564Z"
     },
     {
       "id": "2026-12-04:CIV:SEN",
