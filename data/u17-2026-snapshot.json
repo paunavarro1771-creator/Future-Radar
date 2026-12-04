@@ -1,7 +1,7 @@
 {
   "competitionId": "fifa-u17-world-cup-2026",
   "schemaVersion": 1,
-  "archivedAt": "2026-12-04T14:30:24.214Z",
+  "archivedAt": "2026-12-04T16:15:33.744Z",
   "source": "Existing Future Radar provider aggregator",
   "realtime": false,
   "partial": true,
@@ -5037,7 +5037,7 @@
         "name": "Venezuela U17",
         "score": 0
       },
-      "status": "LIVE",
+      "status": "FT",
       "kickoff": null,
       "source": "existing_u17_aggregator",
       "sourceType": "unofficial_public_endpoint",
@@ -5048,10 +5048,10 @@
         "away": "Venezuela U17",
         "homeScore": 2,
         "awayScore": 0,
-        "status": "LIVE",
-        "statusDescription": "70'",
-        "minute": "70",
-        "startTimestamp": 1796394588,
+        "status": "FT",
+        "statusDescription": "FT",
+        "minute": null,
+        "startTimestamp": null,
         "date": "2026-12-04",
         "homeCode": "MLI",
         "awayCode": "VEN",
@@ -5062,7 +5062,7 @@
         "sourceUrl": "https://www.livescore.com/"
       },
       "scheduleOnly": false,
-      "archivedAt": "2026-12-04T14:30:24.214Z"
+      "archivedAt": "2026-12-04T16:15:33.744Z"
     },
     {
       "id": "2026-12-04:GRE:SEN",
@@ -5080,7 +5080,7 @@
         "name": "Senegal U17",
         "score": 1
       },
-      "status": "LIVE",
+      "status": "FT",
       "kickoff": null,
       "source": "existing_u17_aggregator",
       "sourceType": "unofficial_public_endpoint",
@@ -5091,10 +5091,10 @@
         "away": "Senegal U17",
         "homeScore": 0,
         "awayScore": 1,
-        "status": "LIVE",
-        "statusDescription": "29'",
-        "minute": "29",
-        "startTimestamp": 1796394615,
+        "status": "FT",
+        "statusDescription": "FT",
+        "minute": null,
+        "startTimestamp": null,
         "date": "2026-12-04",
         "homeCode": "GRE",
         "awayCode": "SEN",
@@ -5105,7 +5105,7 @@
         "sourceUrl": "https://www.livescore.com/"
       },
       "scheduleOnly": false,
-      "archivedAt": "2026-12-04T14:30:24.214Z"
+      "archivedAt": "2026-12-04T16:15:33.744Z"
     },
     {
       "id": "2026-12-04:SRB:FRA",
@@ -5115,15 +5115,15 @@
         "id": "national:SRB:u17",
         "code": "SRB",
         "name": "Serbia U17",
-        "score": null
+        "score": 0
       },
       "away": {
         "id": "national:FRA:u17",
         "code": "FRA",
         "name": "France U17",
-        "score": null
+        "score": 0
       },
-      "status": "SCHEDULED",
+      "status": "LIVE",
       "kickoff": null,
       "source": "existing_u17_aggregator",
       "sourceType": "unofficial_public_endpoint",
@@ -5132,12 +5132,12 @@
         "id": "1924352",
         "home": "Serbia U17",
         "away": "France U17",
-        "homeScore": null,
-        "awayScore": null,
-        "status": "SCHEDULED",
-        "statusDescription": "NS",
-        "minute": null,
-        "startTimestamp": null,
+        "homeScore": 0,
+        "awayScore": 0,
+        "status": "LIVE",
+        "statusDescription": "60'",
+        "minute": "60",
+        "startTimestamp": 1796400908,
         "date": "2026-12-04",
         "homeCode": "SRB",
         "awayCode": "FRA",
@@ -5148,7 +5148,7 @@
         "sourceUrl": "https://www.livescore.com/"
       },
       "scheduleOnly": false,
-      "archivedAt": "2026-12-01T20:17:29.410Z"
+      "archivedAt": "2026-12-04T16:15:33.744Z"
     },
     {
       "id": "2026-12-04:JPN:COL",
@@ -5158,15 +5158,15 @@
         "id": "national:JPN:u17",
         "code": "JPN",
         "name": "Japan U17",
-        "score": null
+        "score": 1
       },
       "away": {
         "id": "national:COL:u17",
         "code": "COL",
         "name": "Colombia U17",
-        "score": null
+        "score": 0
       },
-      "status": "SCHEDULED",
+      "status": "LIVE",
       "kickoff": null,
       "source": "existing_u17_aggregator",
       "sourceType": "unofficial_public_endpoint",
@@ -5175,12 +5175,12 @@
         "id": "1924353",
         "home": "Japan U17",
         "away": "Colombia U17",
-        "homeScore": null,
-        "awayScore": null,
-        "status": "SCHEDULED",
-        "statusDescription": "NS",
-        "minute": null,
-        "startTimestamp": null,
+        "homeScore": 1,
+        "awayScore": 0,
+        "status": "LIVE",
+        "statusDescription": "15'",
+        "minute": "15",
+        "startTimestamp": 1796400909,
         "date": "2026-12-04",
         "homeCode": "JPN",
         "awayCode": "COL",
@@ -5191,7 +5191,7 @@
         "sourceUrl": "https://www.livescore.com/"
       },
       "scheduleOnly": false,
-      "archivedAt": "2026-12-01T20:17:29.410Z"
+      "archivedAt": "2026-12-04T16:15:33.744Z"
     },
     {
       "id": "2026-12-04:CIV:SEN",
