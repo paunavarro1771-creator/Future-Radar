@@ -1,7 +1,7 @@
 {
   "competitionId": "fifa-u17-world-cup-2026",
   "schemaVersion": 1,
-  "archivedAt": "2026-12-04T21:02:10.823Z",
+  "archivedAt": "2026-12-04T22:02:32.868Z",
   "source": "Existing Future Radar provider aggregator",
   "realtime": false,
   "partial": true,
@@ -4943,15 +4943,15 @@
         "id": "national:ESP:u17",
         "code": "ESP",
         "name": "Spain Women",
-        "score": 3
+        "score": 5
       },
       "away": {
         "id": "national:VEN:u17",
         "code": "VEN",
         "name": "Venezuela W",
-        "score": 1
+        "score": 2
       },
-      "status": "LIVE",
+      "status": "FT",
       "kickoff": null,
       "source": "existing_u17_aggregator",
       "sourceType": "unofficial_public_endpoint",
@@ -4960,10 +4960,10 @@
         "id": "1914710",
         "home": "Spain Women",
         "away": "Venezuela W",
-        "homeScore": 3,
-        "awayScore": 1,
-        "status": "LIVE",
-        "statusDescription": "HT",
+        "homeScore": 5,
+        "awayScore": 2,
+        "status": "FT",
+        "statusDescription": "FT",
         "minute": null,
         "startTimestamp": null,
         "date": "2026-12-04",
@@ -4976,7 +4976,7 @@
         "sourceUrl": "https://www.livescore.com/"
       },
       "scheduleOnly": false,
-      "archivedAt": "2026-12-04T21:02:10.823Z"
+      "archivedAt": "2026-12-04T22:02:32.868Z"
     },
     {
       "id": "2026-12-04:CRO:BEL",
