@@ -1,7 +1,7 @@
 {
   "competitionId": "fifa-u17-world-cup-2026",
   "schemaVersion": 1,
-  "archivedAt": "2026-12-03T19:13:43.698Z",
+  "archivedAt": "2026-12-04T14:30:24.214Z",
   "source": "Existing Future Radar provider aggregator",
   "realtime": false,
   "partial": true,
@@ -4986,15 +4986,15 @@
         "id": "national:CRO:u17",
         "code": "CRO",
         "name": "Croatia U19 W",
-        "score": null
+        "score": 0
       },
       "away": {
         "id": "national:BEL:u17",
         "code": "BEL",
         "name": "Belgium Women U19",
-        "score": null
+        "score": 0
       },
-      "status": "SCHEDULED",
+      "status": "FT",
       "kickoff": null,
       "source": "existing_u17_aggregator",
       "sourceType": "unofficial_public_endpoint",
@@ -5003,10 +5003,10 @@
         "id": "1899701",
         "home": "Croatia U19 W",
         "away": "Belgium Women U19",
-        "homeScore": null,
-        "awayScore": null,
-        "status": "SCHEDULED",
-        "statusDescription": "NS",
+        "homeScore": 0,
+        "awayScore": 0,
+        "status": "FT",
+        "statusDescription": "FT",
         "minute": null,
         "startTimestamp": null,
         "date": "2026-12-04",
@@ -5019,7 +5019,7 @@
         "sourceUrl": "https://www.livescore.com/"
       },
       "scheduleOnly": false,
-      "archivedAt": "2026-11-22T23:53:01.153Z"
+      "archivedAt": "2026-12-04T14:30:24.214Z"
     },
     {
       "id": "2026-12-04:MLI:VEN",
@@ -5029,15 +5029,15 @@
         "id": "national:MLI:u17",
         "code": "MLI",
         "name": "Mali U17",
-        "score": null
+        "score": 2
       },
       "away": {
         "id": "national:VEN:u17",
         "code": "VEN",
         "name": "Venezuela U17",
-        "score": null
+        "score": 0
       },
-      "status": "SCHEDULED",
+      "status": "LIVE",
       "kickoff": null,
       "source": "existing_u17_aggregator",
       "sourceType": "unofficial_public_endpoint",
@@ -5046,12 +5046,12 @@
         "id": "1924351",
         "home": "Mali U17",
         "away": "Venezuela U17",
-        "homeScore": null,
-        "awayScore": null,
-        "status": "SCHEDULED",
-        "statusDescription": "NS",
-        "minute": null,
-        "startTimestamp": null,
+        "homeScore": 2,
+        "awayScore": 0,
+        "status": "LIVE",
+        "statusDescription": "70'",
+        "minute": "70",
+        "startTimestamp": 1796394588,
         "date": "2026-12-04",
         "homeCode": "MLI",
         "awayCode": "VEN",
@@ -5062,7 +5062,7 @@
         "sourceUrl": "https://www.livescore.com/"
       },
       "scheduleOnly": false,
-      "archivedAt": "2026-12-01T20:17:29.410Z"
+      "archivedAt": "2026-12-04T14:30:24.214Z"
     },
     {
       "id": "2026-12-04:GRE:SEN",
@@ -5072,15 +5072,15 @@
         "id": "national:GRE:u17",
         "code": "GRE",
         "name": "Greece U17",
-        "score": null
+        "score": 0
       },
       "away": {
         "id": "national:SEN:u17",
         "code": "SEN",
         "name": "Senegal U17",
-        "score": null
+        "score": 1
       },
-      "status": "SCHEDULED",
+      "status": "LIVE",
       "kickoff": null,
       "source": "existing_u17_aggregator",
       "sourceType": "unofficial_public_endpoint",
@@ -5089,12 +5089,12 @@
         "id": "1924350",
         "home": "Greece U17",
         "away": "Senegal U17",
-        "homeScore": null,
-        "awayScore": null,
-        "status": "SCHEDULED",
-        "statusDescription": "NS",
-        "minute": null,
-        "startTimestamp": null,
+        "homeScore": 0,
+        "awayScore": 1,
+        "status": "LIVE",
+        "statusDescription": "29'",
+        "minute": "29",
+        "startTimestamp": 1796394615,
         "date": "2026-12-04",
         "homeCode": "GRE",
         "awayCode": "SEN",
@@ -5105,7 +5105,7 @@
         "sourceUrl": "https://www.livescore.com/"
       },
       "scheduleOnly": false,
-      "archivedAt": "2026-12-01T20:17:29.410Z"
+      "archivedAt": "2026-12-04T14:30:24.214Z"
     },
     {
       "id": "2026-12-04:SRB:FRA",
