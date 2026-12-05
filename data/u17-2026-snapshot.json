@@ -1,7 +1,7 @@
 {
   "competitionId": "fifa-u17-world-cup-2026",
   "schemaVersion": 1,
-  "archivedAt": "2026-12-05T21:58:44.167Z",
+  "archivedAt": "2026-12-05T22:56:35.817Z",
   "source": "Existing Future Radar provider aggregator",
   "realtime": false,
   "partial": true,
@@ -5338,7 +5338,7 @@
         "name": "Morocco Women",
         "score": 0
       },
-      "status": "LIVE",
+      "status": "FT",
       "kickoff": null,
       "source": "existing_u17_aggregator",
       "sourceType": "unofficial_public_endpoint",
@@ -5349,10 +5349,10 @@
         "away": "Morocco Women",
         "homeScore": 4,
         "awayScore": 0,
-        "status": "LIVE",
-        "statusDescription": "90'",
-        "minute": "90",
-        "startTimestamp": 1796507918,
+        "status": "FT",
+        "statusDescription": "FT",
+        "minute": null,
+        "startTimestamp": null,
         "date": "2026-12-05",
         "homeCode": "FRA",
         "awayCode": "MAR",
@@ -5363,7 +5363,7 @@
         "sourceUrl": "https://www.livescore.com/"
       },
       "scheduleOnly": false,
-      "archivedAt": "2026-12-05T21:58:44.167Z"
+      "archivedAt": "2026-12-05T22:56:35.817Z"
     },
     {
       "id": "2026-12-07:ITA:BRA",
