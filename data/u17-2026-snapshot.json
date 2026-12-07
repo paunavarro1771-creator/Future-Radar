@@ -1,7 +1,7 @@
 {
   "competitionId": "fifa-u17-world-cup-2026",
   "schemaVersion": 1,
-  "archivedAt": "2026-12-07T13:44:54.060Z",
+  "archivedAt": "2026-12-07T15:21:52.855Z",
   "source": "Existing Future Radar provider aggregator",
   "realtime": false,
   "partial": true,
@@ -5373,15 +5373,15 @@
         "id": "national:ITA:u17",
         "code": "ITA",
         "name": "Italy U17",
-        "score": null
+        "score": 0
       },
       "away": {
         "id": "national:BRA:u17",
         "code": "BRA",
         "name": "Brazil U17",
-        "score": null
+        "score": 0
       },
-      "status": "SCHEDULED",
+      "status": "LIVE",
       "kickoff": null,
       "source": "existing_u17_aggregator",
       "sourceType": "unofficial_public_endpoint",
@@ -5390,12 +5390,12 @@
         "id": "1925068",
         "home": "Italy U17",
         "away": "Brazil U17",
-        "homeScore": null,
-        "awayScore": null,
-        "status": "SCHEDULED",
-        "statusDescription": "NS",
-        "minute": null,
-        "startTimestamp": null,
+        "homeScore": 0,
+        "awayScore": 0,
+        "status": "LIVE",
+        "statusDescription": "64'",
+        "minute": "64",
+        "startTimestamp": 1796656888,
         "date": "2026-12-07",
         "homeCode": "ITA",
         "awayCode": "BRA",
@@ -5406,7 +5406,7 @@
         "sourceUrl": "https://www.livescore.com/"
       },
       "scheduleOnly": false,
-      "archivedAt": "2026-12-03T19:13:43.698Z"
+      "archivedAt": "2026-12-07T15:21:52.855Z"
     },
     {
       "id": "2026-12-07:ESP:ARG",
@@ -5465,9 +5465,9 @@
         "id": "national:FRA:u17",
         "code": "FRA",
         "name": "France U17",
-        "score": 0
+        "score": 1
       },
-      "status": "LIVE",
+      "status": "FT",
       "kickoff": null,
       "source": "existing_u17_aggregator",
       "sourceType": "unofficial_public_endpoint",
@@ -5477,11 +5477,11 @@
         "home": "Japan U17",
         "away": "France U17",
         "homeScore": 0,
-        "awayScore": 0,
-        "status": "LIVE",
-        "statusDescription": "44'",
-        "minute": "44",
-        "startTimestamp": 1796651063,
+        "awayScore": 1,
+        "status": "FT",
+        "statusDescription": "FT",
+        "minute": null,
+        "startTimestamp": null,
         "date": "2026-12-07",
         "homeCode": "JPN",
         "awayCode": "FRA",
@@ -5492,7 +5492,7 @@
         "sourceUrl": "https://www.livescore.com/"
       },
       "scheduleOnly": false,
-      "archivedAt": "2026-12-07T13:44:54.060Z"
+      "archivedAt": "2026-12-07T15:21:52.855Z"
     },
     {
       "id": "2026-12-07:MLI:SEN",
@@ -5502,15 +5502,15 @@
         "id": "national:MLI:u17",
         "code": "MLI",
         "name": "Mali U17",
-        "score": null
+        "score": 1
       },
       "away": {
         "id": "national:SEN:u17",
         "code": "SEN",
         "name": "Senegal U17",
-        "score": null
+        "score": 0
       },
-      "status": "SCHEDULED",
+      "status": "LIVE",
       "kickoff": null,
       "source": "existing_u17_aggregator",
       "sourceType": "unofficial_public_endpoint",
@@ -5519,12 +5519,12 @@
         "id": "1925377",
         "home": "Mali U17",
         "away": "Senegal U17",
-        "homeScore": null,
-        "awayScore": null,
-        "status": "SCHEDULED",
-        "statusDescription": "NS",
-        "minute": null,
-        "startTimestamp": null,
+        "homeScore": 1,
+        "awayScore": 0,
+        "status": "LIVE",
+        "statusDescription": "21'",
+        "minute": "21",
+        "startTimestamp": 1796656873,
         "date": "2026-12-07",
         "homeCode": "MLI",
         "awayCode": "SEN",
@@ -5535,7 +5535,7 @@
         "sourceUrl": "https://www.livescore.com/"
       },
       "scheduleOnly": false,
-      "archivedAt": "2026-12-04T19:22:02.124Z"
+      "archivedAt": "2026-12-07T15:21:52.855Z"
     }
   ]
 }
