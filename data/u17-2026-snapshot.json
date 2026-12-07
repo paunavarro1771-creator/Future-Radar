@@ -1,7 +1,7 @@
 {
   "competitionId": "fifa-u17-world-cup-2026",
   "schemaVersion": 1,
-  "archivedAt": "2026-12-07T18:18:05.735Z",
+  "archivedAt": "2026-12-07T20:38:21.889Z",
   "source": "Existing Future Radar provider aggregator",
   "realtime": false,
   "partial": false,
@@ -5571,6 +5571,49 @@
       },
       "scheduleOnly": false,
       "archivedAt": "2026-12-07T18:18:05.735Z"
+    },
+    {
+      "id": "2026-12-10:ESP:SEN",
+      "competitionId": "fifa-u17-world-cup-2026",
+      "date": "2026-12-10",
+      "home": {
+        "id": "national:ESP:u17",
+        "code": "ESP",
+        "name": "Spain U17",
+        "score": null
+      },
+      "away": {
+        "id": "national:SEN:u17",
+        "code": "SEN",
+        "name": "Senegal U17",
+        "score": null
+      },
+      "status": "SCHEDULED",
+      "kickoff": null,
+      "source": "existing_u17_aggregator",
+      "sourceType": "unofficial_public_endpoint",
+      "verifiedAt": null,
+      "raw": {
+        "id": "1926592",
+        "home": "Spain U17",
+        "away": "Senegal U17",
+        "homeScore": null,
+        "awayScore": null,
+        "status": "SCHEDULED",
+        "statusDescription": "NS",
+        "minute": null,
+        "startTimestamp": null,
+        "date": "2026-12-10",
+        "homeCode": "ESP",
+        "awayCode": "SEN",
+        "matchKey": "2026-12-10:ESP:SEN",
+        "homeTeamId": "national:ESP:u17",
+        "awayTeamId": "national:SEN:u17",
+        "competitionId": "fifa-u17-world-cup-2026",
+        "sourceUrl": "https://www.livescore.com/"
+      },
+      "scheduleOnly": false,
+      "archivedAt": "2026-12-07T20:38:21.889Z"
     }
   ]
 }
