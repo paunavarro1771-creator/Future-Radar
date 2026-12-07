@@ -1,7 +1,7 @@
 {
   "competitionId": "fifa-u17-world-cup-2026",
   "schemaVersion": 1,
-  "archivedAt": "2026-12-05T22:56:35.817Z",
+  "archivedAt": "2026-12-07T13:44:54.060Z",
   "source": "Existing Future Radar provider aggregator",
   "realtime": false,
   "partial": true,
@@ -5459,15 +5459,15 @@
         "id": "national:JPN:u17",
         "code": "JPN",
         "name": "Japan U17",
-        "score": null
+        "score": 0
       },
       "away": {
         "id": "national:FRA:u17",
         "code": "FRA",
         "name": "France U17",
-        "score": null
+        "score": 0
       },
-      "status": "SCHEDULED",
+      "status": "LIVE",
       "kickoff": null,
       "source": "existing_u17_aggregator",
       "sourceType": "unofficial_public_endpoint",
@@ -5476,12 +5476,12 @@
         "id": "1925376",
         "home": "Japan U17",
         "away": "France U17",
-        "homeScore": null,
-        "awayScore": null,
-        "status": "SCHEDULED",
-        "statusDescription": "NS",
-        "minute": null,
-        "startTimestamp": null,
+        "homeScore": 0,
+        "awayScore": 0,
+        "status": "LIVE",
+        "statusDescription": "44'",
+        "minute": "44",
+        "startTimestamp": 1796651063,
         "date": "2026-12-07",
         "homeCode": "JPN",
         "awayCode": "FRA",
@@ -5492,7 +5492,7 @@
         "sourceUrl": "https://www.livescore.com/"
       },
       "scheduleOnly": false,
-      "archivedAt": "2026-12-04T19:22:02.124Z"
+      "archivedAt": "2026-12-07T13:44:54.060Z"
     },
     {
       "id": "2026-12-07:MLI:SEN",
