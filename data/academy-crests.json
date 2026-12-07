@@ -4,6 +4,11 @@
     "source": "https://www.wikidata.org/wiki/Q162409",
     "url": "https://commons.wikimedia.org/wiki/Special:FilePath/1.%20FC%20Union%20Berlin%20Logo.svg?width=180"
   },
+  "al ittihad": {
+    "file": "Al Ittihad of Aleppo logo.png",
+    "source": "https://www.wikidata.org/wiki/Q284442",
+    "url": "https://commons.wikimedia.org/wiki/Special:FilePath/Al%20Ittihad%20of%20Aleppo%20logo.png?width=180"
+  },
   "al nassr fc": {
     "file": "Nassr FC Logo.svg",
     "source": "https://www.wikidata.org/wiki/Q482764",
@@ -13,6 +18,11 @@
     "file": "Escudo de Atlético Huila.svg",
     "source": "https://www.wikidata.org/wiki/Q332661",
     "url": "https://commons.wikimedia.org/wiki/Special:FilePath/Escudo%20de%20Atl%C3%A9tico%20Huila.svg?width=180"
+  },
+  "atletico nacional": {
+    "file": "Atletico Nacional Logo.svg",
+    "source": "https://www.wikidata.org/wiki/Q332605",
+    "url": "https://commons.wikimedia.org/wiki/Special:FilePath/Atletico%20Nacional%20Logo.svg?width=180"
   },
   "ca huracan": {
     "file": "Emblema oficial del Club Atlético Huracán.svg",
@@ -54,6 +64,11 @@
     "source": "https://www.wikidata.org/wiki/Q172803",
     "url": "https://commons.wikimedia.org/wiki/Special:FilePath/Logo%20GNK%20Dinamo%20Zagreb%20%282019%29.svg?width=180"
   },
+  "independiente medellin": {
+    "file": "Escudo del Deportivo Independiente Medellín.svg",
+    "source": "https://www.wikidata.org/wiki/Q332527",
+    "url": "https://commons.wikimedia.org/wiki/Special:FilePath/Escudo%20del%20Deportivo%20Independiente%20Medell%C3%ADn.svg?width=180"
+  },
   "inter": {
     "file": "FC Internazionale Milano 2021.svg",
     "source": "https://www.wikidata.org/wiki/Q631",
@@ -64,15 +79,30 @@
     "source": "https://www.wikidata.org/wiki/Q483152",
     "url": "https://commons.wikimedia.org/wiki/Special:FilePath/Jeonbuk%20Hyundai%20Motors%20FC%20logotype.png?width=180"
   },
+  "krc genk": {
+    "file": "KRC Genk Logo 2016.svg",
+    "source": "https://www.wikidata.org/wiki/Q216032",
+    "url": "https://commons.wikimedia.org/wiki/Special:FilePath/KRC%20Genk%20Logo%202016.svg?width=180"
+  },
   "lask linz": {
     "file": "LASK-Logo 2023.svg",
     "source": "https://www.wikidata.org/wiki/Q392310",
     "url": "https://commons.wikimedia.org/wiki/Special:FilePath/LASK-Logo%202023.svg?width=180"
   },
+  "melbourne victory fc": {
+    "file": "MVFC W-League Logo.jpg",
+    "source": "https://www.wikidata.org/wiki/Q15636168",
+    "url": "https://commons.wikimedia.org/wiki/Special:FilePath/MVFC%20W-League%20Logo.jpg?width=180"
+  },
   "napoli": {
     "file": "SSC Napoli 2024 (deep blue navy).svg",
     "source": "https://www.wikidata.org/wiki/Q2641",
     "url": "https://commons.wikimedia.org/wiki/Special:FilePath/SSC%20Napoli%202024%20%28deep%20blue%20navy%29.svg?width=180"
+  },
+  "paysandu fc": {
+    "file": "Escudo Paysandú FC.png",
+    "source": "https://www.wikidata.org/wiki/Q2065449",
+    "url": "https://commons.wikimedia.org/wiki/Special:FilePath/Escudo%20Paysand%C3%BA%20FC.png?width=180"
   },
   "real madrid": {
     "file": "Barracas central logo.svg",
@@ -89,9 +119,19 @@
     "source": "https://www.wikidata.org/wiki/Q194393",
     "url": "https://commons.wikimedia.org/wiki/Special:FilePath/Slavia-symbol-nowordmark-RGB.png?width=180"
   },
+  "sporting cp": {
+    "file": "Sporting Clube de Portugal.svg",
+    "source": "https://www.wikidata.org/wiki/Q75729",
+    "url": "https://commons.wikimedia.org/wiki/Special:FilePath/Sporting%20Clube%20de%20Portugal.svg?width=180"
+  },
   "tigres uanl": {
     "file": "Escudo del Club de Fútbol Tigres UANL.svg",
     "source": "https://www.wikidata.org/wiki/Q849823",
     "url": "https://commons.wikimedia.org/wiki/Special:FilePath/Escudo%20del%20Club%20de%20F%C3%BAtbol%20Tigres%20UANL.svg?width=180"
+  },
+  "toronto fc": {
+    "file": "Toronto FC wordmark arched 2007.png",
+    "source": "https://www.wikidata.org/wiki/Q327238",
+    "url": "https://commons.wikimedia.org/wiki/Special:FilePath/Toronto%20FC%20wordmark%20arched%202007.png?width=180"
   }
 }
