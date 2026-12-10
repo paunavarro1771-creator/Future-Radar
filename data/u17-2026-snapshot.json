@@ -1,7 +1,7 @@
 {
   "competitionId": "fifa-u17-world-cup-2026",
   "schemaVersion": 1,
-  "archivedAt": "2026-12-10T15:00:57.173Z",
+  "archivedAt": "2026-12-10T16:50:00.903Z",
   "source": "Existing Future Radar provider aggregator",
   "realtime": false,
   "partial": false,
@@ -5543,7 +5543,7 @@
         "id": "national:ITA:u17",
         "code": "ITA",
         "name": "Italy U17",
-        "score": 0
+        "score": 3
       },
       "status": "LIVE",
       "kickoff": null,
@@ -5555,11 +5555,11 @@
         "home": "France U17",
         "away": "Italy U17",
         "homeScore": 0,
-        "awayScore": 0,
+        "awayScore": 3,
         "status": "LIVE",
-        "statusDescription": "1'",
-        "minute": "1",
-        "startTimestamp": 1796914856,
+        "statusDescription": "90+2'",
+        "minute": "90+2",
+        "startTimestamp": 1796921344,
         "date": "2026-12-10",
         "homeCode": "FRA",
         "awayCode": "ITA",
@@ -5570,7 +5570,7 @@
         "sourceUrl": "https://www.livescore.com/"
       },
       "scheduleOnly": false,
-      "archivedAt": "2026-12-10T15:00:57.173Z"
+      "archivedAt": "2026-12-10T16:50:00.903Z"
     },
     {
       "id": "2026-12-10:ESP:SEN",
@@ -5588,7 +5588,7 @@
         "name": "Senegal U17",
         "score": 0
       },
-      "status": "LIVE",
+      "status": "FT",
       "kickoff": null,
       "source": "existing_u17_aggregator",
       "sourceType": "unofficial_public_endpoint",
@@ -5599,8 +5599,8 @@
         "away": "Senegal U17",
         "homeScore": 0,
         "awayScore": 0,
-        "status": "LIVE",
-        "statusDescription": "Pen",
+        "status": "FT",
+        "statusDescription": "AP",
         "minute": null,
         "startTimestamp": null,
         "date": "2026-12-10",
@@ -5613,7 +5613,7 @@
         "sourceUrl": "https://www.livescore.com/"
       },
       "scheduleOnly": false,
-      "archivedAt": "2026-12-10T15:00:57.173Z"
+      "archivedAt": "2026-12-10T16:50:00.903Z"
     },
     {
       "id": "2026-12-13:ESP:FRA",
@@ -5622,7 +5622,7 @@
       "home": {
         "id": "national:ESP:u17",
         "code": "ESP",
-        "name": "Spain U17/Senegal U17",
+        "name": "Spain U17",
         "score": null
       },
       "away": {
@@ -5638,7 +5638,7 @@
       "verifiedAt": null,
       "raw": {
         "id": "1926636",
-        "home": "Spain U17/Senegal U17",
+        "home": "Spain U17",
         "away": "France U17/Italy U17",
         "homeScore": null,
         "awayScore": null,
@@ -5656,7 +5656,50 @@
         "sourceUrl": "https://www.livescore.com/"
       },
       "scheduleOnly": false,
-      "archivedAt": "2026-12-07T22:17:07.538Z"
+      "archivedAt": "2026-12-10T16:50:00.903Z"
+    },
+    {
+      "id": "2026-12-13:SEN:FRA",
+      "competitionId": "fifa-u17-world-cup-2026",
+      "date": "2026-12-13",
+      "home": {
+        "id": "national:SEN:u17",
+        "code": "SEN",
+        "name": "Senegal U17",
+        "score": null
+      },
+      "away": {
+        "id": "national:FRA:u17",
+        "code": "FRA",
+        "name": "France U17/Italy U17",
+        "score": null
+      },
+      "status": "SCHEDULED",
+      "kickoff": null,
+      "source": "existing_u17_aggregator",
+      "sourceType": "unofficial_public_endpoint",
+      "verifiedAt": null,
+      "raw": {
+        "id": "1926635",
+        "home": "Senegal U17",
+        "away": "France U17/Italy U17",
+        "homeScore": null,
+        "awayScore": null,
+        "status": "SCHEDULED",
+        "statusDescription": "NS",
+        "minute": null,
+        "startTimestamp": null,
+        "date": "2026-12-13",
+        "homeCode": "SEN",
+        "awayCode": "FRA",
+        "matchKey": "2026-12-13:SEN:FRA",
+        "homeTeamId": "national:SEN:u17",
+        "awayTeamId": "national:FRA:u17",
+        "competitionId": "fifa-u17-world-cup-2026",
+        "sourceUrl": "https://www.livescore.com/"
+      },
+      "scheduleOnly": false,
+      "archivedAt": "2026-12-10T16:50:00.903Z"
     }
   ]
 }
