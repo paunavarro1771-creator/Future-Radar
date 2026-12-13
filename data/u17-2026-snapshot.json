@@ -1,7 +1,7 @@
 {
   "competitionId": "fifa-u17-world-cup-2026",
   "schemaVersion": 1,
-  "archivedAt": "2026-12-13T13:45:57.370Z",
+  "archivedAt": "2026-12-13T15:23:16.995Z",
   "source": "Existing Future Radar provider aggregator",
   "realtime": false,
   "partial": false,
@@ -5674,7 +5674,7 @@
         "name": "France U17",
         "score": 0
       },
-      "status": "LIVE",
+      "status": "FT",
       "kickoff": null,
       "source": "existing_u17_aggregator",
       "sourceType": "unofficial_public_endpoint",
@@ -5685,10 +5685,10 @@
         "away": "France U17",
         "homeScore": 1,
         "awayScore": 0,
-        "status": "LIVE",
-        "statusDescription": "58'",
-        "minute": "58",
-        "startTimestamp": 1797169553,
+        "status": "FT",
+        "statusDescription": "FT",
+        "minute": null,
+        "startTimestamp": null,
         "date": "2026-12-13",
         "homeCode": "SEN",
         "awayCode": "FRA",
@@ -5699,7 +5699,7 @@
         "sourceUrl": "https://www.livescore.com/"
       },
       "scheduleOnly": false,
-      "archivedAt": "2026-12-13T13:45:57.370Z"
+      "archivedAt": "2026-12-13T15:23:16.995Z"
     },
     {
       "id": "2026-12-13:ESP:ITA",
