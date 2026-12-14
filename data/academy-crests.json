@@ -24,6 +24,11 @@
     "source": "https://www.wikidata.org/wiki/Q332605",
     "url": "https://commons.wikimedia.org/wiki/Special:FilePath/Atletico%20Nacional%20Logo.svg?width=180"
   },
+  "borussia dortmund": {
+    "file": "Borussia Dortmund logo.svg",
+    "source": "https://www.wikidata.org/wiki/Q41420",
+    "url": "https://commons.wikimedia.org/wiki/Special:FilePath/Borussia%20Dortmund%20logo.svg?width=180"
+  },
   "ca huracan": {
     "file": "Emblema oficial del Club Atlético Huracán.svg",
     "source": "https://www.wikidata.org/wiki/Q327172",
@@ -44,6 +49,11 @@
     "source": "https://www.wikidata.org/wiki/Q215163",
     "url": "https://commons.wikimedia.org/wiki/Special:FilePath/Escudo%20del%20Club%20Atl%C3%A9tico%20V%C3%A9lez%20Sarsfield.svg?width=180"
   },
+  "cs emelec": {
+    "file": "Club-Sport-Emelec2.png",
+    "source": "https://www.wikidata.org/wiki/Q249612",
+    "url": "https://commons.wikimedia.org/wiki/Special:FilePath/Club-Sport-Emelec2.png?width=180"
+  },
   "esbjerg fb": {
     "file": "Football efb logo.png",
     "source": "https://www.wikidata.org/wiki/Q389879",
@@ -63,6 +73,16 @@
     "file": "Logo GNK Dinamo Zagreb (2019).svg",
     "source": "https://www.wikidata.org/wiki/Q172803",
     "url": "https://commons.wikimedia.org/wiki/Special:FilePath/Logo%20GNK%20Dinamo%20Zagreb%20%282019%29.svg?width=180"
+  },
+  "grenoble foot 38": {
+    "file": "Logo GF38 (cropped).png",
+    "source": "https://www.wikidata.org/wiki/Q209509",
+    "url": "https://commons.wikimedia.org/wiki/Special:FilePath/Logo%20GF38%20%28cropped%29.png?width=180"
+  },
+  "independiente del valle": {
+    "file": "Club de Alto Rendimiento Especializado Independiente del Valle logo.svg",
+    "source": "https://www.wikidata.org/wiki/Q249648",
+    "url": "https://commons.wikimedia.org/wiki/Special:FilePath/Club%20de%20Alto%20Rendimiento%20Especializado%20Independiente%20del%20Valle%20logo.svg?width=180"
   },
   "independiente medellin": {
     "file": "Escudo del Deportivo Independiente Medellín.svg",
