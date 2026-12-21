@@ -59,6 +59,11 @@
     "source": "https://www.wikidata.org/wiki/Q389879",
     "url": "https://commons.wikimedia.org/wiki/Special:FilePath/Football%20efb%20logo.png?width=180"
   },
+  "fc porto": {
+    "file": "Emblema F C Porto (derived).jpg",
+    "source": "https://www.wikidata.org/wiki/Q128446",
+    "url": "https://commons.wikimedia.org/wiki/Special:FilePath/Emblema%20F%20C%20Porto%20%28derived%29.jpg?width=180"
+  },
   "fluminense fc": {
     "file": "Fluminense logo.gif",
     "source": "https://www.wikidata.org/wiki/Q80987",
@@ -93,6 +98,11 @@
     "file": "FC Internazionale Milano 2021.svg",
     "source": "https://www.wikidata.org/wiki/Q631",
     "url": "https://commons.wikimedia.org/wiki/Special:FilePath/FC%20Internazionale%20Milano%202021.svg?width=180"
+  },
+  "inter miami cf": {
+    "file": "Inter Miami CF wordmark-full pink.png",
+    "source": "https://www.wikidata.org/wiki/Q16844931",
+    "url": "https://commons.wikimedia.org/wiki/Special:FilePath/Inter%20Miami%20CF%20wordmark-full%20pink.png?width=180"
   },
   "jeonbuk hyundai motors fc": {
     "file": "Jeonbuk Hyundai Motors FC logotype.png",
@@ -153,5 +163,10 @@
     "file": "Toronto FC wordmark arched 2007.png",
     "source": "https://www.wikidata.org/wiki/Q327238",
     "url": "https://commons.wikimedia.org/wiki/Special:FilePath/Toronto%20FC%20wordmark%20arched%202007.png?width=180"
+  },
+  "viking fk": {
+    "file": "Viking Logo.png",
+    "source": "https://www.wikidata.org/wiki/Q211177",
+    "url": "https://commons.wikimedia.org/wiki/Special:FilePath/Viking%20Logo.png?width=180"
   }
 }
