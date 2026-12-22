@@ -200,7 +200,7 @@ footer{padding:28px 0;border-top:1px solid #26372c;color:#839389;font-size:10px}
 </aside></div></section>
 <section class="section" id="jugadores"><div class="wrap">
 <div class="section-head"><div><div class="section-kicker">Base de jugadores</div><h2>Explora el talento</h2><p class="section-desc">Busca perfiles por nombre, club o nacionalidad. Cada ficha reúne la información disponible de cada jugador.</p></div>
-<div class="controls"><input id="playerSearch" class="control search" type="search" placeholder="Buscar jugador o club…"><select id="positionFilter" class="control"><option value="ALL">Todas las posiciones</option><option value="DELANTERO">Delanteros</option><option value="CENTROCAMPISTA">Centrocampistas</option><option value="DEFENSA">Defensas</option><option value="PORTERO">Porteros</option></select><select id="frAgeFilter" class="control" aria-label="Categoría máxima de edad"><option value="ALL">Todas las edades</option><option value="17">U17</option><option value="18">U18</option><option value="21">U21</option></select><select id="frPlayerSort" class="control" aria-label="Ordenar jugadores"><option value="name">Nombre A–Z</option><option value="age-asc">Edad: menor a mayor</option><option value="age-desc">Edad: mayor a menor</option></select></div></div>
+<div class="controls"><input id="playerSearch" class="control search" type="search" placeholder="Buscar jugador o club…"><select id="positionFilter" class="control"><option value="ALL">Todas las posiciones</option><option value="DELANTERO">Delanteros</option><option value="CENTROCAMPISTA">Centrocampistas</option><option value="DEFENSA">Defensas</option><option value="PORTERO">Porteros</option></select><select id="frAgeFilter" class="control" aria-label="Categoría máxima de edad"><option value="ALL">Todas las edades</option><option value="17">U17</option><option value="18">U18</option><option value="21">U21</option></select><select id="frCoverageFilter" class="control" aria-label="Cobertura de datos"><option value="ALL">Todos los perfiles</option><option value="stats">Con estadísticas</option><option value="starts">Con alineaciones</option><option value="registered">Solo ficha técnica</option></select><select id="frPlayerSort" class="control" aria-label="Ordenar jugadores"><option value="name">Nombre A–Z</option><option value="age-asc">Edad: menor a mayor</option><option value="age-desc">Edad: mayor a menor</option></select></div></div>
 <p id="frPlayerCount" class="fr-filter-count" aria-live="polite"></p><div class="player-grid" id="playerGrid"><div class="empty">Cargando base de datos…</div></div>
 </div></section>
 <section class="section" id="canteras"><div class="wrap">
@@ -253,7 +253,7 @@ footer{padding:28px 0;border-top:1px solid #26372c;color:#839389;font-size:10px}
 
 </main>
 <footer><div class="wrap footer-inner"><span class="footer-brand">FUTURE RADAR FC</span><span>Proyecto independiente de scouting · Temporada 2026/27</span><span>© 2026 Future Radar</span></div></footer>
-<script src="/assets/fr2-data.js"></script><script defer src="/assets/future-radar-page-core.js"></script><script src="/assets/future-radar-data.js"></script>
+<script src="/assets/fr2-data.js"></script><script src="/assets/fr-player-evidence.js"></script><script defer src="/assets/future-radar-page-core.js"></script><script src="/assets/future-radar-data.js"></script>
 <script defer src="/assets/future-radar-shell.js"></script>
 <script defer src="/assets/future-radar-ranking-sort.js"></script>
 <script defer src="/assets/future-radar-youth-tabs.js"></script>
