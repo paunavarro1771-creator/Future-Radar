@@ -4964,6 +4964,187 @@
       "lineupsVerified": true
     },
     {
+      "matchKey": "2026-11-26:NZL:BEL",
+      "matchNumber": 62,
+      "sourceUrl": "https://www.fifatrainingcentre.com/media/native/tournaments/fu17wc/2026/PMSR-M62-NZL-V-BEL.pdf",
+      "statistics": [],
+      "incidents": [
+        {
+          "type": "goal",
+          "minute": 2,
+          "number": 4,
+          "player": "Preben BLONDEEL",
+          "team": "BEL",
+          "sourceUrl": "https://www.fifatrainingcentre.com/media/native/tournaments/fu17wc/2026/PMSR-M62-NZL-V-BEL.pdf",
+          "minuteConvention": "FIFA attempts-at-goal table"
+        },
+        {
+          "type": "goal",
+          "minute": 14,
+          "number": 18,
+          "player": "Matteo SORIA",
+          "team": "BEL",
+          "sourceUrl": "https://www.fifatrainingcentre.com/media/native/tournaments/fu17wc/2026/PMSR-M62-NZL-V-BEL.pdf",
+          "minuteConvention": "FIFA attempts-at-goal table"
+        },
+        {
+          "type": "goal",
+          "minute": 17,
+          "number": 18,
+          "player": "Matteo SORIA",
+          "team": "BEL",
+          "sourceUrl": "https://www.fifatrainingcentre.com/media/native/tournaments/fu17wc/2026/PMSR-M62-NZL-V-BEL.pdf",
+          "minuteConvention": "FIFA attempts-at-goal table"
+        },
+        {
+          "type": "goal",
+          "minute": 22,
+          "number": 2,
+          "player": "Tinus MOORTHAMER",
+          "team": "BEL",
+          "sourceUrl": "https://www.fifatrainingcentre.com/media/native/tournaments/fu17wc/2026/PMSR-M62-NZL-V-BEL.pdf",
+          "minuteConvention": "FIFA attempts-at-goal table"
+        },
+        {
+          "type": "goal",
+          "minute": 38,
+          "number": 11,
+          "player": "Kiyan ACHAHBAR",
+          "team": "BEL",
+          "sourceUrl": "https://www.fifatrainingcentre.com/media/native/tournaments/fu17wc/2026/PMSR-M62-NZL-V-BEL.pdf",
+          "minuteConvention": "FIFA attempts-at-goal table"
+        },
+        {
+          "type": "goal",
+          "minute": 51,
+          "number": 10,
+          "player": "Jelle DRIESSEN",
+          "team": "BEL",
+          "sourceUrl": "https://www.fifatrainingcentre.com/media/native/tournaments/fu17wc/2026/PMSR-M62-NZL-V-BEL.pdf",
+          "minuteConvention": "FIFA attempts-at-goal table"
+        }
+      ],
+      "lineups": {
+        "home": [
+          {
+            "number": 1,
+            "position": "GK",
+            "name": "Joseph CHALABI"
+          },
+          {
+            "number": 2,
+            "position": "DF",
+            "name": "Santiago CASTILLO"
+          },
+          {
+            "number": 4,
+            "position": "DF",
+            "name": "Ethan DYER"
+          },
+          {
+            "number": 5,
+            "position": "DF",
+            "name": "Keigo SHIMOKAWA"
+          },
+          {
+            "number": 7,
+            "position": "FW",
+            "name": "Willem DES TOMBE"
+          },
+          {
+            "number": 8,
+            "position": "MF",
+            "name": "Cailean HAMILTON"
+          },
+          {
+            "number": 10,
+            "position": "FW",
+            "name": "Matias NUNEZ"
+          },
+          {
+            "number": 14,
+            "position": "FW",
+            "name": "Jack CLEGG"
+          },
+          {
+            "number": 15,
+            "position": "MF",
+            "name": "Sena VESTY"
+          },
+          {
+            "number": 16,
+            "position": "FW",
+            "name": "James WENCESLAO"
+          },
+          {
+            "number": 20,
+            "position": "FW",
+            "name": "John WOLDEGIORGIS"
+          }
+        ],
+        "away": [
+          {
+            "number": 12,
+            "position": "GK",
+            "name": "Lowie PISELE"
+          },
+          {
+            "number": 2,
+            "position": "DF",
+            "name": "Tinus MOORTHAMER"
+          },
+          {
+            "number": 4,
+            "position": "DF",
+            "name": "Preben BLONDEEL"
+          },
+          {
+            "number": 6,
+            "position": "MF",
+            "name": "Louie VAN GELDER"
+          },
+          {
+            "number": 7,
+            "position": "FW",
+            "name": "Rayan GARCIA"
+          },
+          {
+            "number": 8,
+            "position": "MF",
+            "name": "Xander DIERCKX"
+          },
+          {
+            "number": 9,
+            "position": "FW",
+            "name": "Ilyas BENKTIB"
+          },
+          {
+            "number": 10,
+            "position": "MF",
+            "name": "Jelle DRIESSEN"
+          },
+          {
+            "number": 11,
+            "position": "FW",
+            "name": "Kiyan ACHAHBAR"
+          },
+          {
+            "number": 18,
+            "position": "FW",
+            "name": "Matteo SORIA"
+          },
+          {
+            "number": 20,
+            "position": "DF",
+            "name": "Edgard OPOKU"
+          }
+        ]
+      },
+      "statisticsVerified": false,
+      "goalEventsVerified": true,
+      "lineupsVerified": true
+    },
+    {
       "matchKey": "2026-11-26:MAR:ESP",
       "matchNumber": 63,
       "sourceUrl": "https://www.fifatrainingcentre.com/media/native/tournaments/u17wwc-24u17wwc-24/2026/PMSR-M63-MAR-V-ESP.pdf",

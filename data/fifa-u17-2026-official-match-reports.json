@@ -1800,6 +1800,23 @@
       "notes": "Automated import of team statistics; starting XIs and player-level tables require separate verification."
     },
     {
+      "matchKey": "2026-11-26:NZL:BEL",
+      "date": "2026-11-26",
+      "homeCode": "NZL",
+      "awayCode": "BEL",
+      "homeScore": 0,
+      "awayScore": 6,
+      "status": "FT",
+      "matchNumber": 62,
+      "source": "FIFA Training Centre",
+      "sourceType": "official_fifa_post_match_summary",
+      "sourceUrl": "https://www.fifatrainingcentre.com/media/native/tournaments/fu17wc/2026/PMSR-M62-NZL-V-BEL.pdf",
+      "statistics": [],
+      "lineups": null,
+      "incidents": [],
+      "notes": "Verified first-page score only; statistics and player events not yet extracted."
+    },
+    {
       "matchKey": "2026-11-26:MAR:ESP",
       "date": "2026-11-26",
       "homeCode": "MAR",
