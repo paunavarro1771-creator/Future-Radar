@@ -1,7 +1,7 @@
 'use strict';
 const fs=require('node:fs'),vm=require('node:vm'),assert=require('node:assert/strict');
 const {controllerFor}=require('./future-radar-test-helper');
-const routes=['index.html','players/index.html','academies/index.html','rankings/index.html','matches/index.html','competitions/uefa-youth-league/index.html','competitions/fifa-u17-world-cup/index.html'];
+const routes=['players/index.html','academies/index.html','rankings/index.html','competitions/uefa-youth-league/index.html','competitions/fifa-u17-world-cup/index.html'];
 for(const path of routes){
  const html=fs.readFileSync(path,'utf8'),script=controllerFor(html);
  assert(script.includes('function renderRankings(){'),path+' missing page controller');

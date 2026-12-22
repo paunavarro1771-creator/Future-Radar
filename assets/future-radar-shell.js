@@ -11,13 +11,13 @@
  for(const a of document.querySelectorAll('header .navlinks a'))if(new URL(a.href,location.href).pathname===location.pathname)a.setAttribute('aria-current','page');
  const links=$('.navlinks',nav);
  if(links){
- const items=[['Inicio','/','M3 10 12 3 21 10V21H3Z'],['Ranking','/rankings/','M4 20V12H8V20M10 20V4H14V20M16 20V8H20V20'],['Jugadores','/players/','M12 12a4 4 0 1 0 0-8 4 4 0 0 0 0 8M4 21v-2a8 8 0 0 1 16 0v2'],['Canteras','/academies/','M3 21V7L12 3 21 7V21ZM9 21V14H15V21'],['Competiciones','/competitions/','M7 3H17V10a5 5 0 0 1-10 0ZM7 5H3V8a4 4 0 0 0 4 4M17 5H21V8a4 4 0 0 1-4 4M12 15V21M8 21H16'],['Informes','/reports/','M5 3H19V21H5ZM8 8H16M8 12H16M8 16H13']];
- links.innerHTML=items.map(([name,url,d])=>'<a href="'+url+'" '+(name==='Canteras'?'class="fr-desktop-only" ':'')+((url==='/'?location.pathname==='/':location.pathname.startsWith(url))||(name==='Competiciones'&&location.pathname.startsWith('/matches'))?'aria-current="page"':'')+'><svg viewBox="0 0 24 24" fill="none" stroke="currentColor" stroke-width="1.6" aria-hidden="true"><path d="'+d+'"/></svg><span>'+name+'</span></a>').join('');
+ const items=[['Inicio','/','M3 10 12 3 21 10V21H3Z'],['Jugadores','/players/','M12 12a4 4 0 1 0 0-8 4 4 0 0 0 0 8M4 21v-2a8 8 0 0 1 16 0v2'],['Canteras','/academies/','M3 21V7L12 3 21 7V21ZM9 21V14H15V21'],['Rankings','/rankings/','M4 20V12H8V20M10 20V4H14V20M16 20V8H20V20'],['Partidos','/matches/','M3 5H21V19H3ZM12 5V19M9 12a3 3 0 1 0 6 0 3 3 0 1 0-6 0'],['Competiciones','/competitions/','M7 3H17V10a5 5 0 0 1-10 0ZM7 5H3V8a4 4 0 0 0 4 4M17 5H21V8a4 4 0 0 1-4 4M12 15V21M8 21H16'],['Seguimiento','/scouting/','M5 3H19V21H5ZM8 8H16M8 12H16M8 16H13'],['Comparar','/compare/','M4 7H20M4 17H20M9 4 4 7 9 10M15 14 20 17 15 20'],['Informes','/reports/','M5 3H19V21H5ZM8 8H16M8 12H16M8 16H13']];
+ links.innerHTML=items.map(([name,url,d])=>'<a href="'+url+'" '+(['Seguimiento','Comparar','Informes'].includes(name)?'class="fr2-extra" ':'')+((url==='/'?location.pathname==='/':location.pathname.startsWith(url))?'aria-current="page"':'')+'><svg viewBox="0 0 24 24" fill="none" stroke="currentColor" stroke-width="1.6" aria-hidden="true"><path d="'+d+'"/></svg><span>'+name+'</span></a>').join('');
  }
  const toggle=document.createElement('button');toggle.type='button';toggle.className='fr-search-toggle';toggle.setAttribute('aria-label','Abrir buscador');toggle.innerHTML='<svg viewBox="0 0 24 24" width="22" height="22" fill="none" stroke="currentColor" stroke-width="2" aria-hidden="true"><circle cx="10" cy="10" r="6"/><path d="m15 15 6 6"/></svg>';nav.append(toggle);
  function openSearch(){wrapper.classList.add('fr-search-open');input.focus()}
  toggle.addEventListener('click',()=>{if(wrapper.classList.contains('fr-search-open')){wrapper.classList.remove('fr-search-open');panel.hidden=true;input.setAttribute('aria-expanded','false')}else openSearch()});
- const brand=$('.brand',nav);if(brand)brand.innerHTML='<svg width="36" height="36" viewBox="0 0 36 36" aria-hidden="true"><circle cx="18" cy="18" r="16" fill="none" stroke="#2A3530"/><circle cx="18" cy="18" r="9" fill="none" stroke="#2A3530"/><path d="M18 18V2A16 16 0 0 1 31 9Z" fill="#00FF88" opacity=".18"/><path d="M18 18 31 9" stroke="#00FF88"/><circle cx="25" cy="13" r="2" fill="#00FF88"/></svg><span class="brand-name">FUTURE RADAR</span>';
+ const brand=$('.brand',nav);if(brand)brand.innerHTML='<svg width="36" height="36" viewBox="0 0 36 36" aria-hidden="true"><circle cx="18" cy="18" r="16" fill="none" stroke="#2A3530"/><circle cx="18" cy="18" r="9" fill="none" stroke="#2A3530"/><path d="M18 18V2A16 16 0 0 1 31 9Z" fill="#CCFF33" opacity=".18"/><path d="M18 18 31 9" stroke="#CCFF33"/><circle cx="25" cy="13" r="2" fill="#CCFF33"/></svg><span class="brand-name">FUTURE RADAR FC</span>';
  let index=[],loaded=false,pending=null;
  async function load(){
   if(loaded)return;
@@ -32,7 +32,7 @@
    for(const player of players){
     if(!player?.name)continue;
     const club=String(player.club||'').trim();
-    index.push({type:'Jugadores',title:player.name,subtitle:[club,player.position].filter(Boolean).join(' · '),url:'/players/?q='+encodeURIComponent(player.name)});
+    index.push({type:'Jugadores',title:player.name,subtitle:[club,player.position].filter(Boolean).join(' · '),url:'/players/'+String(player.name).normalize('NFD').replace(/[\u0300-\u036f]/g,'').toLowerCase().replace(/[^a-z0-9]+/g,'-').replace(/^-|-$/g,'')+'-'+String(player.dateOfBirth||'').replace(/[^0-9]/g,'')+'/'});
     if(club){const name=club.replace(/\s+(?:U|Sub)[- ]?\d{2}\b/gi,'').trim();const k=norm(name);if(!clubs.has(k))clubs.set(k,{type:'Canteras',title:name,subtitle:'Plantilla registrada',url:'/academies/?q='+encodeURIComponent(name)});}
    }
    index.push(...clubs.values());

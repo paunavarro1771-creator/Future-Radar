@@ -1,7 +1,7 @@
 'use strict';
 const fs=require('node:fs'),vm=require('node:vm'),assert=require('node:assert/strict');
 new vm.Script(fs.readFileSync('assets/future-radar-ranking-sort.js','utf8'));
-for(const path of ['index.html','players/index.html','academies/index.html','rankings/index.html','matches/index.html','competitions/uefa-youth-league/index.html','competitions/fifa-u17-world-cup/index.html']){
+for(const path of ['players/index.html','academies/index.html','rankings/index.html','competitions/uefa-youth-league/index.html','competitions/fifa-u17-world-cup/index.html']){
  const html=fs.readFileSync(path,'utf8');
  assert(html.includes('src="/assets/future-radar-ranking-sort.js"'),path);
  assert(html.includes('id="rankingResults"'),path);

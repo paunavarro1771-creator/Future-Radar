@@ -39,7 +39,7 @@ function withOfficialSchedule(matches,dates){
      merged.set(canonical,{...match,id:canonical,scheduleOnly:false});
    }
  }
- return [...merged.values()].sort((a,b)=>a.date.localeCompare(b.date)||
+ return [...merged.values()].sort((a,b)=>String(a.date||'').localeCompare(String(b.date||''))||
    String(a.kickoff||'').localeCompare(String(b.kickoff||'')));
 }
 const COMP='fifa-u17-world-cup-2026';
