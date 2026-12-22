@@ -1807,14 +1807,70 @@
       "homeScore": 0,
       "awayScore": 6,
       "status": "FT",
-      "matchNumber": 62,
       "source": "FIFA Training Centre",
       "sourceType": "official_fifa_post_match_summary",
       "sourceUrl": "https://www.fifatrainingcentre.com/media/native/tournaments/fu17wc/2026/PMSR-M62-NZL-V-BEL.pdf",
-      "statistics": [],
+      "matchNumber": 62,
+      "statistics": [
+        {
+          "name": "Goles",
+          "home": 0,
+          "away": 6
+        },
+        {
+          "name": "xG",
+          "home": "0.07",
+          "away": "1.29"
+        },
+        {
+          "name": "Remates",
+          "home": "3",
+          "away": "17"
+        },
+        {
+          "name": "Remates a puerta",
+          "home": 0,
+          "away": 11
+        },
+        {
+          "name": "Pases",
+          "home": "209",
+          "away": "664"
+        },
+        {
+          "name": "Pases completados",
+          "home": 156,
+          "away": 601
+        },
+        {
+          "name": "Precisión de pase",
+          "home": "75%",
+          "away": "91%"
+        },
+        {
+          "name": "Centros",
+          "home": "9",
+          "away": "23"
+        },
+        {
+          "name": "Progresiones de balón",
+          "home": "29",
+          "away": "51"
+        },
+        {
+          "name": "Recuperaciones forzadas",
+          "home": "36",
+          "away": "42"
+        },
+        {
+          "name": "Distancia recorrida",
+          "home": "107.2 km",
+          "away": "108.4 km"
+        }
+      ],
       "lineups": null,
       "incidents": [],
-      "notes": "Verified first-page score only; statistics and player events not yet extracted."
+      "notes": "Automated import of team statistics; starting XIs and player-level tables require separate verification."
     },
     {
       "matchKey": "2026-11-26:MAR:ESP",
