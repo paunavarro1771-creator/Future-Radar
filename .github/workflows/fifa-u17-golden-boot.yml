@@ -1,8 +1,6 @@
 name: FIFA U17 Golden Boot sync
 on:
   workflow_dispatch:
-  schedule:
-    - cron: '25 */3 * * *'
 permissions:
   contents: write
 concurrency:
