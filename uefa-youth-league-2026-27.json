@@ -2,9 +2,9 @@
   "competition": "UEFA Youth League",
   "season": "2026/27",
   "phase": "Champions League path league phase",
-  "source": "UEFA official fixtures and results through matchday 4; matchday 5 results cross-checked with Manchester United official fixtures and Global Sports Archive, 24 November 2026; Sabah–Barcelona matchday 5 result cross-checked with AS and Report.az, 25 November 2026; 25 November: Rotascore final results cross-checked with Haberler and Castellón Base; 26 November 2026: remaining matchday 5 results verified against UEFA official matchday 5 round-up",
+  "source": "UEFA official fixtures and results through matchday 4; matchday 5 results cross-checked with Manchester United official fixtures and Global Sports Archive, 24 November 2026; Sabah–Barcelona matchday 5 result cross-checked with AS and Report.az, 25 November 2026; 25 November: Rotascore final results cross-checked with Haberler and Castellón Base; 26 November 2026: remaining matchday 5 results verified against UEFA official matchday 5 round-up; matchday 6 verified against UEFA official league-phase results",
   "timezone": "CET",
-  "lastUpdated": "2026-11-26",
+  "lastUpdated": "2026-12-23",
   "matchdays": [
     1,
     2,
@@ -974,8 +974,11 @@
       "away": "Feyenoord",
       "kickoff": "12:00",
       "kickoffTimezone": "CET",
-      "status": "UPCOMING",
-      "sofascoreUrl": "https://www.sofascore.com/football/match/viking-fk-u19-feyenoord-u19/CTDbsCTec"
+      "status": "FT",
+      "sofascoreUrl": "https://www.sofascore.com/football/match/viking-fk-u19-feyenoord-u19/CTDbsCTec",
+      "homeScore": 1,
+      "awayScore": 0,
+      "sourceUrl": "https://www.uefa.com/uefayouthleague/news/02a9-217f1797a7df-a124ba203d2c-1000--uefa-youth-league-league-phase-begins-tuesday/"
     },
     {
       "matchday": 6,
@@ -984,7 +987,10 @@
       "away": "Sabah",
       "kickoff": "12:00",
       "kickoffTimezone": "CET",
-      "status": "UPCOMING"
+      "status": "FT",
+      "homeScore": 6,
+      "awayScore": 1,
+      "sourceUrl": "https://www.uefa.com/uefayouthleague/news/02a9-217f1797a7df-a124ba203d2c-1000--uefa-youth-league-league-phase-begins-tuesday/"
     },
     {
       "matchday": 6,
@@ -993,8 +999,11 @@
       "away": "Galatasaray",
       "kickoff": "14:00",
       "kickoffTimezone": "CET",
-      "status": "UPCOMING",
-      "sofascoreUrl": "https://www.sofascore.com/football/match/aek-athens-u19-galatasaray-u19/trYspQtc"
+      "status": "FT",
+      "sofascoreUrl": "https://www.sofascore.com/football/match/aek-athens-u19-galatasaray-u19/trYspQtc",
+      "homeScore": 2,
+      "awayScore": 2,
+      "sourceUrl": "https://www.uefa.com/uefayouthleague/news/02a9-217f1797a7df-a124ba203d2c-1000--uefa-youth-league-league-phase-begins-tuesday/"
     },
     {
       "matchday": 6,
@@ -1003,8 +1012,11 @@
       "away": "Sporting CP",
       "kickoff": "14:00",
       "kickoffTimezone": "CET",
-      "status": "UPCOMING",
-      "sofascoreUrl": "https://www.sofascore.com/football/match/roma-u20-sporting-u19/bnGstLFg"
+      "status": "FT",
+      "sofascoreUrl": "https://www.sofascore.com/football/match/roma-u20-sporting-u19/bnGstLFg",
+      "homeScore": 2,
+      "awayScore": 0,
+      "sourceUrl": "https://www.uefa.com/uefayouthleague/news/02a9-217f1797a7df-a124ba203d2c-1000--uefa-youth-league-league-phase-begins-tuesday/"
     },
     {
       "matchday": 6,
@@ -1013,8 +1025,11 @@
       "away": "Club Brugge",
       "kickoff": "14:00",
       "kickoffTimezone": "CET",
-      "status": "UPCOMING",
-      "sofascoreUrl": "https://www.sofascore.com/football/match/napoli-u20-club-brugge-u19/BORbsRQGg"
+      "status": "FT",
+      "sofascoreUrl": "https://www.sofascore.com/football/match/napoli-u20-club-brugge-u19/BORbsRQGg",
+      "homeScore": 0,
+      "awayScore": 2,
+      "sourceUrl": "https://www.uefa.com/uefayouthleague/news/02a9-217f1797a7df-a124ba203d2c-1000--uefa-youth-league-league-phase-begins-tuesday/"
     },
     {
       "matchday": 6,
@@ -1023,8 +1038,11 @@
       "away": "Leipzig",
       "kickoff": "15:00",
       "kickoffTimezone": "CET",
-      "status": "UPCOMING",
-      "sofascoreUrl": "https://www.sofascore.com/football/match/rb-leipzig-u19-manchester-united-u19/YqYsUAeb"
+      "status": "FT",
+      "sofascoreUrl": "https://www.sofascore.com/football/match/rb-leipzig-u19-manchester-united-u19/YqYsUAeb",
+      "homeScore": 3,
+      "awayScore": 1,
+      "sourceUrl": "https://www.uefa.com/uefayouthleague/news/02a9-217f1797a7df-a124ba203d2c-1000--uefa-youth-league-league-phase-begins-tuesday/"
     },
     {
       "matchday": 6,
@@ -1033,8 +1051,11 @@
       "away": "Paris Saint-Germain",
       "kickoff": "15:00",
       "kickoffTimezone": "CET",
-      "status": "UPCOMING",
-      "sofascoreUrl": "https://www.sofascore.com/football/match/paris-saint-germain-u19-aston-villa-u19/xcLsNcL"
+      "status": "FT",
+      "sofascoreUrl": "https://www.sofascore.com/football/match/paris-saint-germain-u19-aston-villa-u19/xcLsNcL",
+      "homeScore": 2,
+      "awayScore": 2,
+      "sourceUrl": "https://www.uefa.com/uefayouthleague/news/02a9-217f1797a7df-a124ba203d2c-1000--uefa-youth-league-league-phase-begins-tuesday/"
     },
     {
       "matchday": 6,
@@ -1043,8 +1064,11 @@
       "away": "Manchester City",
       "kickoff": "16:00",
       "kickoffTimezone": "CET",
-      "status": "UPCOMING",
-      "sofascoreUrl": "https://www.sofascore.com/football/match/manchester-city-u19-barcelona-u19/DcLsgrY"
+      "status": "FT",
+      "sofascoreUrl": "https://www.sofascore.com/football/match/manchester-city-u19-barcelona-u19/DcLsgrY",
+      "homeScore": 1,
+      "awayScore": 3,
+      "sourceUrl": "https://www.uefa.com/uefayouthleague/news/02a9-217f1797a7df-a124ba203d2c-1000--uefa-youth-league-league-phase-begins-tuesday/"
     },
     {
       "matchday": 6,
@@ -1053,7 +1077,10 @@
       "away": "Slavia Praha",
       "kickoff": "16:00",
       "kickoffTimezone": "CET",
-      "status": "UPCOMING"
+      "status": "FT",
+      "homeScore": 2,
+      "awayScore": 2,
+      "sourceUrl": "https://www.uefa.com/uefayouthleague/news/02a9-217f1797a7df-a124ba203d2c-1000--uefa-youth-league-league-phase-begins-tuesday/"
     },
     {
       "matchday": 6,
@@ -1062,8 +1089,11 @@
       "away": "Como",
       "kickoff": "13:00",
       "kickoffTimezone": "CET",
-      "status": "UPCOMING",
-      "sofascoreUrl": "https://www.sofascore.com/football/match/real-betis-u19-como-u20/eAHbsOpkc"
+      "status": "FT",
+      "sofascoreUrl": "https://www.sofascore.com/football/match/real-betis-u19-como-u20/eAHbsOpkc",
+      "homeScore": 4,
+      "awayScore": 1,
+      "sourceUrl": "https://www.uefa.com/uefayouthleague/news/02a9-217f1797a7df-a124ba203d2c-1000--uefa-youth-league-league-phase-begins-tuesday/"
     },
     {
       "matchday": 6,
@@ -1072,8 +1102,11 @@
       "away": "Shakhtar Donetsk",
       "kickoff": "13:00",
       "kickoffTimezone": "CET",
-      "status": "UPCOMING",
-      "sofascoreUrl": "https://www.sofascore.com/football/match/sk-slovan-bratislava-u19-shakhtar-donetsk-u19/yeTshpU"
+      "status": "FT",
+      "sofascoreUrl": "https://www.sofascore.com/football/match/sk-slovan-bratislava-u19-shakhtar-donetsk-u19/yeTshpU",
+      "homeScore": 4,
+      "awayScore": 4,
+      "sourceUrl": "https://www.uefa.com/uefayouthleague/news/02a9-217f1797a7df-a124ba203d2c-1000--uefa-youth-league-league-phase-begins-tuesday/"
     },
     {
       "matchday": 6,
@@ -1082,8 +1115,11 @@
       "away": "Real Madrid",
       "kickoff": "14:00",
       "kickoffTimezone": "CET",
-      "status": "UPCOMING",
-      "sofascoreUrl": "https://www.sofascore.com/football/match/real-madrid-u19-arsenal-u19/vcLserY"
+      "status": "FT",
+      "sofascoreUrl": "https://www.sofascore.com/football/match/real-madrid-u19-arsenal-u19/vcLserY",
+      "homeScore": 2,
+      "awayScore": 2,
+      "sourceUrl": "https://www.uefa.com/uefayouthleague/news/02a9-217f1797a7df-a124ba203d2c-1000--uefa-youth-league-league-phase-begins-tuesday/"
     },
     {
       "matchday": 6,
@@ -1092,8 +1128,11 @@
       "away": "Atlético de Madrid",
       "kickoff": "14:00",
       "kickoffTimezone": "CET",
-      "status": "UPCOMING",
-      "sofascoreUrl": "https://www.sofascore.com/football/match/psv-eindhoven-u19-atletico-madrid-u19/xPDsPcL"
+      "status": "FT",
+      "sofascoreUrl": "https://www.sofascore.com/football/match/psv-eindhoven-u19-atletico-madrid-u19/xPDsPcL",
+      "homeScore": 2,
+      "awayScore": 4,
+      "sourceUrl": "https://www.uefa.com/uefayouthleague/news/02a9-217f1797a7df-a124ba203d2c-1000--uefa-youth-league-league-phase-begins-tuesday/"
     },
     {
       "matchday": 6,
@@ -1102,7 +1141,10 @@
       "away": "Bodø/Glimt",
       "kickoff": "14:00",
       "kickoffTimezone": "CET",
-      "status": "UPCOMING"
+      "status": "FT",
+      "homeScore": 4,
+      "awayScore": 0,
+      "sourceUrl": "https://www.uefa.com/uefayouthleague/news/02a9-217f1797a7df-a124ba203d2c-1000--uefa-youth-league-league-phase-begins-tuesday/"
     },
     {
       "matchday": 6,
@@ -1111,8 +1153,11 @@
       "away": "Lille",
       "kickoff": "15:00",
       "kickoffTimezone": "CET",
-      "status": "UPCOMING",
-      "sofascoreUrl": "https://www.sofascore.com/football/match/lille-u19-vfb-stuttgart-u19/Hzrsnztc"
+      "status": "FT",
+      "sofascoreUrl": "https://www.sofascore.com/football/match/lille-u19-vfb-stuttgart-u19/Hzrsnztc",
+      "homeScore": 2,
+      "awayScore": 2,
+      "sourceUrl": "https://www.uefa.com/uefayouthleague/news/02a9-217f1797a7df-a124ba203d2c-1000--uefa-youth-league-league-phase-begins-tuesday/"
     },
     {
       "matchday": 6,
@@ -1121,8 +1166,11 @@
       "away": "Fenerbahçe",
       "kickoff": "15:00",
       "kickoffTimezone": "CET",
-      "status": "UPCOMING",
-      "sofascoreUrl": "https://www.sofascore.com/football/match/lask-linz-u19-fenerbahce-u19/aBXbsvFik"
+      "status": "FT",
+      "sofascoreUrl": "https://www.sofascore.com/football/match/lask-linz-u19-fenerbahce-u19/aBXbsvFik",
+      "homeScore": 5,
+      "awayScore": 2,
+      "sourceUrl": "https://www.uefa.com/uefayouthleague/news/02a9-217f1797a7df-a124ba203d2c-1000--uefa-youth-league-league-phase-begins-tuesday/"
     },
     {
       "matchday": 6,
@@ -1131,8 +1179,11 @@
       "away": "Inter",
       "kickoff": "16:00",
       "kickoffTimezone": "CET",
-      "status": "UPCOMING",
-      "sofascoreUrl": "https://www.sofascore.com/football/match/inter-u20-borussia-dortmund-u19/uzrseLFg"
+      "status": "FT",
+      "sofascoreUrl": "https://www.sofascore.com/football/match/inter-u20-borussia-dortmund-u19/uzrseLFg",
+      "homeScore": 1,
+      "awayScore": 2,
+      "sourceUrl": "https://www.uefa.com/uefayouthleague/news/02a9-217f1797a7df-a124ba203d2c-1000--uefa-youth-league-league-phase-begins-tuesday/"
     },
     {
       "matchday": 6,
@@ -1141,7 +1192,114 @@
       "away": "Porto",
       "kickoff": "16:00",
       "kickoffTimezone": "CET",
-      "status": "UPCOMING"
+      "status": "FT",
+      "homeScore": 2,
+      "awayScore": 3,
+      "sourceUrl": "https://www.uefa.com/uefayouthleague/news/02a9-217f1797a7df-a124ba203d2c-1000--uefa-youth-league-league-phase-begins-tuesday/"
     }
-  ]
+  ],
+  "knockout": {
+    "stage": "round-of-32",
+    "dateFrom": "2027-02-02",
+    "dateTo": "2027-02-03",
+    "sourceUrl": "https://www.uefa.com/uefayouthleague/news/02ab-2229e8a63ce4-0de1bab444a9-1000--uefa-youth-league-round-of-32-draw/",
+    "fixtures": [
+      {
+        "home": "Villarreal",
+        "away": "Liverpool",
+        "status": "UPCOMING",
+        "sourceUrl": "https://www.uefa.com/uefayouthleague/news/02ab-2229e8a63ce4-0de1bab444a9-1000--uefa-youth-league-round-of-32-draw/"
+      },
+      {
+        "home": "Atlético de Madrid",
+        "away": "Bayern München",
+        "status": "UPCOMING",
+        "sourceUrl": "https://www.uefa.com/uefayouthleague/news/02ab-2229e8a63ce4-0de1bab444a9-1000--uefa-youth-league-round-of-32-draw/"
+      },
+      {
+        "home": "Porto",
+        "away": "Manchester United",
+        "status": "UPCOMING",
+        "sourceUrl": "https://www.uefa.com/uefayouthleague/news/02ab-2229e8a63ce4-0de1bab444a9-1000--uefa-youth-league-round-of-32-draw/"
+      },
+      {
+        "home": "Real Madrid",
+        "away": "Lille",
+        "status": "UPCOMING",
+        "sourceUrl": "https://www.uefa.com/uefayouthleague/news/02ab-2229e8a63ce4-0de1bab444a9-1000--uefa-youth-league-round-of-32-draw/"
+      },
+      {
+        "home": "Roma",
+        "away": "Paris Saint-Germain",
+        "status": "UPCOMING",
+        "sourceUrl": "https://www.uefa.com/uefayouthleague/news/02ab-2229e8a63ce4-0de1bab444a9-1000--uefa-youth-league-round-of-32-draw/"
+      },
+      {
+        "home": "Club Brugge",
+        "away": "Arsenal",
+        "status": "UPCOMING",
+        "sourceUrl": "https://www.uefa.com/uefayouthleague/news/02ab-2229e8a63ce4-0de1bab444a9-1000--uefa-youth-league-round-of-32-draw/"
+      },
+      {
+        "home": "Benfica",
+        "away": "Slavia Praha",
+        "status": "UPCOMING",
+        "sourceUrl": "https://www.uefa.com/uefayouthleague/news/02ab-2229e8a63ce4-0de1bab444a9-1000--uefa-youth-league-round-of-32-draw/"
+      },
+      {
+        "home": "Rangers",
+        "away": "Feyenoord",
+        "status": "UPCOMING",
+        "sourceUrl": "https://www.uefa.com/uefayouthleague/news/02ab-2229e8a63ce4-0de1bab444a9-1000--uefa-youth-league-round-of-32-draw/"
+      },
+      {
+        "home": "Flora Tallinn",
+        "away": "Lens",
+        "status": "UPCOMING",
+        "sourceUrl": "https://www.uefa.com/uefayouthleague/news/02ab-2229e8a63ce4-0de1bab444a9-1000--uefa-youth-league-round-of-32-draw/"
+      },
+      {
+        "home": "Fiorentina",
+        "away": "Viking",
+        "status": "UPCOMING",
+        "sourceUrl": "https://www.uefa.com/uefayouthleague/news/02ab-2229e8a63ce4-0de1bab444a9-1000--uefa-youth-league-round-of-32-draw/"
+      },
+      {
+        "home": "HJK Helsinki",
+        "away": "Real Betis",
+        "status": "UPCOMING",
+        "sourceUrl": "https://www.uefa.com/uefayouthleague/news/02ab-2229e8a63ce4-0de1bab444a9-1000--uefa-youth-league-round-of-32-draw/"
+      },
+      {
+        "home": "PAOK",
+        "away": "LASK",
+        "status": "UPCOMING",
+        "sourceUrl": "https://www.uefa.com/uefayouthleague/news/02ab-2229e8a63ce4-0de1bab444a9-1000--uefa-youth-league-round-of-32-draw/"
+      },
+      {
+        "home": "Salzburg",
+        "away": "PSV Eindhoven",
+        "status": "UPCOMING",
+        "sourceUrl": "https://www.uefa.com/uefayouthleague/news/02ab-2229e8a63ce4-0de1bab444a9-1000--uefa-youth-league-round-of-32-draw/"
+      },
+      {
+        "home": "Legia Warszawa",
+        "away": "Manchester City",
+        "status": "UPCOMING",
+        "sourceUrl": "https://www.uefa.com/uefayouthleague/news/02ab-2229e8a63ce4-0de1bab444a9-1000--uefa-youth-league-round-of-32-draw/"
+      },
+      {
+        "home": "Maccabi Tel-Aviv",
+        "away": "Barcelona",
+        "status": "UPCOMING",
+        "sourceUrl": "https://www.uefa.com/uefayouthleague/news/02ab-2229e8a63ce4-0de1bab444a9-1000--uefa-youth-league-round-of-32-draw/"
+      },
+      {
+        "home": "Hradec Králové",
+        "away": "Stuttgart",
+        "status": "UPCOMING",
+        "sourceUrl": "https://www.uefa.com/uefayouthleague/news/02ab-2229e8a63ce4-0de1bab444a9-1000--uefa-youth-league-round-of-32-draw/"
+      }
+    ]
+  }
 }
