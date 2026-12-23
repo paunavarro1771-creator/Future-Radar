@@ -18,7 +18,7 @@ const validScore=m=>Number.isInteger(m.homeScore)&&m.homeScore>=0&&Number.isInte
 function mergeMatches(youth,world,snapshot,official,reports){
  const teams=new Map((world?.teams||[]).map(t=>[t.code,t])); const byKey=new Map();
  const worldRow=(m,priority,source)=>{let h=m.homeCode||m.home,a=m.awayCode||m.away;if(!teams.has(h)||!teams.has(a)||h===a||!m.date)return;const key=m.date+':'+h+':'+a;const previous=byKey.get(key);if(previous&&previous.priority>priority)return;
- const t=teams.get(h),u=teams.get(a);const next={...previous,...m,key,priority,home:t.name,away:u.name,homeCode:h,awayCode:a,homeFlag:t.flag,awayFlag:u.flag,competition:'Mundial Sub-17',source,sourceUrl:m.sourceUrl||previous?.sourceUrl,phase:({'round-of-32':'Dieciseisavos','group':'Grupos','group-stage':'Grupos'}[m.stage]||m.stage)||previous?.phase||(m.date>='2026-11-29'?'Eliminatorias':'Grupos')};
+ const t=teams.get(h),u=teams.get(a);const next={...previous,...m,key,priority,home:t.name,away:u.name,homeCode:h,awayCode:a,homeFlag:t.flag,awayFlag:u.flag,competition:'Mundial Sub-17',source,sourceUrl:m.sourceUrl||previous?.sourceUrl,phase:({'round-of-32':'Dieciseisavos','round-of-16':'Octavos','quarter-final':'Cuartos','semi-final':'Semifinales','third-place':'Tercer puesto','final':'Final','group':'Grupos','group-stage':'Grupos'}[m.stage]||m.stage)||previous?.phase||(m.date>='2026-11-29'?'Eliminatorias':'Grupos')};
  byKey.set(key,next);};
  (world?.matches||[]).forEach(m=>worldRow(m,1,'Calendario FIFA'));
  const officialLastDate=(world?.matches||[]).map(m=>m.date).sort().pop()||'';
@@ -28,7 +28,7 @@ function mergeMatches(youth,world,snapshot,official,reports){
  (reports?.reports||[]).forEach(m=>worldRow(m,4,'Informe oficial FIFA'));
  const counts=new Map();for(const m of byKey.values())if(m.priority===2&&m.date>officialLastDate)for(const code of [m.homeCode,m.awayCode]){const k=m.date+':'+code;counts.set(k,(counts.get(k)||0)+1)}
  for(const [key,m] of byKey)if(m.priority===2&&m.date>officialLastDate&&[m.homeCode,m.awayCode].some(code=>counts.get(m.date+':'+code)>1))byKey.set(key,{...m,homeScore:null,awayScore:null,source:'Archivo contradictorio; marcador no mostrado'});
- return [...(youth?.matches||[]).map(m=>({...m,key:'youth:'+m.date+':'+m.home+':'+m.away,competition:'Youth League',phase:'Jornada '+m.matchday,source:'Calendario Youth League',sourceUrl:m.sofascoreUrl||m.sourceUrl})),...byKey.values()].sort((a,b)=>b.date.localeCompare(a.date)||a.home.localeCompare(b.home));
+ return [...(youth?.matches||[]).map(m=>({...m,key:'youth:'+m.date+':'+m.home+':'+m.away,competition:'Youth League',phase:'Jornada '+m.matchday,source:m.sourceUrl?'Resultado oficial UEFA':'Calendario Youth League',sourceUrl:m.sourceUrl||m.sofascoreUrl})),...byKey.values()].sort((a,b)=>b.date.localeCompare(a.date)||a.home.localeCompare(b.home));
 }
 const json=path=>fetch(path).then(r=>{if(!r.ok)throw Error(path);return r.json()});
 async function datasets(){const keys=['youth','u17'];const [y,w,s,o,r]=await Promise.allSettled([...keys.map(k=>FutureRadarData.load(k)),json('/data/u17-2026-snapshot.json'),json('/data/fifa-u17-2026-official-results.json'),json('/data/fifa-u17-2026-official-match-reports.json')]);return {matches:mergeMatches(y.value,w.value,s.value,o.value,r.value),partial:[y,w,s,o,r].some(x=>x.status==='rejected')}}
