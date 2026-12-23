@@ -1,3157 +1,3878 @@
 {
   "source": "https://www.fifa.com/en/tournaments/mens/u17worldcup/qatar-2026/statistics/player-statistics",
-  "updatedAt": "2026-12-01T11:40:00Z",
-  "coverage": "FIFA browser extraction; partial coverage, missing ranks not inferred",
+  "updatedAt": "2026-12-23T14:40:00Z",
+  "coverage": "Final official top 10 goals and assists; final minutes unavailable for these rows (previous snapshot retained separately). Other 340 rows remain historical December 1 snapshot, not final rankings.",
   "players": [
     {
-      "name": "Rafa Cruz",
+      "name": "Sega Mbodji",
       "rank": 1,
-      "team": "ESP",
-      "goals": 6,
-      "assists": 2,
-      "minutes": 192,
-      "position": "FW"
+      "team": "SEN",
+      "goals": 8,
+      "assists": 0,
+      "minutes": null,
+      "position": "FW",
+      "previousMinutes": 171,
+      "previousMinutesAsOf": "2026-12-01",
+      "sourceUrl": "https://www.fifa.com/en/tournaments/mens/u17worldcup/qatar-2026/articles/adidas-golden-boot-race",
+      "verifiedAt": "2026-12-23"
     },
     {
       "name": "Guillermo Trujillano",
       "rank": 2,
       "team": "ESP",
-      "goals": 6,
+      "goals": 7,
       "assists": 1,
-      "minutes": 212,
-      "position": "FW"
+      "minutes": null,
+      "position": "FW",
+      "previousMinutes": 212,
+      "previousMinutesAsOf": "2026-12-01",
+      "sourceUrl": "https://www.fifa.com/en/tournaments/mens/u17worldcup/qatar-2026/articles/adidas-golden-boot-race",
+      "verifiedAt": "2026-12-23"
     },
     {
-      "name": "Jona Benkotic",
+      "name": "Rafa Cruz",
       "rank": 3,
-      "team": "CRO",
-      "goals": 5,
-      "assists": 2,
-      "minutes": 341,
-      "position": "MF"
-    },
-    {
-      "name": "Kim Jiwoo",
-      "rank": 4,
-      "team": "KOR",
-      "goals": 4,
-      "assists": 1,
-      "minutes": 151,
-      "position": "FW"
+      "team": "ESP",
+      "goals": 6,
+      "assists": 3,
+      "minutes": null,
+      "position": "FW",
+      "previousMinutes": 192,
+      "previousMinutesAsOf": "2026-12-01",
+      "sourceUrl": "https://www.fifa.com/en/tournaments/mens/u17worldcup/qatar-2026/articles/adidas-golden-boot-race",
+      "verifiedAt": "2026-12-23"
     },
     {
       "name": "Ebrima Tunkara",
-      "rank": 5,
+      "rank": 4,
       "team": "ESP",
+      "goals": 6,
+      "assists": 1,
+      "minutes": null,
+      "position": "MF",
+      "previousMinutes": 221,
+      "previousMinutesAsOf": "2026-12-01",
+      "sourceUrl": "https://www.fifa.com/en/tournaments/mens/u17worldcup/qatar-2026/articles/adidas-golden-boot-race",
+      "verifiedAt": "2026-12-23"
+    },
+    {
+      "name": "Jona Benkotic",
+      "rank": 5,
+      "team": "CRO",
+      "goals": 5,
+      "assists": 2,
+      "minutes": null,
+      "position": "MF",
+      "previousMinutes": 341,
+      "previousMinutesAsOf": "2026-12-01",
+      "sourceUrl": "https://www.fifa.com/en/tournaments/mens/u17worldcup/qatar-2026/articles/adidas-golden-boot-race",
+      "verifiedAt": "2026-12-23"
+    },
+    {
+      "name": "Federico Croci",
+      "rank": 6,
+      "team": "ITA",
+      "goals": 5,
+      "assists": 2,
+      "minutes": null,
+      "position": "FW",
+      "previousMinutes": 248,
+      "previousMinutesAsOf": "2026-12-01",
+      "sourceUrl": "https://www.fifa.com/en/tournaments/mens/u17worldcup/qatar-2026/articles/adidas-golden-boot-race",
+      "verifiedAt": "2026-12-23"
+    },
+    {
+      "name": "Kim Jiwoo",
+      "rank": 7,
+      "team": "KOR",
       "goals": 4,
       "assists": 1,
-      "minutes": 221,
-      "position": "MF"
+      "minutes": null,
+      "position": "FW",
+      "previousMinutes": 151,
+      "previousMinutesAsOf": "2026-12-01",
+      "sourceUrl": "https://www.fifa.com/en/tournaments/mens/u17worldcup/qatar-2026/articles/adidas-golden-boot-race",
+      "verifiedAt": "2026-12-23"
+    },
+    {
+      "name": "Djigui Koita",
+      "rank": 8,
+      "team": "MLI",
+      "goals": 4,
+      "assists": 1,
+      "minutes": null,
+      "position": "FW",
+      "previousMinutes": 176,
+      "previousMinutesAsOf": "2026-12-01",
+      "sourceUrl": "https://www.fifa.com/en/tournaments/mens/u17worldcup/qatar-2026/articles/adidas-golden-boot-race",
+      "verifiedAt": "2026-12-23"
+    },
+    {
+      "name": "Jacopo Landi",
+      "rank": 9,
+      "team": "ITA",
+      "goals": 4,
+      "assists": 1,
+      "minutes": null,
+      "position": "FW",
+      "previousMinutes": 207,
+      "previousMinutesAsOf": "2026-12-01",
+      "sourceUrl": "https://www.fifa.com/en/tournaments/mens/u17worldcup/qatar-2026/articles/adidas-golden-boot-race",
+      "verifiedAt": "2026-12-23"
+    },
+    {
+      "name": "Kakeru Saito",
+      "rank": 10,
+      "team": "JPN",
+      "goals": 4,
+      "assists": 1,
+      "minutes": null,
+      "position": "FW",
+      "previousMinutes": 185,
+      "previousMinutesAsOf": "2026-12-01",
+      "sourceUrl": "https://www.fifa.com/en/tournaments/mens/u17worldcup/qatar-2026/articles/adidas-golden-boot-race",
+      "verifiedAt": "2026-12-23"
     },
     {
       "name": "Sukhrob Sadirjanov",
-      "rank": 6,
+      "rank": null,
       "team": "UZB",
       "goals": 4,
       "assists": 0,
       "minutes": 268,
-      "position": "FW"
+      "position": "FW",
+      "previousRank": 6,
+      "statsAsOf": "2026-12-01"
     },
     {
       "name": "Yacine Abed",
-      "rank": 7,
+      "rank": null,
       "team": "ALG",
       "goals": 4,
       "assists": 0,
       "minutes": 277,
-      "position": "FW"
+      "position": "FW",
+      "previousRank": 7,
+      "statsAsOf": "2026-12-01"
     },
     {
       "name": "Cillian Murphy",
-      "rank": 8,
+      "rank": null,
       "team": "IRL",
       "goals": 3,
       "assists": 2,
       "minutes": 356,
-      "position": "MF"
+      "position": "MF",
+      "previousRank": 8,
+      "statsAsOf": "2026-12-01"
     },
     {
       "name": "Konstantinos Souvlatzis",
-      "rank": 9,
+      "rank": null,
       "team": "GRE",
       "goals": 3,
       "assists": 1,
       "minutes": 210,
-      "position": "FW"
+      "position": "FW",
+      "previousRank": 9,
+      "statsAsOf": "2026-12-01"
     },
     {
       "name": "Maki Kitahara",
-      "rank": 10,
+      "rank": null,
       "team": "JPN",
       "goals": 3,
       "assists": 1,
       "minutes": 230,
-      "position": "MF"
+      "position": "MF",
+      "previousRank": 10,
+      "statsAsOf": "2026-12-01"
     },
     {
       "name": "Zhao Songyuan",
-      "rank": 11,
+      "rank": null,
       "team": "CHN",
       "goals": 3,
       "assists": 1,
       "minutes": 234,
-      "position": "FW"
+      "position": "FW",
+      "previousRank": 11,
+      "statsAsOf": "2026-12-01"
     },
     {
       "name": "Owen Mukisa",
-      "rank": 12,
+      "rank": null,
       "team": "UGA",
       "goals": 3,
       "assists": 1,
       "minutes": 245,
-      "position": "FW"
-    },
-    {
-      "name": "Federico Croci",
-      "rank": 13,
-      "team": "ITA",
-      "goals": 3,
-      "assists": 1,
-      "minutes": 248,
-      "position": "FW"
+      "position": "FW",
+      "previousRank": 12,
+      "statsAsOf": "2026-12-01"
     },
     {
       "name": "Adan Sanchez",
-      "rank": 14,
+      "rank": null,
       "team": "MEX",
       "goals": 3,
       "assists": 1,
       "minutes": 249,
-      "position": "FW"
+      "position": "FW",
+      "previousRank": 14,
+      "statsAsOf": "2026-12-01"
     },
     {
       "name": "Rodrigo Jr",
-      "rank": 15,
+      "rank": null,
       "team": "BRA",
       "goals": 3,
       "assists": 1,
       "minutes": 322,
-      "position": "FW"
+      "position": "FW",
+      "previousRank": 15,
+      "statsAsOf": "2026-12-01"
     },
     {
       "name": "Pablo Barreiro",
-      "rank": 16,
+      "rank": null,
       "team": "URU",
       "goals": 3,
       "assists": 1,
       "minutes": 358,
-      "position": "MF"
+      "position": "MF",
+      "previousRank": 16,
+      "statsAsOf": "2026-12-01"
     },
     {
       "name": "Alirio Cuna",
-      "rank": 17,
+      "rank": null,
       "team": "MOZ",
       "goals": 3,
       "assists": 1,
       "minutes": 384,
-      "position": "FW"
+      "position": "FW",
+      "previousRank": 17,
+      "statsAsOf": "2026-12-01"
     },
     {
       "name": "Lucas Emanuel",
-      "rank": 18,
+      "rank": null,
       "team": "BRA",
       "goals": 3,
       "assists": 0,
       "minutes": 59,
-      "position": "FW"
+      "position": "FW",
+      "previousRank": 18,
+      "statsAsOf": "2026-12-01"
     },
     {
       "name": "Rami Lougmani",
-      "rank": 19,
+      "rank": null,
       "team": "MAR",
       "goals": 3,
       "assists": 0,
       "minutes": 145,
-      "position": "FW"
+      "position": "FW",
+      "previousRank": 19,
+      "statsAsOf": "2026-12-01"
     },
     {
       "name": "Roberto Tomas",
-      "rank": 20,
+      "rank": null,
       "team": "ESP",
       "goals": 3,
       "assists": 0,
       "minutes": 156,
-      "position": "FW"
-    },
-    {
-      "name": "Sega Mbodji",
-      "rank": 21,
-      "team": "SEN",
-      "goals": 3,
-      "assists": 0,
-      "minutes": 171,
-      "position": "FW"
-    },
-    {
-      "name": "Kakeru Saito",
-      "rank": 22,
-      "team": "JPN",
-      "goals": 3,
-      "assists": 0,
-      "minutes": 185,
-      "position": "FW"
+      "position": "FW",
+      "previousRank": 20,
+      "statsAsOf": "2026-12-01"
     },
     {
       "name": "Toni Ruso",
-      "rank": 23,
+      "rank": null,
       "team": "CRO",
       "goals": 3,
       "assists": 0,
       "minutes": 247,
-      "position": "FW"
+      "position": "FW",
+      "previousRank": 23,
+      "statsAsOf": "2026-12-01"
     },
     {
       "name": "Ziyad Baha",
-      "rank": 24,
+      "rank": null,
       "team": "MAR",
       "goals": 3,
       "assists": 0,
       "minutes": 295,
-      "position": "FW"
+      "position": "FW",
+      "previousRank": 24,
+      "statsAsOf": "2026-12-01"
     },
     {
       "name": "Amaro Perez",
-      "rank": 25,
+      "rank": null,
       "team": "CHI",
       "goals": 3,
       "assists": 0,
       "minutes": 334,
-      "position": "FW"
+      "position": "FW",
+      "previousRank": 25,
+      "statsAsOf": "2026-12-01"
     },
     {
       "name": "Jelle Driessen",
-      "rank": 26,
+      "rank": null,
       "team": "BEL",
       "goals": 2,
       "assists": 4,
       "minutes": 273,
-      "position": "MF"
+      "position": "MF",
+      "previousRank": 26,
+      "statsAsOf": "2026-12-01"
     },
     {
       "name": "Konstantinos Karangelis",
-      "rank": 28,
+      "rank": null,
       "team": "GRE",
       "goals": 2,
       "assists": 3,
       "minutes": 222,
-      "position": "DF"
+      "position": "DF",
+      "previousRank": 28,
+      "statsAsOf": "2026-12-01"
     },
     {
       "name": "Kuang Zhaolei",
-      "rank": 29,
+      "rank": null,
       "team": "CHN",
       "goals": 2,
       "assists": 2,
       "minutes": 196,
-      "position": "MF"
+      "position": "MF",
+      "previousRank": 29,
+      "statsAsOf": "2026-12-01"
     },
     {
       "name": "Sidy Barhama Ndiaye",
-      "rank": 30,
+      "rank": null,
       "team": "SEN",
       "goals": 2,
       "assists": 2,
       "minutes": 243,
-      "position": "FW"
+      "position": "FW",
+      "previousRank": 30,
+      "statsAsOf": "2026-12-01"
     },
     {
       "name": "Ismail El Aoud",
-      "rank": 31,
+      "rank": null,
       "team": "MAR",
       "goals": 2,
       "assists": 2,
       "minutes": 270,
-      "position": "FW"
+      "position": "FW",
+      "previousRank": 31,
+      "statsAsOf": "2026-12-01"
     },
     {
       "name": "Ibrahima Dione",
-      "rank": 32,
+      "rank": null,
       "team": "SEN",
       "goals": 2,
       "assists": 1,
       "minutes": 199,
-      "position": "FW"
+      "position": "FW",
+      "previousRank": 32,
+      "statsAsOf": "2026-12-01"
     },
     {
       "name": "Thomas Corigliano",
-      "rank": 33,
+      "rank": null,
       "team": "ITA",
       "goals": 2,
       "assists": 1,
       "minutes": 209,
-      "position": "MF"
+      "position": "MF",
+      "previousRank": 33,
+      "statsAsOf": "2026-12-01"
     },
     {
       "name": "Owen Emeka",
-      "rank": 34,
+      "rank": null,
       "team": "ESP",
       "goals": 2,
       "assists": 1,
       "minutes": 237,
-      "position": "FW"
+      "position": "FW",
+      "previousRank": 34,
+      "statsAsOf": "2026-12-01"
     },
     {
       "name": "Wan Xiang",
-      "rank": 35,
+      "rank": null,
       "team": "CHN",
       "goals": 2,
       "assists": 1,
       "minutes": 263,
-      "position": "MF"
+      "position": "MF",
+      "previousRank": 35,
+      "statsAsOf": "2026-12-01"
     },
     {
       "name": "Simon Escobar",
-      "rank": 36,
+      "rank": null,
       "team": "ARG",
       "goals": 2,
       "assists": 1,
       "minutes": 277,
-      "position": "DF"
+      "position": "DF",
+      "previousRank": 36,
+      "statsAsOf": "2026-12-01"
     },
     {
       "name": "Nguyen Luc",
-      "rank": 37,
+      "rank": null,
       "team": "VIE",
       "goals": 2,
       "assists": 1,
       "minutes": 288,
-      "position": "MF"
+      "position": "MF",
+      "previousRank": 37,
+      "statsAsOf": "2026-12-01"
     },
     {
       "name": "Kiyan Achahbar",
-      "rank": 38,
+      "rank": null,
       "team": "BEL",
       "goals": 2,
       "assists": 1,
       "minutes": 322,
-      "position": "FW"
+      "position": "FW",
+      "previousRank": 38,
+      "statsAsOf": "2026-12-01"
     },
     {
       "name": "Ibrahim Rabbaj",
-      "rank": 39,
+      "rank": null,
       "team": "MAR",
       "goals": 2,
       "assists": 1,
       "minutes": 324,
-      "position": "FW"
+      "position": "FW",
+      "previousRank": 39,
+      "statsAsOf": "2026-12-01"
     },
     {
       "name": "Loan Merrifield",
-      "rank": 40,
+      "rank": null,
       "team": "FRA",
       "goals": 2,
       "assists": 0,
       "minutes": 89,
-      "position": "FW"
+      "position": "FW",
+      "previousRank": 40,
+      "statsAsOf": "2026-12-01"
     },
     {
       "name": "Tadija Samardzic",
-      "rank": 41,
+      "rank": null,
       "team": "SRB",
       "goals": 2,
       "assists": 0,
       "minutes": 110,
-      "position": "FW"
+      "position": "FW",
+      "previousRank": 41,
+      "statsAsOf": "2026-12-01"
     },
     {
       "name": "Khaled Mokhtar",
-      "rank": 42,
+      "rank": null,
       "team": "EGY",
       "goals": 2,
       "assists": 0,
       "minutes": 124,
-      "position": "FW"
+      "position": "FW",
+      "previousRank": 42,
+      "statsAsOf": "2026-12-01"
     },
     {
       "name": "Jorge Dominguez Lituba",
-      "rank": 43,
+      "rank": null,
       "team": "ESP",
       "goals": 2,
       "assists": 0,
       "minutes": 174,
-      "position": "DF"
-    },
-    {
-      "name": "Djigui Koita",
-      "rank": 44,
-      "team": "MLI",
-      "goals": 2,
-      "assists": 0,
-      "minutes": 176,
-      "position": "FW"
+      "position": "DF",
+      "previousRank": 43,
+      "statsAsOf": "2026-12-01"
     },
     {
       "name": "Matteo Soria",
-      "rank": 45,
+      "rank": null,
       "team": "BEL",
       "goals": 2,
       "assists": 0,
       "minutes": 181,
-      "position": "FW"
+      "position": "FW",
+      "previousRank": 45,
+      "statsAsOf": "2026-12-01"
     },
     {
       "name": "Yojanny Gonzalez",
-      "rank": 46,
+      "rank": null,
       "team": "CUB",
       "goals": 2,
       "assists": 0,
       "minutes": 182,
-      "position": "FW"
+      "position": "FW",
+      "previousRank": 46,
+      "statsAsOf": "2026-12-01"
     },
     {
       "name": "Izak Jezic",
-      "rank": 47,
+      "rank": null,
       "team": "CRO",
       "goals": 2,
       "assists": 0,
       "minutes": 190,
-      "position": "DF"
+      "position": "DF",
+      "previousRank": 47,
+      "statsAsOf": "2026-12-01"
     },
     {
       "name": "Muhammad Khakimov",
-      "rank": 48,
+      "rank": null,
       "team": "UZB",
       "goals": 2,
       "assists": 0,
       "minutes": 198,
-      "position": "DF"
+      "position": "DF",
+      "previousRank": 48,
+      "statsAsOf": "2026-12-01"
     },
     {
       "name": "Roman Lozada",
-      "rank": 49,
+      "rank": null,
       "team": "VEN",
       "goals": 2,
       "assists": 0,
       "minutes": 206,
-      "position": "MF"
+      "position": "MF",
+      "previousRank": 49,
+      "statsAsOf": "2026-12-01"
     },
     {
       "name": "Halidou Maiga",
-      "rank": 50,
+      "rank": null,
       "team": "MLI",
       "goals": 2,
       "assists": 0,
       "minutes": 220,
-      "position": "MF"
+      "position": "MF",
+      "previousRank": 50,
+      "statsAsOf": "2026-12-01"
     },
     {
       "name": "Yousef Abdullah",
-      "rank": 51,
+      "rank": null,
       "team": "EGY",
       "goals": 2,
       "assists": 0,
       "minutes": 221,
-      "position": "MF"
+      "position": "MF",
+      "previousRank": 51,
+      "statsAsOf": "2026-12-01"
     },
     {
       "name": "Kelvin Brown",
-      "rank": 52,
+      "rank": null,
       "team": "JAM",
       "goals": 2,
       "assists": 0,
       "minutes": 225,
-      "position": "FW"
+      "position": "FW",
+      "previousRank": 52,
+      "statsAsOf": "2026-12-01"
     },
     {
       "name": "Facundo Rodriguez",
-      "rank": 53,
+      "rank": null,
       "team": "URU",
       "goals": 2,
       "assists": 0,
       "minutes": 228,
-      "position": "MF"
+      "position": "MF",
+      "previousRank": 53,
+      "statsAsOf": "2026-12-01"
     },
     {
       "name": "Faraji Kayanda",
-      "rank": 54,
+      "rank": null,
       "team": "TAN",
       "goals": 2,
       "assists": 0,
       "minutes": 235,
-      "position": "FW"
+      "position": "FW",
+      "previousRank": 54,
+      "statsAsOf": "2026-12-01"
     },
     {
       "name": "Jhon Guerrero",
-      "rank": 55,
+      "rank": null,
       "team": "ECU",
       "goals": 2,
       "assists": 0,
       "minutes": 237,
-      "position": "FW"
+      "position": "FW",
+      "previousRank": 55,
+      "statsAsOf": "2026-12-01"
     },
     {
       "name": "Diego Perillo",
-      "rank": 56,
+      "rank": null,
       "team": "ITA",
       "goals": 2,
       "assists": 0,
       "minutes": 250,
-      "position": "FW"
+      "position": "FW",
+      "previousRank": 56,
+      "statsAsOf": "2026-12-01"
     },
     {
       "name": "Asadbek Makhtumov",
-      "rank": 57,
+      "rank": null,
       "team": "TJK",
       "goals": 2,
       "assists": 0,
       "minutes": 285,
-      "position": "FW"
+      "position": "FW",
+      "previousRank": 57,
+      "statsAsOf": "2026-12-01"
     },
     {
       "name": "Giovanni Baroni",
-      "rank": 58,
+      "rank": null,
       "team": "ARG",
       "goals": 2,
       "assists": 0,
       "minutes": 299,
-      "position": "MF"
+      "position": "MF",
+      "previousRank": 58,
+      "statsAsOf": "2026-12-01"
     },
     {
       "name": "Koudougnon Drebo",
-      "rank": 59,
+      "rank": null,
       "team": "CIV",
       "goals": 2,
       "assists": 0,
       "minutes": 301,
-      "position": "DF"
+      "position": "DF",
+      "previousRank": 59,
+      "statsAsOf": "2026-12-01"
     },
     {
       "name": "Gerson Gutierrez",
-      "rank": 60,
+      "rank": null,
       "team": "MEX",
       "goals": 2,
       "assists": 0,
       "minutes": 303,
-      "position": "DF"
+      "position": "DF",
+      "previousRank": 60,
+      "statsAsOf": "2026-12-01"
     },
     {
       "name": "Kaue Furquim",
-      "rank": 61,
+      "rank": null,
       "team": "BRA",
       "goals": 2,
       "assists": 0,
       "minutes": 323,
-      "position": "FW"
+      "position": "FW",
+      "previousRank": 61,
+      "statsAsOf": "2026-12-01"
     },
     {
       "name": "Tinus Moorthamer",
-      "rank": 62,
+      "rank": null,
       "team": "BEL",
       "goals": 2,
       "assists": 0,
       "minutes": 324,
-      "position": "DF"
+      "position": "DF",
+      "previousRank": 62,
+      "statsAsOf": "2026-12-01"
     },
     {
       "name": "Faris Bushaqraa",
-      "rank": 63,
+      "rank": null,
       "team": "KSA",
       "goals": 2,
       "assists": 0,
       "minutes": 330,
-      "position": "FW"
+      "position": "FW",
+      "previousRank": 63,
+      "statsAsOf": "2026-12-01"
     },
     {
       "name": "Khenzane",
-      "rank": 64,
+      "rank": null,
       "team": "MOZ",
       "goals": 2,
       "assists": 0,
       "minutes": 354,
-      "position": "MF"
+      "position": "MF",
+      "previousRank": 64,
+      "statsAsOf": "2026-12-01"
     },
     {
       "name": "Ahn Sunhyun",
-      "rank": 65,
+      "rank": null,
       "team": "KOR",
       "goals": 1,
       "assists": 3,
       "minutes": 222,
-      "position": "MF"
+      "position": "MF",
+      "previousRank": 65,
+      "statsAsOf": "2026-12-01"
     },
     {
       "name": "Ahmed Safwat",
-      "rank": 66,
+      "rank": null,
       "team": "EGY",
       "goals": 1,
       "assists": 3,
       "minutes": 274,
-      "position": "FW"
+      "position": "FW",
+      "previousRank": 66,
+      "statsAsOf": "2026-12-01"
     },
     {
       "name": "Ryan Sheridan",
-      "rank": 67,
+      "rank": null,
       "team": "IRL",
       "goals": 1,
       "assists": 3,
       "minutes": 385,
-      "position": "MF"
+      "position": "MF",
+      "previousRank": 67,
+      "statsAsOf": "2026-12-01"
     },
     {
       "name": "Aly Traore",
-      "rank": 68,
+      "rank": null,
       "team": "FRA",
       "goals": 1,
       "assists": 2,
       "minutes": 183,
-      "position": "FW"
+      "position": "FW",
+      "previousRank": 68,
+      "statsAsOf": "2026-12-01"
     },
     {
       "name": "Zaid Alburi",
-      "rank": 69,
+      "rank": null,
       "team": "KSA",
       "goals": 1,
       "assists": 2,
       "minutes": 198,
-      "position": "DF"
+      "position": "DF",
+      "previousRank": 69,
+      "statsAsOf": "2026-12-01"
     },
     {
       "name": "Takeshi Wada",
-      "rank": 70,
+      "rank": null,
       "team": "JPN",
       "goals": 1,
       "assists": 2,
       "minutes": 209,
-      "position": "MF"
+      "position": "MF",
+      "previousRank": 70,
+      "statsAsOf": "2026-12-01"
     },
     {
       "name": "Isima Magala",
-      "rank": 71,
+      "rank": null,
       "team": "UGA",
       "goals": 1,
       "assists": 2,
       "minutes": 221,
-      "position": "MF"
+      "position": "MF",
+      "previousRank": 71,
+      "statsAsOf": "2026-12-01"
     },
     {
       "name": "Francesco Gasparello",
-      "rank": 72,
+      "rank": null,
       "team": "ITA",
       "goals": 1,
       "assists": 2,
       "minutes": 229,
-      "position": "MF"
+      "position": "MF",
+      "previousRank": 72,
+      "statsAsOf": "2026-12-01"
     },
     {
       "name": "Marco Company",
-      "rank": 74,
+      "rank": null,
       "team": "ESP",
       "goals": 1,
       "assists": 2,
       "minutes": 281,
-      "position": "MF"
+      "position": "MF",
+      "previousRank": 74,
+      "statsAsOf": "2026-12-01"
     },
     {
       "name": "Richard Wendel",
-      "rank": 75,
+      "rank": null,
       "team": "BRA",
       "goals": 1,
       "assists": 2,
       "minutes": 286,
-      "position": "DF"
+      "position": "DF",
+      "previousRank": 75,
+      "statsAsOf": "2026-12-01"
     },
     {
       "name": "Mehrubon Odilzoda",
-      "rank": 76,
+      "rank": null,
       "team": "TJK",
       "goals": 1,
       "assists": 2,
       "minutes": 381,
-      "position": "MF"
+      "position": "MF",
+      "previousRank": 76,
+      "statsAsOf": "2026-12-01"
     },
     {
       "name": "Samuel Martinez",
-      "rank": 77,
+      "rank": null,
       "team": "COL",
       "goals": 1,
       "assists": 1,
       "minutes": 103,
-      "position": "MF"
+      "position": "MF",
+      "previousRank": 77,
+      "statsAsOf": "2026-12-01"
     },
     {
       "name": "Macenat Prophete",
-      "rank": 78,
+      "rank": null,
       "team": "HAI",
       "goals": 1,
       "assists": 1,
       "minutes": 135,
-      "position": "FW"
+      "position": "FW",
+      "previousRank": 78,
+      "statsAsOf": "2026-12-01"
     },
     {
       "name": "Riku Nakashima",
-      "rank": 79,
+      "rank": null,
       "team": "JPN",
       "goals": 1,
       "assists": 1,
       "minutes": 153,
-      "position": "MF"
+      "position": "MF",
+      "previousRank": 79,
+      "statsAsOf": "2026-12-01"
     },
     {
       "name": "Patrik Lacic",
-      "rank": 80,
+      "rank": null,
       "team": "CRO",
       "goals": 1,
       "assists": 1,
       "minutes": 164,
-      "position": "DF"
+      "position": "DF",
+      "previousRank": 80,
+      "statsAsOf": "2026-12-01"
     },
     {
       "name": "Park Jooho",
-      "rank": 81,
+      "rank": null,
       "team": "KOR",
       "goals": 1,
       "assists": 1,
       "minutes": 187,
-      "position": "MF"
+      "position": "MF",
+      "previousRank": 81,
+      "statsAsOf": "2026-12-01"
     },
     {
       "name": "Aviel Hentcho",
-      "rank": 82,
+      "rank": null,
       "team": "CMR",
       "goals": 1,
       "assists": 1,
       "minutes": 192,
-      "position": "MF"
-    },
-    {
-      "name": "Jacopo Landi",
-      "rank": 83,
-      "team": "ITA",
-      "goals": 1,
-      "assists": 1,
-      "minutes": 207,
-      "position": "FW"
+      "position": "MF",
+      "previousRank": 82,
+      "statsAsOf": "2026-12-01"
     },
     {
       "name": "Akhrorbek Ravshanbekov",
-      "rank": 84,
+      "rank": null,
       "team": "UZB",
       "goals": 1,
       "assists": 1,
       "minutes": 221,
-      "position": "MF"
+      "position": "MF",
+      "previousRank": 84,
+      "statsAsOf": "2026-12-01"
     },
     {
       "name": "Noha Tiehi",
-      "rank": 85,
+      "rank": null,
       "team": "FRA",
       "goals": 1,
       "assists": 1,
       "minutes": 222,
-      "position": "FW"
+      "position": "FW",
+      "previousRank": 85,
+      "statsAsOf": "2026-12-01"
     },
     {
       "name": "Joao Couto",
-      "rank": 86,
+      "rank": null,
       "team": "BRA",
       "goals": 1,
       "assists": 1,
       "minutes": 227,
-      "position": "FW"
+      "position": "FW",
+      "previousRank": 86,
+      "statsAsOf": "2026-12-01"
     },
     {
       "name": "Komiljon Sharipov",
-      "rank": 87,
+      "rank": null,
       "team": "TJK",
       "goals": 1,
       "assists": 1,
       "minutes": 245,
-      "position": "MF"
+      "position": "MF",
+      "previousRank": 87,
+      "statsAsOf": "2026-12-01"
     },
     {
       "name": "Kamil Castillo",
-      "rank": 88,
+      "rank": null,
       "team": "DOM",
       "goals": 1,
       "assists": 1,
       "minutes": 246,
-      "position": "FW"
+      "position": "FW",
+      "previousRank": 88,
+      "statsAsOf": "2026-12-01"
     },
     {
       "name": "Bikhishti Radzhabzod",
-      "rank": 89,
+      "rank": null,
       "team": "TJK",
       "goals": 1,
       "assists": 1,
       "minutes": 269,
-      "position": "FW"
+      "position": "FW",
+      "previousRank": 89,
+      "statsAsOf": "2026-12-01"
     },
     {
       "name": "Gioele Giammattei",
-      "rank": 90,
+      "rank": null,
       "team": "ITA",
       "goals": 1,
       "assists": 1,
       "minutes": 274,
-      "position": "MF"
+      "position": "MF",
+      "previousRank": 90,
+      "statsAsOf": "2026-12-01"
     },
     {
       "name": "El Hadji Sow",
-      "rank": 91,
+      "rank": null,
       "team": "SEN",
       "goals": 1,
       "assists": 1,
       "minutes": 282,
-      "position": "MF"
+      "position": "MF",
+      "previousRank": 91,
+      "statsAsOf": "2026-12-01"
     },
     {
       "name": "Jordi Pesquer",
-      "rank": 92,
+      "rank": null,
       "team": "ESP",
       "goals": 1,
       "assists": 1,
       "minutes": 284,
-      "position": "DF"
+      "position": "DF",
+      "previousRank": 92,
+      "statsAsOf": "2026-12-01"
     },
     {
       "name": "Makan Sacko",
-      "rank": 93,
+      "rank": null,
       "team": "MLI",
       "goals": 1,
       "assists": 1,
       "minutes": 284,
-      "position": "DF"
+      "position": "DF",
+      "previousRank": 93,
+      "statsAsOf": "2026-12-01"
     },
     {
       "name": "Luka Bartolovic",
-      "rank": 94,
+      "rank": null,
       "team": "CRO",
       "goals": 1,
       "assists": 1,
       "minutes": 284,
-      "position": "FW"
+      "position": "FW",
+      "previousRank": 94,
+      "statsAsOf": "2026-12-01"
     },
     {
       "name": "Harafat Diabate",
-      "rank": 95,
+      "rank": null,
       "team": "CIV",
       "goals": 1,
       "assists": 1,
       "minutes": 328,
-      "position": "FW"
+      "position": "FW",
+      "previousRank": 95,
+      "statsAsOf": "2026-12-01"
     },
     {
       "name": "Xander Dierckx",
-      "rank": 96,
+      "rank": null,
       "team": "BEL",
       "goals": 1,
       "assists": 1,
       "minutes": 343,
-      "position": "MF"
+      "position": "MF",
+      "previousRank": 96,
+      "statsAsOf": "2026-12-01"
     },
     {
       "name": "Liang Shiyu",
-      "rank": 97,
+      "rank": null,
       "team": "CHN",
       "goals": 1,
       "assists": 0,
       "minutes": 46,
-      "position": "MF"
+      "position": "MF",
+      "previousRank": 97,
+      "statsAsOf": "2026-12-01"
     },
     {
       "name": "Zhang Junhao",
-      "rank": 98,
+      "rank": null,
       "team": "CHN",
       "goals": 1,
       "assists": 0,
       "minutes": 46,
-      "position": "DF"
+      "position": "DF",
+      "previousRank": 98,
+      "statsAsOf": "2026-12-01"
     },
     {
       "name": "Abdoulaye Ndiaye",
-      "rank": 99,
+      "rank": null,
       "team": "QAT",
       "goals": 1,
       "assists": 0,
       "minutes": 60,
-      "position": "FW"
+      "position": "FW",
+      "previousRank": 99,
+      "statsAsOf": "2026-12-01"
     },
     {
       "name": "Mubai",
-      "rank": 100,
+      "rank": null,
       "team": "MOZ",
       "goals": 1,
       "assists": 0,
       "minutes": 66,
-      "position": "MF"
+      "position": "MF",
+      "previousRank": 100,
+      "statsAsOf": "2026-12-01"
     },
     {
       "name": "Denis Aevoaei",
-      "rank": 101,
+      "rank": null,
       "team": "ROU",
       "goals": 1,
       "assists": 0,
       "minutes": 78,
-      "position": "MF"
+      "position": "MF",
+      "previousRank": 101,
+      "statsAsOf": "2026-12-01"
     },
     {
       "name": "Georgio Hassarati",
-      "rank": 102,
+      "rank": null,
       "team": "AUS",
       "goals": 1,
       "assists": 0,
       "minutes": 78,
-      "position": "FW"
+      "position": "FW",
+      "previousRank": 102,
+      "statsAsOf": "2026-12-01"
     },
     {
       "name": "Nicolas Rodriguez",
-      "rank": 103,
+      "rank": null,
       "team": "URU",
       "goals": 1,
       "assists": 0,
       "minutes": 80,
-      "position": "MF"
+      "position": "MF",
+      "previousRank": 103,
+      "statsAsOf": "2026-12-01"
     },
     {
       "name": "Sanaba Keita",
-      "rank": 104,
+      "rank": null,
       "team": "MLI",
       "goals": 1,
       "assists": 0,
       "minutes": 90,
-      "position": "FW"
+      "position": "FW",
+      "previousRank": 104,
+      "statsAsOf": "2026-12-01"
     },
     {
       "name": "Tommaso Casagrande",
-      "rank": 105,
+      "rank": null,
       "team": "ITA",
       "goals": 1,
       "assists": 0,
       "minutes": 98,
-      "position": "FW"
+      "position": "FW",
+      "previousRank": 105,
+      "statsAsOf": "2026-12-01"
     },
     {
       "name": "Sarafianos Papasarafianos",
-      "rank": 106,
+      "rank": null,
       "team": "GRE",
       "goals": 1,
       "assists": 0,
       "minutes": 103,
-      "position": "MF"
+      "position": "MF",
+      "previousRank": 106,
+      "statsAsOf": "2026-12-01"
     },
     {
       "name": "Ziad Souidi",
-      "rank": 107,
+      "rank": null,
       "team": "EGY",
       "goals": 1,
       "assists": 0,
       "minutes": 105,
-      "position": "FW"
+      "position": "FW",
+      "previousRank": 107,
+      "statsAsOf": "2026-12-01"
     },
     {
       "name": "Ilyes Mekkaoui",
-      "rank": 108,
+      "rank": null,
       "team": "ALG",
       "goals": 1,
       "assists": 0,
       "minutes": 108,
-      "position": "DF"
+      "position": "DF",
+      "previousRank": 108,
+      "statsAsOf": "2026-12-01"
     },
     {
       "name": "Nebojsa Grujic",
-      "rank": 109,
+      "rank": null,
       "team": "SRB",
       "goals": 1,
       "assists": 0,
       "minutes": 108,
-      "position": "FW"
+      "position": "FW",
+      "previousRank": 109,
+      "statsAsOf": "2026-12-01"
     },
     {
       "name": "John Woldegiorgis",
-      "rank": 110,
+      "rank": null,
       "team": "NZL",
       "goals": 1,
       "assists": 0,
       "minutes": 111,
-      "position": "FW"
+      "position": "FW",
+      "previousRank": 110,
+      "statsAsOf": "2026-12-01"
     },
     {
       "name": "Matei Padure",
-      "rank": 111,
+      "rank": null,
       "team": "ROU",
       "goals": 1,
       "assists": 0,
       "minutes": 116,
-      "position": "MF"
+      "position": "MF",
+      "previousRank": 111,
+      "statsAsOf": "2026-12-01"
     },
     {
       "name": "Argyrios Argyriou",
-      "rank": 112,
+      "rank": null,
       "team": "GRE",
       "goals": 1,
       "assists": 0,
       "minutes": 123,
-      "position": "FW"
+      "position": "FW",
+      "previousRank": 112,
+      "statsAsOf": "2026-12-01"
     },
     {
       "name": "Anass El Khazri",
-      "rank": 113,
+      "rank": null,
       "team": "MAR",
       "goals": 1,
       "assists": 0,
       "minutes": 124,
-      "position": "FW"
+      "position": "FW",
+      "previousRank": 113,
+      "statsAsOf": "2026-12-01"
     },
     {
       "name": "Duy Khang",
-      "rank": 114,
+      "rank": null,
       "team": "VIE",
       "goals": 1,
       "assists": 0,
       "minutes": 136,
-      "position": "MF"
+      "position": "MF",
+      "previousRank": 114,
+      "statsAsOf": "2026-12-01"
     },
     {
       "name": "Maurice Biaye",
-      "rank": 115,
+      "rank": null,
       "team": "SEN",
       "goals": 1,
       "assists": 0,
       "minutes": 139,
-      "position": "MF"
+      "position": "MF",
+      "previousRank": 115,
+      "statsAsOf": "2026-12-01"
     },
     {
       "name": "Yeremaiah Ramos",
-      "rank": 116,
+      "rank": null,
       "team": "ESP",
       "goals": 1,
       "assists": 0,
       "minutes": 141,
-      "position": "FW"
+      "position": "FW",
+      "previousRank": 116,
+      "statsAsOf": "2026-12-01"
     },
     {
       "name": "Jorshuad Pilarte",
-      "rank": 117,
+      "rank": null,
       "team": "CRC",
       "goals": 1,
       "assists": 0,
       "minutes": 142,
-      "position": "MF"
+      "position": "MF",
+      "previousRank": 117,
+      "statsAsOf": "2026-12-01"
     },
     {
       "name": "Luqman Mbalasalu",
-      "rank": 118,
+      "rank": null,
       "team": "TAN",
       "goals": 1,
       "assists": 0,
       "minutes": 144,
-      "position": "FW"
+      "position": "FW",
+      "previousRank": 118,
+      "statsAsOf": "2026-12-01"
     },
     {
       "name": "Omran Khatar",
-      "rank": 119,
+      "rank": null,
       "team": "DEN",
       "goals": 1,
       "assists": 0,
       "minutes": 144,
-      "position": "FW"
+      "position": "FW",
+      "previousRank": 119,
+      "statsAsOf": "2026-12-01"
     },
     {
       "name": "Rodrigo Catalan",
-      "rank": 120,
+      "rank": null,
       "team": "CHI",
       "goals": 1,
       "assists": 0,
       "minutes": 145,
-      "position": "MF"
+      "position": "MF",
+      "previousRank": 120,
+      "statsAsOf": "2026-12-01"
     },
     {
       "name": "Ibrahima Konte",
-      "rank": 121,
+      "rank": null,
       "team": "SEN",
       "goals": 1,
       "assists": 0,
       "minutes": 147,
-      "position": "MF"
+      "position": "MF",
+      "previousRank": 121,
+      "statsAsOf": "2026-12-01"
     },
     {
       "name": "Eduardo Bodnar",
-      "rank": 122,
+      "rank": null,
       "team": "ROU",
       "goals": 1,
       "assists": 0,
       "minutes": 152,
-      "position": "FW"
+      "position": "FW",
+      "previousRank": 122,
+      "statsAsOf": "2026-12-01"
     },
     {
       "name": "Nam Ian",
-      "rank": 123,
+      "rank": null,
       "team": "KOR",
       "goals": 1,
       "assists": 0,
       "minutes": 163,
-      "position": "FW"
+      "position": "FW",
+      "previousRank": 123,
+      "statsAsOf": "2026-12-01"
     },
     {
       "name": "Kim Jiho",
-      "rank": 124,
+      "rank": null,
       "team": "KOR",
       "goals": 1,
       "assists": 0,
       "minutes": 163,
-      "position": "MF"
+      "position": "MF",
+      "previousRank": 124,
+      "statsAsOf": "2026-12-01"
     },
     {
       "name": "Bassirou Nkoto",
-      "rank": 125,
+      "rank": null,
       "team": "CMR",
       "goals": 1,
       "assists": 0,
       "minutes": 175,
-      "position": "MF"
+      "position": "MF",
+      "previousRank": 125,
+      "statsAsOf": "2026-12-01"
     },
     {
       "name": "Dragan Anokic",
-      "rank": 126,
+      "rank": null,
       "team": "SRB",
       "goals": 1,
       "assists": 0,
       "minutes": 175,
-      "position": "MF"
+      "position": "MF",
+      "previousRank": 126,
+      "statsAsOf": "2026-12-01"
     },
     {
       "name": "Santiago Sanchez",
-      "rank": 127,
+      "rank": null,
       "team": "VEN",
       "goals": 1,
       "assists": 0,
       "minutes": 175,
-      "position": "FW"
+      "position": "FW",
+      "previousRank": 127,
+      "statsAsOf": "2026-12-01"
     },
     {
       "name": "Niels Filippo",
-      "rank": 128,
+      "rank": null,
       "team": "BEL",
       "goals": 1,
       "assists": 0,
       "minutes": 179,
-      "position": "FW"
+      "position": "FW",
+      "previousRank": 128,
+      "statsAsOf": "2026-12-01"
     },
     {
       "name": "Omar Ayman",
-      "rank": 129,
+      "rank": null,
       "team": "QAT",
       "goals": 1,
       "assists": 0,
       "minutes": 182,
-      "position": "MF"
+      "position": "MF",
+      "previousRank": 129,
+      "statsAsOf": "2026-12-01"
     },
     {
       "name": "Georgios Siozios",
-      "rank": 130,
+      "rank": null,
       "team": "GRE",
       "goals": 1,
       "assists": 0,
       "minutes": 185,
-      "position": "DF"
+      "position": "DF",
+      "previousRank": 130,
+      "statsAsOf": "2026-12-01"
     },
     {
       "name": "Mark Djokaj",
-      "rank": 131,
+      "rank": null,
       "team": "MNE",
       "goals": 1,
       "assists": 0,
       "minutes": 187,
-      "position": "MF"
+      "position": "MF",
+      "previousRank": 131,
+      "statsAsOf": "2026-12-01"
     },
     {
       "name": "Jack Clegg",
-      "rank": 132,
+      "rank": null,
       "team": "NZL",
       "goals": 1,
       "assists": 0,
       "minutes": 190,
-      "position": "FW"
+      "position": "FW",
+      "previousRank": 132,
+      "statsAsOf": "2026-12-01"
     },
     {
       "name": "Ekene Chukwuani",
-      "rank": 133,
+      "rank": null,
       "team": "DEN",
       "goals": 1,
       "assists": 0,
       "minutes": 190,
-      "position": "FW"
+      "position": "FW",
+      "previousRank": 133,
+      "statsAsOf": "2026-12-01"
     },
     {
       "name": "Junior Ofoyrwth",
-      "rank": 134,
+      "rank": null,
       "team": "UGA",
       "goals": 1,
       "assists": 0,
       "minutes": 191,
-      "position": "FW"
+      "position": "FW",
+      "previousRank": 134,
+      "statsAsOf": "2026-12-01"
     },
     {
       "name": "Luis Fragozo",
-      "rank": 135,
+      "rank": null,
       "team": "ECU",
       "goals": 1,
       "assists": 0,
       "minutes": 193,
-      "position": "FW"
+      "position": "FW",
+      "previousRank": 135,
+      "statsAsOf": "2026-12-01"
     },
     {
       "name": "Jonathan Guerrero",
-      "rank": 136,
+      "rank": null,
       "team": "CHI",
       "goals": 1,
       "assists": 0,
       "minutes": 194,
-      "position": "FW"
+      "position": "FW",
+      "previousRank": 136,
+      "statsAsOf": "2026-12-01"
     },
     {
       "name": "Yaya Niang",
-      "rank": 137,
+      "rank": null,
       "team": "MLI",
       "goals": 1,
       "assists": 0,
       "minutes": 194,
-      "position": "FW"
+      "position": "FW",
+      "previousRank": 137,
+      "statsAsOf": "2026-12-01"
     },
     {
       "name": "Abass Diarrassouba",
-      "rank": 138,
+      "rank": null,
       "team": "CIV",
       "goals": 1,
       "assists": 0,
       "minutes": 194,
-      "position": "FW"
+      "position": "FW",
+      "previousRank": 138,
+      "statsAsOf": "2026-12-01"
     },
     {
       "name": "Matias Caicedo",
-      "rank": 139,
+      "rank": null,
       "team": "COL",
       "goals": 1,
       "assists": 0,
       "minutes": 196,
-      "position": "FW"
+      "position": "FW",
+      "previousRank": 139,
+      "statsAsOf": "2026-12-01"
     },
     {
       "name": "Laziz Abduraimov",
-      "rank": 140,
+      "rank": null,
       "team": "UZB",
       "goals": 1,
       "assists": 0,
       "minutes": 196,
-      "position": "FW"
+      "position": "FW",
+      "previousRank": 140,
+      "statsAsOf": "2026-12-01"
     },
     {
       "name": "Tobias Goytia",
-      "rank": 141,
+      "rank": null,
       "team": "ARG",
       "goals": 1,
       "assists": 0,
       "minutes": 203,
-      "position": "FW"
+      "position": "FW",
+      "previousRank": 141,
+      "statsAsOf": "2026-12-01"
     },
     {
       "name": "Joseph Dorongin",
-      "rank": 142,
+      "rank": null,
       "team": "UGA",
       "goals": 1,
       "assists": 0,
       "minutes": 204,
-      "position": "FW"
+      "position": "FW",
+      "previousRank": 142,
+      "statsAsOf": "2026-12-01"
     },
     {
       "name": "Luke Becvinovski",
-      "rank": 143,
+      "rank": null,
       "team": "AUS",
       "goals": 1,
       "assists": 0,
       "minutes": 216,
-      "position": "FW"
+      "position": "FW",
+      "previousRank": 143,
+      "statsAsOf": "2026-12-01"
     },
     {
       "name": "Mouhamed Faye",
-      "rank": 144,
+      "rank": null,
       "team": "SEN",
       "goals": 1,
       "assists": 0,
       "minutes": 217,
-      "position": "MF"
+      "position": "MF",
+      "previousRank": 144,
+      "statsAsOf": "2026-12-01"
     },
     {
       "name": "Sy Bach",
-      "rank": 145,
+      "rank": null,
       "team": "VIE",
       "goals": 1,
       "assists": 0,
       "minutes": 217,
-      "position": "FW"
+      "position": "FW",
+      "previousRank": 145,
+      "statsAsOf": "2026-12-01"
     },
     {
       "name": "Anthony Philips",
-      "rank": 146,
+      "rank": null,
       "team": "BEL",
       "goals": 1,
       "assists": 0,
       "minutes": 220,
-      "position": "FW"
+      "position": "FW",
+      "previousRank": 146,
+      "statsAsOf": "2026-12-01"
     },
     {
       "name": "Dai Nhan",
-      "rank": 147,
+      "rank": null,
       "team": "VIE",
       "goals": 1,
       "assists": 0,
       "minutes": 225,
-      "position": "FW"
+      "position": "FW",
+      "previousRank": 147,
+      "statsAsOf": "2026-12-01"
     },
     {
       "name": "Vito Jakovljevic",
-      "rank": 148,
+      "rank": null,
       "team": "CRO",
       "goals": 1,
       "assists": 0,
       "minutes": 229,
-      "position": "FW"
+      "position": "FW",
+      "previousRank": 148,
+      "statsAsOf": "2026-12-01"
     },
     {
       "name": "Davide Rigo",
-      "rank": 149,
+      "rank": null,
       "team": "ITA",
       "goals": 1,
       "assists": 0,
       "minutes": 240,
-      "position": "DF"
+      "position": "DF",
+      "previousRank": 149,
+      "statsAsOf": "2026-12-01"
     },
     {
       "name": "Miguel Agamez",
-      "rank": 150,
+      "rank": null,
       "team": "COL",
       "goals": 1,
       "assists": 0,
       "minutes": 244,
-      "position": "MF"
+      "position": "MF",
+      "previousRank": 150,
+      "statsAsOf": "2026-12-01"
     },
     {
       "name": "Akol Akon",
-      "rank": 151,
+      "rank": null,
       "team": "AUS",
       "goals": 1,
       "assists": 0,
       "minutes": 244,
-      "position": "FW"
+      "position": "FW",
+      "previousRank": 151,
+      "statsAsOf": "2026-12-01"
     },
     {
       "name": "Marvenly Exilas",
-      "rank": 152,
+      "rank": null,
       "team": "HAI",
       "goals": 1,
       "assists": 0,
       "minutes": 246,
-      "position": "FW"
+      "position": "FW",
+      "previousRank": 152,
+      "statsAsOf": "2026-12-01"
     },
     {
       "name": "Thiago Chalmers",
-      "rank": 153,
+      "rank": null,
       "team": "PAN",
       "goals": 1,
       "assists": 0,
       "minutes": 250,
-      "position": "FW"
+      "position": "FW",
+      "previousRank": 153,
+      "statsAsOf": "2026-12-01"
     },
     {
       "name": "Francesco Olivieri",
-      "rank": 154,
+      "rank": null,
       "team": "ITA",
       "goals": 1,
       "assists": 0,
       "minutes": 250,
-      "position": "MF"
+      "position": "MF",
+      "previousRank": 154,
+      "statsAsOf": "2026-12-01"
     },
     {
       "name": "Maxim Afonin",
-      "rank": 155,
+      "rank": null,
       "team": "IRL",
       "goals": 1,
       "assists": 0,
       "minutes": 252,
-      "position": "DF"
+      "position": "DF",
+      "previousRank": 155,
+      "statsAsOf": "2026-12-01"
     },
     {
       "name": "Han Seungmin",
-      "rank": 156,
+      "rank": null,
       "team": "KOR",
       "goals": 1,
       "assists": 0,
       "minutes": 253,
-      "position": "MF"
+      "position": "MF",
+      "previousRank": 156,
+      "statsAsOf": "2026-12-01"
     },
     {
       "name": "Yankarlos Iglesias",
-      "rank": 158,
+      "rank": null,
       "team": "CUB",
       "goals": 1,
       "assists": 0,
       "minutes": 257,
-      "position": "FW"
+      "position": "FW",
+      "previousRank": 158,
+      "statsAsOf": "2026-12-01"
     },
     {
       "name": "Matheo Machuca",
-      "rank": 159,
+      "rank": null,
       "team": "ARG",
       "goals": 1,
       "assists": 0,
       "minutes": 261,
-      "position": "MF"
+      "position": "MF",
+      "previousRank": 159,
+      "statsAsOf": "2026-12-01"
     },
     {
       "name": "Mohamed Gamal",
-      "rank": 160,
+      "rank": null,
       "team": "EGY",
       "goals": 1,
       "assists": 0,
       "minutes": 268,
-      "position": "FW"
+      "position": "FW",
+      "previousRank": 160,
+      "statsAsOf": "2026-12-01"
     },
     {
       "name": "Idrissa Dia",
-      "rank": 161,
+      "rank": null,
       "team": "FRA",
       "goals": 1,
       "assists": 0,
       "minutes": 273,
-      "position": "MF"
+      "position": "MF",
+      "previousRank": 161,
+      "statsAsOf": "2026-12-01"
     },
     {
       "name": "Gabriel Florentino",
-      "rank": 162,
+      "rank": null,
       "team": "DOM",
       "goals": 1,
       "assists": 0,
       "minutes": 274,
-      "position": "DF"
+      "position": "DF",
+      "previousRank": 162,
+      "statsAsOf": "2026-12-01"
     },
     {
       "name": "Jamone Lyle",
-      "rank": 163,
+      "rank": null,
       "team": "JAM",
       "goals": 1,
       "assists": 0,
       "minutes": 276,
-      "position": "FW"
+      "position": "FW",
+      "previousRank": 163,
+      "statsAsOf": "2026-12-01"
     },
     {
       "name": "Aymen Amaaouch",
-      "rank": 164,
+      "rank": null,
       "team": "FRA",
       "goals": 1,
       "assists": 0,
       "minutes": 279,
-      "position": "MF"
+      "position": "MF",
+      "previousRank": 164,
+      "statsAsOf": "2026-12-01"
     },
     {
       "name": "Imran Talai",
-      "rank": 165,
+      "rank": null,
       "team": "MAR",
       "goals": 1,
       "assists": 0,
       "minutes": 280,
-      "position": "MF"
+      "position": "MF",
+      "previousRank": 165,
+      "statsAsOf": "2026-12-01"
     },
     {
       "name": "Stephen Ramos",
-      "rank": 166,
+      "rank": null,
       "team": "HAI",
       "goals": 1,
       "assists": 0,
       "minutes": 281,
-      "position": "FW"
+      "position": "FW",
+      "previousRank": 166,
+      "statsAsOf": "2026-12-01"
     },
     {
       "name": "Ethan Dyer",
-      "rank": 167,
+      "rank": null,
       "team": "NZL",
       "goals": 1,
       "assists": 0,
       "minutes": 286,
-      "position": "DF"
+      "position": "DF",
+      "previousRank": 167,
+      "statsAsOf": "2026-12-01"
     },
     {
       "name": "Daniel Fernandez",
-      "rank": 168,
+      "rank": null,
       "team": "DOM",
       "goals": 1,
       "assists": 0,
       "minutes": 288,
-      "position": "DF"
+      "position": "DF",
+      "previousRank": 168,
+      "statsAsOf": "2026-12-01"
     },
     {
       "name": "Jefrey Urbina",
-      "rank": 169,
+      "rank": null,
       "team": "CRC",
       "goals": 1,
       "assists": 0,
       "minutes": 288,
-      "position": "FW"
+      "position": "FW",
+      "previousRank": 169,
+      "statsAsOf": "2026-12-01"
     },
     {
       "name": "Taha Nassir",
-      "rank": 170,
+      "rank": null,
       "team": "QAT",
       "goals": 1,
       "assists": 0,
       "minutes": 289,
-      "position": "DF"
+      "position": "DF",
+      "previousRank": 170,
+      "statsAsOf": "2026-12-01"
     },
     {
       "name": "Jose Escorcia",
-      "rank": 171,
+      "rank": null,
       "team": "COL",
       "goals": 1,
       "assists": 0,
       "minutes": 290,
-      "position": "MF"
+      "position": "MF",
+      "previousRank": 171,
+      "statsAsOf": "2026-12-01"
     },
     {
       "name": "Preben Blondeel",
-      "rank": 172,
+      "rank": null,
       "team": "BEL",
       "goals": 1,
       "assists": 0,
       "minutes": 293,
-      "position": "DF"
+      "position": "DF",
+      "previousRank": 172,
+      "statsAsOf": "2026-12-01"
     },
     {
       "name": "Estevis Lopez",
-      "rank": 173,
+      "rank": null,
       "team": "PAN",
       "goals": 1,
       "assists": 0,
       "minutes": 296,
-      "position": "MF"
+      "position": "MF",
+      "previousRank": 173,
+      "statsAsOf": "2026-12-01"
     },
     {
       "name": "Noah Madsen",
-      "rank": 174,
+      "rank": null,
       "team": "DEN",
       "goals": 1,
       "assists": 0,
       "minutes": 297,
-      "position": "DF"
+      "position": "DF",
+      "previousRank": 174,
+      "statsAsOf": "2026-12-01"
     },
     {
       "name": "Desmond Armstrong",
-      "rank": 175,
+      "rank": null,
       "team": "IRL",
       "goals": 1,
       "assists": 0,
       "minutes": 297,
-      "position": "FW"
+      "position": "FW",
+      "previousRank": 175,
+      "statsAsOf": "2026-12-01"
     },
     {
       "name": "Jakov Dedic",
-      "rank": 176,
+      "rank": null,
       "team": "CRO",
       "goals": 1,
       "assists": 0,
       "minutes": 298,
-      "position": "FW"
+      "position": "FW",
+      "previousRank": 176,
+      "statsAsOf": "2026-12-01"
     },
     {
       "name": "Eduardo Conceicao",
-      "rank": 177,
+      "rank": null,
       "team": "BRA",
       "goals": 1,
       "assists": 0,
       "minutes": 312,
-      "position": "MF"
+      "position": "MF",
+      "previousRank": 177,
+      "statsAsOf": "2026-12-01"
     },
     {
       "name": "Abdoul Doumbia",
-      "rank": 178,
+      "rank": null,
       "team": "CIV",
       "goals": 1,
       "assists": 0,
       "minutes": 323,
-      "position": "MF"
+      "position": "MF",
+      "previousRank": 178,
+      "statsAsOf": "2026-12-01"
     },
     {
       "name": "Shaman Alkahtani",
-      "rank": 179,
+      "rank": null,
       "team": "KSA",
       "goals": 1,
       "assists": 0,
       "minutes": 328,
-      "position": "MF"
+      "position": "MF",
+      "previousRank": 179,
+      "statsAsOf": "2026-12-01"
     },
     {
       "name": "Lautaro Muniz",
-      "rank": 180,
+      "rank": null,
       "team": "URU",
       "goals": 1,
       "assists": 0,
       "minutes": 335,
-      "position": "DF"
+      "position": "DF",
+      "previousRank": 180,
+      "statsAsOf": "2026-12-01"
     },
     {
       "name": "Alan Soares De Lima",
-      "rank": 181,
+      "rank": null,
       "team": "URU",
       "goals": 1,
       "assists": 0,
       "minutes": 351,
-      "position": "FW"
+      "position": "FW",
+      "previousRank": 181,
+      "statsAsOf": "2026-12-01"
     },
     {
       "name": "Nhampule Junior",
-      "rank": 182,
+      "rank": null,
       "team": "MOZ",
       "goals": 1,
       "assists": 0,
       "minutes": 351,
-      "position": "FW"
+      "position": "FW",
+      "previousRank": 182,
+      "statsAsOf": "2026-12-01"
     },
     {
       "name": "Parviz Bobonazarov",
-      "rank": 183,
+      "rank": null,
       "team": "TJK",
       "goals": 1,
       "assists": 0,
       "minutes": 372,
-      "position": "MF"
+      "position": "MF",
+      "previousRank": 183,
+      "statsAsOf": "2026-12-01"
     },
     {
       "name": "Abdullah Aldawsari",
-      "rank": 184,
+      "rank": null,
       "team": "KSA",
       "goals": 1,
       "assists": 0,
       "minutes": 378,
-      "position": "FW"
+      "position": "FW",
+      "previousRank": 184,
+      "statsAsOf": "2026-12-01"
     },
     {
       "name": "Lucas Lopez",
-      "rank": 185,
+      "rank": null,
       "team": "CHI",
       "goals": 1,
       "assists": 0,
       "minutes": 382,
-      "position": "DF"
+      "position": "DF",
+      "previousRank": 185,
+      "statsAsOf": "2026-12-01"
     },
     {
       "name": "Baltazar Orostica",
-      "rank": 186,
+      "rank": null,
       "team": "CHI",
       "goals": 1,
       "assists": 0,
       "minutes": 382,
-      "position": "DF"
+      "position": "DF",
+      "previousRank": 186,
+      "statsAsOf": "2026-12-01"
     },
     {
       "name": "Amirkhon Erkinov",
-      "rank": 187,
+      "rank": null,
       "team": "UZB",
       "goals": 1,
       "assists": 0,
       "minutes": 386,
-      "position": "MF"
+      "position": "MF",
+      "previousRank": 187,
+      "statsAsOf": "2026-12-01"
     },
     {
       "name": "Iu Martinez",
-      "rank": 188,
+      "rank": null,
       "team": "ESP",
       "goals": 0,
       "assists": 4,
       "minutes": 221,
-      "position": "FW"
+      "position": "FW",
+      "previousRank": 188,
+      "statsAsOf": "2026-12-01"
     },
     {
       "name": "Lee Inwoo",
-      "rank": 189,
+      "rank": null,
       "team": "KOR",
       "goals": 0,
       "assists": 3,
       "minutes": 229,
-      "position": "MF"
+      "position": "MF",
+      "previousRank": 189,
+      "statsAsOf": "2026-12-01"
     },
     {
       "name": "Holger Quintero",
-      "rank": 190,
+      "rank": null,
       "team": "ECU",
       "goals": 0,
       "assists": 3,
       "minutes": 249,
-      "position": "FW"
+      "position": "FW",
+      "previousRank": 190,
+      "statsAsOf": "2026-12-01"
     },
     {
       "name": "Asilbek Aliev",
-      "rank": 191,
+      "rank": null,
       "team": "UZB",
       "goals": 0,
       "assists": 3,
       "minutes": 302,
-      "position": "FW"
+      "position": "FW",
+      "previousRank": 191,
+      "statsAsOf": "2026-12-01"
     },
     {
       "name": "Adam Soudi",
-      "rank": 192,
+      "rank": null,
       "team": "MAR",
       "goals": 0,
       "assists": 3,
       "minutes": 385,
-      "position": "DF"
+      "position": "DF",
+      "previousRank": 192,
+      "statsAsOf": "2026-12-01"
     },
     {
       "name": "Denys Muntean",
-      "rank": 193,
+      "rank": null,
       "team": "ROU",
       "goals": 0,
       "assists": 2,
       "minutes": 110,
-      "position": "MF"
+      "position": "MF",
+      "previousRank": 193,
+      "statsAsOf": "2026-12-01"
     },
     {
       "name": "Marcello Fugazzola",
-      "rank": 194,
+      "rank": null,
       "team": "ITA",
       "goals": 0,
       "assists": 2,
       "minutes": 153,
-      "position": "FW"
+      "position": "FW",
+      "previousRank": 194,
+      "statsAsOf": "2026-12-01"
     },
     {
       "name": "Mateo Sobral",
-      "rank": 195,
+      "rank": null,
       "team": "ESP",
       "goals": 0,
       "assists": 2,
       "minutes": 162,
-      "position": "MF"
+      "position": "MF",
+      "previousRank": 195,
+      "statsAsOf": "2026-12-01"
     },
     {
       "name": "Nikolaos Chaldezos",
-      "rank": 196,
+      "rank": null,
       "team": "GRE",
       "goals": 0,
       "assists": 2,
       "minutes": 183,
-      "position": "DF"
+      "position": "DF",
+      "previousRank": 196,
+      "statsAsOf": "2026-12-01"
     },
     {
       "name": "Andy Saavedra",
-      "rank": 197,
+      "rank": null,
       "team": "VEN",
       "goals": 0,
       "assists": 2,
       "minutes": 192,
-      "position": "MF"
+      "position": "MF",
+      "previousRank": 197,
+      "statsAsOf": "2026-12-01"
     },
     {
       "name": "Bayron Barrera",
-      "rank": 198,
+      "rank": null,
       "team": "CHI",
       "goals": 0,
       "assists": 2,
       "minutes": 193,
-      "position": "FW"
+      "position": "FW",
+      "previousRank": 198,
+      "statsAsOf": "2026-12-01"
     },
     {
       "name": "Issiaka Kone",
-      "rank": 199,
+      "rank": null,
       "team": "MLI",
       "goals": 0,
       "assists": 2,
       "minutes": 232,
-      "position": "FW"
+      "position": "FW",
+      "previousRank": 199,
+      "statsAsOf": "2026-12-01"
     },
     {
       "name": "Davian Kimbrough",
-      "rank": 200,
+      "rank": null,
       "team": "MEX",
       "goals": 0,
       "assists": 2,
       "minutes": 247,
-      "position": "FW"
+      "position": "FW",
+      "previousRank": 200,
+      "statsAsOf": "2026-12-01"
     },
     {
       "name": "Luka Posavec",
-      "rank": 201,
+      "rank": null,
       "team": "CRO",
       "goals": 0,
       "assists": 2,
       "minutes": 268,
-      "position": "DF"
+      "position": "DF",
+      "previousRank": 201,
+      "statsAsOf": "2026-12-01"
     },
     {
       "name": "Deiby Borrell",
-      "rank": 202,
+      "rank": null,
       "team": "CUB",
       "goals": 0,
       "assists": 2,
       "minutes": 276,
-      "position": "MF"
+      "position": "MF",
+      "previousRank": 202,
+      "statsAsOf": "2026-12-01"
     },
     {
       "name": "Besian Kutleshi",
-      "rank": 203,
+      "rank": null,
       "team": "AUS",
       "goals": 0,
       "assists": 2,
       "minutes": 278,
-      "position": "MF"
+      "position": "MF",
+      "previousRank": 203,
+      "statsAsOf": "2026-12-01"
     },
     {
       "name": "Mirkomilbek Murodov",
-      "rank": 204,
+      "rank": null,
       "team": "UZB",
       "goals": 0,
       "assists": 2,
       "minutes": 280,
-      "position": "MF"
+      "position": "MF",
+      "previousRank": 204,
+      "statsAsOf": "2026-12-01"
     },
     {
       "name": "Ahmed Beshir",
-      "rank": 205,
+      "rank": null,
       "team": "EGY",
       "goals": 0,
       "assists": 2,
       "minutes": 291,
-      "position": "MF"
+      "position": "MF",
+      "previousRank": 205,
+      "statsAsOf": "2026-12-01"
     },
     {
       "name": "Sergi Mayans",
-      "rank": 206,
+      "rank": null,
       "team": "ESP",
       "goals": 0,
       "assists": 2,
       "minutes": 330,
-      "position": "DF"
+      "position": "DF",
+      "previousRank": 206,
+      "statsAsOf": "2026-12-01"
     },
     {
       "name": "Wael Jolissaint",
-      "rank": 207,
+      "rank": null,
       "team": "MAR",
       "goals": 0,
       "assists": 1,
       "minutes": 32,
-      "position": "DF"
+      "position": "DF",
+      "previousRank": 207,
+      "statsAsOf": "2026-12-01"
     },
     {
       "name": "Walid Nechab",
-      "rank": 208,
+      "rank": null,
       "team": "ALG",
       "goals": 0,
       "assists": 1,
       "minutes": 67,
-      "position": "MF"
+      "position": "MF",
+      "previousRank": 208,
+      "statsAsOf": "2026-12-01"
     },
     {
       "name": "Aboubacar Keita",
-      "rank": 209,
+      "rank": null,
       "team": "MLI",
       "goals": 0,
       "assists": 1,
       "minutes": 71,
-      "position": "FW"
+      "position": "FW",
+      "previousRank": 209,
+      "statsAsOf": "2026-12-01"
     },
     {
       "name": "Riquelme",
-      "rank": 210,
+      "rank": null,
       "team": "BRA",
       "goals": 0,
       "assists": 1,
       "minutes": 87,
-      "position": "FW"
+      "position": "FW",
+      "previousRank": 210,
+      "statsAsOf": "2026-12-01"
     },
     {
       "name": "Baba Kourouma",
-      "rank": 211,
+      "rank": null,
       "team": "ESP",
       "goals": 0,
       "assists": 1,
       "minutes": 91,
-      "position": "DF"
+      "position": "DF",
+      "previousRank": 211,
+      "statsAsOf": "2026-12-01"
     },
     {
       "name": "Eito Takaki",
-      "rank": 212,
+      "rank": null,
       "team": "JPN",
       "goals": 0,
       "assists": 1,
       "minutes": 94,
-      "position": "FW"
+      "position": "FW",
+      "previousRank": 212,
+      "statsAsOf": "2026-12-01"
     },
     {
       "name": "Salia Traore",
-      "rank": 213,
+      "rank": null,
       "team": "CIV",
       "goals": 0,
       "assists": 1,
       "minutes": 98,
-      "position": "MF"
+      "position": "MF",
+      "previousRank": 213,
+      "statsAsOf": "2026-12-01"
     },
     {
       "name": "Jerome Albis",
-      "rank": 214,
+      "rank": null,
       "team": "SEN",
       "goals": 0,
       "assists": 1,
       "minutes": 106,
-      "position": "FW"
+      "position": "FW",
+      "previousRank": 214,
+      "statsAsOf": "2026-12-01"
     },
     {
       "name": "Kerim Sejdic",
-      "rank": 215,
+      "rank": null,
       "team": "DEN",
       "goals": 0,
       "assists": 1,
       "minutes": 107,
-      "position": "FW"
+      "position": "FW",
+      "previousRank": 215,
+      "statsAsOf": "2026-12-01"
     },
     {
       "name": "Shaher Roustom",
-      "rank": 216,
+      "rank": null,
       "team": "QAT",
       "goals": 0,
       "assists": 1,
       "minutes": 107,
-      "position": "MF"
+      "position": "MF",
+      "previousRank": 216,
+      "statsAsOf": "2026-12-01"
     },
     {
       "name": "Jelani Bradshaw",
-      "rank": 217,
+      "rank": null,
       "team": "JAM",
       "goals": 0,
       "assists": 1,
       "minutes": 108,
-      "position": "DF"
+      "position": "DF",
+      "previousRank": 217,
+      "statsAsOf": "2026-12-01"
     },
     {
       "name": "Seydou Konate",
-      "rank": 218,
+      "rank": null,
       "team": "FRA",
       "goals": 0,
       "assists": 1,
       "minutes": 122,
-      "position": "FW"
+      "position": "FW",
+      "previousRank": 218,
+      "statsAsOf": "2026-12-01"
     },
     {
       "name": "Mateo Sanchez",
-      "rank": 219,
+      "rank": null,
       "team": "ARG",
       "goals": 0,
       "assists": 1,
       "minutes": 125,
-      "position": "MF"
+      "position": "MF",
+      "previousRank": 219,
+      "statsAsOf": "2026-12-01"
     },
     {
       "name": "Juan Martinez Jr",
-      "rank": 220,
+      "rank": null,
       "team": "MEX",
       "goals": 0,
       "assists": 1,
       "minutes": 129,
-      "position": "MF"
+      "position": "MF",
+      "previousRank": 220,
+      "statsAsOf": "2026-12-01"
     },
     {
       "name": "Carlos Martinez",
-      "rank": 221,
+      "rank": null,
       "team": "DOM",
       "goals": 0,
       "assists": 1,
       "minutes": 135,
-      "position": "MF"
+      "position": "MF",
+      "previousRank": 221,
+      "statsAsOf": "2026-12-01"
     },
     {
       "name": "Al Hassan Kamara",
-      "rank": 222,
+      "rank": null,
       "team": "BEL",
       "goals": 0,
       "assists": 1,
       "minutes": 141,
-      "position": "FW"
+      "position": "FW",
+      "previousRank": 222,
+      "statsAsOf": "2026-12-01"
     },
     {
       "name": "James Wenceslao",
-      "rank": 223,
+      "rank": null,
       "team": "NZL",
       "goals": 0,
       "assists": 1,
       "minutes": 149,
-      "position": "FW"
+      "position": "FW",
+      "previousRank": 223,
+      "statsAsOf": "2026-12-01"
     },
     {
       "name": "Saif Algareh",
-      "rank": 224,
+      "rank": null,
       "team": "KSA",
       "goals": 0,
       "assists": 1,
       "minutes": 159,
-      "position": "MF"
+      "position": "MF",
+      "previousRank": 224,
+      "statsAsOf": "2026-12-01"
     },
     {
       "name": "Adrian Mosquera",
-      "rank": 225,
+      "rank": null,
       "team": "COL",
       "goals": 0,
       "assists": 1,
       "minutes": 164,
-      "position": "FW"
+      "position": "FW",
+      "previousRank": 225,
+      "statsAsOf": "2026-12-01"
     },
     {
       "name": "Bashiri Kibaila",
-      "rank": 226,
+      "rank": null,
       "team": "TAN",
       "goals": 0,
       "assists": 1,
       "minutes": 166,
-      "position": "MF"
+      "position": "MF",
+      "previousRank": 226,
+      "statsAsOf": "2026-12-01"
     },
     {
       "name": "Pan Chaowei",
-      "rank": 227,
+      "rank": null,
       "team": "CHN",
       "goals": 0,
       "assists": 1,
       "minutes": 171,
-      "position": "MF"
+      "position": "MF",
+      "previousRank": 227,
+      "statsAsOf": "2026-12-01"
     },
     {
       "name": "Ognjen Matanovic",
-      "rank": 228,
+      "rank": null,
       "team": "SRB",
       "goals": 0,
       "assists": 1,
       "minutes": 175,
-      "position": "MF"
+      "position": "MF",
+      "previousRank": 228,
+      "statsAsOf": "2026-12-01"
     },
     {
       "name": "Emmanuel Eone",
-      "rank": 229,
+      "rank": null,
       "team": "CMR",
       "goals": 0,
       "assists": 1,
       "minutes": 180,
-      "position": "MF"
+      "position": "MF",
+      "previousRank": 229,
+      "statsAsOf": "2026-12-01"
     },
     {
       "name": "Romie Henry",
-      "rank": 230,
+      "rank": null,
       "team": "JAM",
       "goals": 0,
       "assists": 1,
       "minutes": 184,
-      "position": "DF"
+      "position": "DF",
+      "previousRank": 230,
+      "statsAsOf": "2026-12-01"
     },
     {
       "name": "Firmin Thetiot",
-      "rank": 231,
+      "rank": null,
       "team": "FRA",
       "goals": 0,
       "assists": 1,
       "minutes": 190,
-      "position": "DF"
+      "position": "DF",
+      "previousRank": 231,
+      "statsAsOf": "2026-12-01"
     },
     {
       "name": "Emile Sadio",
-      "rank": 232,
+      "rank": null,
       "team": "SEN",
       "goals": 0,
       "assists": 1,
       "minutes": 191,
-      "position": "MF"
+      "position": "MF",
+      "previousRank": 232,
+      "statsAsOf": "2026-12-01"
     },
     {
       "name": "Mehdi Lahmadi",
-      "rank": 233,
+      "rank": null,
       "team": "MAR",
       "goals": 0,
       "assists": 1,
       "minutes": 193,
-      "position": "DF"
+      "position": "DF",
+      "previousRank": 233,
+      "statsAsOf": "2026-12-01"
     },
     {
       "name": "Minh Thuy",
-      "rank": 234,
+      "rank": null,
       "team": "VIE",
       "goals": 0,
       "assists": 1,
       "minutes": 220,
-      "position": "MF"
+      "position": "MF",
+      "previousRank": 234,
+      "statsAsOf": "2026-12-01"
     },
     {
       "name": "Razaki Mbegelendi",
-      "rank": 235,
+      "rank": null,
       "team": "TAN",
       "goals": 0,
       "assists": 1,
       "minutes": 221,
-      "position": "MF"
+      "position": "MF",
+      "previousRank": 235,
+      "statsAsOf": "2026-12-01"
     },
     {
       "name": "Danny Burke",
-      "rank": 236,
+      "rank": null,
       "team": "IRL",
       "goals": 0,
       "assists": 1,
       "minutes": 222,
-      "position": "DF"
+      "position": "DF",
+      "previousRank": 236,
+      "statsAsOf": "2026-12-01"
     },
     {
       "name": "Sora Iwatsuchi",
-      "rank": 237,
+      "rank": null,
       "team": "JPN",
       "goals": 0,
       "assists": 1,
       "minutes": 224,
-      "position": "MF"
+      "position": "MF",
+      "previousRank": 237,
+      "statsAsOf": "2026-12-01"
     },
     {
       "name": "Hector Lux",
-      "rank": 238,
+      "rank": null,
       "team": "DEN",
       "goals": 0,
       "assists": 1,
       "minutes": 230,
-      "position": "MF"
+      "position": "MF",
+      "previousRank": 238,
+      "statsAsOf": "2026-12-01"
     },
     {
       "name": "Matej Strika",
-      "rank": 239,
+      "rank": null,
       "team": "SRB",
       "goals": 0,
       "assists": 1,
       "minutes": 234,
-      "position": "DF"
+      "position": "DF",
+      "previousRank": 239,
+      "statsAsOf": "2026-12-01"
     },
     {
       "name": "Adrian Jaquez",
-      "rank": 240,
+      "rank": null,
       "team": "DOM",
       "goals": 0,
       "assists": 1,
       "minutes": 236,
-      "position": "MF"
+      "position": "MF",
+      "previousRank": 240,
+      "statsAsOf": "2026-12-01"
     },
     {
       "name": "Ismail Kamissoko",
-      "rank": 241,
+      "rank": null,
       "team": "MLI",
       "goals": 0,
       "assists": 1,
       "minutes": 240,
-      "position": "MF"
+      "position": "MF",
+      "previousRank": 241,
+      "statsAsOf": "2026-12-01"
     },
     {
       "name": "He Sifan",
-      "rank": 242,
+      "rank": null,
       "team": "CHN",
       "goals": 0,
       "assists": 1,
       "minutes": 243,
-      "position": "MF"
+      "position": "MF",
+      "previousRank": 242,
+      "statsAsOf": "2026-12-01"
     },
     {
       "name": "Juan Gancheff",
-      "rank": 243,
+      "rank": null,
       "team": "URU",
       "goals": 0,
       "assists": 1,
       "minutes": 245,
-      "position": "FW"
+      "position": "FW",
+      "previousRank": 243,
+      "statsAsOf": "2026-12-01"
     },
     {
       "name": "Kouassi Koffi",
-      "rank": 244,
+      "rank": null,
       "team": "CIV",
       "goals": 0,
       "assists": 1,
       "minutes": 249,
-      "position": "FW"
+      "position": "FW",
+      "previousRank": 244,
+      "statsAsOf": "2026-12-01"
     },
     {
       "name": "Cheikh Thior",
-      "rank": 245,
+      "rank": null,
       "team": "SEN",
       "goals": 0,
       "assists": 1,
       "minutes": 257,
-      "position": "DF"
+      "position": "DF",
+      "previousRank": 245,
+      "statsAsOf": "2026-12-01"
     },
     {
       "name": "Ramy Benkhiat",
-      "rank": 246,
+      "rank": null,
       "team": "ALG",
       "goals": 0,
       "assists": 1,
       "minutes": 263,
-      "position": "MF"
+      "position": "MF",
+      "previousRank": 246,
+      "statsAsOf": "2026-12-01"
     },
     {
       "name": "Guivens Barjon",
-      "rank": 247,
+      "rank": null,
       "team": "HAI",
       "goals": 0,
       "assists": 1,
       "minutes": 268,
-      "position": "DF"
+      "position": "DF",
+      "previousRank": 247,
+      "statsAsOf": "2026-12-01"
     },
     {
       "name": "Andher Gonzalez",
-      "rank": 248,
+      "rank": null,
       "team": "CHI",
       "goals": 0,
       "assists": 1,
       "minutes": 270,
-      "position": "MF"
+      "position": "MF",
+      "previousRank": 248,
+      "statsAsOf": "2026-12-01"
     },
     {
       "name": "Emmett Shaw",
-      "rank": 249,
+      "rank": null,
       "team": "AUS",
       "goals": 0,
       "assists": 1,
       "minutes": 271,
-      "position": "MF"
+      "position": "MF",
+      "previousRank": 249,
+      "statsAsOf": "2026-12-01"
     },
     {
       "name": "Matias Nunez",
-      "rank": 250,
+      "rank": null,
       "team": "NZL",
       "goals": 0,
       "assists": 1,
       "minutes": 271,
-      "position": "FW"
+      "position": "FW",
+      "previousRank": 250,
+      "statsAsOf": "2026-12-01"
     },
     {
       "name": "Chauson",
-      "rank": 251,
+      "rank": null,
       "team": "MOZ",
       "goals": 0,
       "assists": 1,
       "minutes": 271,
-      "position": "MF"
+      "position": "MF",
+      "previousRank": 251,
+      "statsAsOf": "2026-12-01"
     },
     {
       "name": "John Owino",
-      "rank": 252,
+      "rank": null,
       "team": "UGA",
       "goals": 0,
       "assists": 1,
       "minutes": 272,
-      "position": "MF"
+      "position": "MF",
+      "previousRank": 252,
+      "statsAsOf": "2026-12-01"
     },
     {
       "name": "Stefanos Tsigkas",
-      "rank": 253,
+      "rank": null,
       "team": "GRE",
       "goals": 0,
       "assists": 1,
       "minutes": 273,
-      "position": "DF"
+      "position": "DF",
+      "previousRank": 253,
+      "statsAsOf": "2026-12-01"
     },
     {
       "name": "Sena Vesty",
-      "rank": 254,
+      "rank": null,
       "team": "NZL",
       "goals": 0,
       "assists": 1,
       "minutes": 275,
-      "position": "MF"
+      "position": "MF",
+      "previousRank": 254,
+      "statsAsOf": "2026-12-01"
     },
     {
       "name": "Kazato Kimura",
-      "rank": 255,
+      "rank": null,
       "team": "JPN",
       "goals": 0,
       "assists": 1,
       "minutes": 276,
-      "position": "MF"
+      "position": "MF",
+      "previousRank": 255,
+      "statsAsOf": "2026-12-01"
     },
     {
       "name": "Ayoub Dahmas",
-      "rank": 256,
+      "rank": null,
       "team": "ALG",
       "goals": 0,
       "assists": 1,
       "minutes": 276,
-      "position": "DF"
+      "position": "DF",
+      "previousRank": 256,
+      "statsAsOf": "2026-12-01"
     },
     {
       "name": "Mohamed Zinbi",
-      "rank": 257,
+      "rank": null,
       "team": "MAR",
       "goals": 0,
       "assists": 1,
       "minutes": 277,
-      "position": "DF"
+      "position": "DF",
+      "previousRank": 257,
+      "statsAsOf": "2026-12-01"
     },
     {
       "name": "Miguel Joseph",
-      "rank": 258,
+      "rank": null,
       "team": "HAI",
       "goals": 0,
       "assists": 1,
       "minutes": 288,
-      "position": "MF"
+      "position": "MF",
+      "previousRank": 258,
+      "statsAsOf": "2026-12-01"
     },
     {
       "name": "Joao",
-      "rank": 259,
+      "rank": null,
       "team": "MOZ",
       "goals": 0,
       "assists": 1,
       "minutes": 291,
-      "position": "GK"
+      "position": "GK",
+      "previousRank": 259,
+      "statsAsOf": "2026-12-01"
     },
     {
       "name": "Lamine Mbengue",
-      "rank": 260,
+      "rank": null,
       "team": "SEN",
       "goals": 0,
       "assists": 1,
       "minutes": 291,
-      "position": "DF"
+      "position": "DF",
+      "previousRank": 260,
+      "statsAsOf": "2026-12-01"
     },
     {
       "name": "Eloi Gomez",
-      "rank": 261,
+      "rank": null,
       "team": "ESP",
       "goals": 0,
       "assists": 1,
       "minutes": 294,
-      "position": "MF"
+      "position": "MF",
+      "previousRank": 261,
+      "statsAsOf": "2026-12-01"
     },
     {
       "name": "Enmanuel Brito",
-      "rank": 262,
+      "rank": null,
       "team": "VEN",
       "goals": 0,
       "assists": 1,
       "minutes": 295,
-      "position": "DF"
+      "position": "DF",
+      "previousRank": 262,
+      "statsAsOf": "2026-12-01"
     },
     {
       "name": "Petar Vujovic",
-      "rank": 263,
+      "rank": null,
       "team": "MNE",
       "goals": 0,
       "assists": 1,
       "minutes": 297,
-      "position": "MF"
+      "position": "MF",
+      "previousRank": 263,
+      "statsAsOf": "2026-12-01"
     },
     {
       "name": "Zhang Xuyao",
-      "rank": 264,
+      "rank": null,
       "team": "CHN",
       "goals": 0,
       "assists": 1,
       "minutes": 297,
-      "position": "DF"
+      "position": "DF",
+      "previousRank": 264,
+      "statsAsOf": "2026-12-01"
     },
     {
       "name": "Ludovico Varali",
-      "rank": 265,
+      "rank": null,
       "team": "ITA",
       "goals": 0,
       "assists": 1,
       "minutes": 298,
-      "position": "DF"
+      "position": "DF",
+      "previousRank": 265,
+      "statsAsOf": "2026-12-01"
     },
     {
       "name": "Sebastian Melgarejo",
-      "rank": 266,
+      "rank": null,
       "team": "CHI",
       "goals": 0,
       "assists": 1,
       "minutes": 305,
-      "position": "MF"
+      "position": "MF",
+      "previousRank": 266,
+      "statsAsOf": "2026-12-01"
     },
     {
       "name": "Ivan Paunovic",
-      "rank": 267,
+      "rank": null,
       "team": "CRO",
       "goals": 0,
       "assists": 1,
       "minutes": 318,
-      "position": "DF"
+      "position": "DF",
+      "previousRank": 267,
+      "statsAsOf": "2026-12-01"
     },
     {
       "name": "Thiago Brizuela",
-      "rank": 268,
+      "rank": null,
       "team": "URU",
       "goals": 0,
       "assists": 1,
       "minutes": 319,
-      "position": "MF"
+      "position": "MF",
+      "previousRank": 268,
+      "statsAsOf": "2026-12-01"
     },
     {
       "name": "Louie Van Gelder",
-      "rank": 269,
+      "rank": null,
       "team": "BEL",
       "goals": 0,
       "assists": 1,
       "minutes": 333,
-      "position": "MF"
+      "position": "MF",
+      "previousRank": 269,
+      "statsAsOf": "2026-12-01"
     },
     {
       "name": "Nassim Laarej",
-      "rank": 270,
+      "rank": null,
       "team": "MAR",
       "goals": 0,
       "assists": 1,
       "minutes": 340,
-      "position": "MF"
+      "position": "MF",
+      "previousRank": 270,
+      "statsAsOf": "2026-12-01"
     },
     {
       "name": "Furqon Rahimzoda",
-      "rank": 271,
+      "rank": null,
       "team": "TJK",
       "goals": 0,
       "assists": 1,
       "minutes": 368,
-      "position": "DF"
+      "position": "DF",
+      "previousRank": 271,
+      "statsAsOf": "2026-12-01"
     },
     {
       "name": "Antonio Cannoni",
-      "rank": 272,
+      "rank": null,
       "team": "CHI",
       "goals": 0,
       "assists": 1,
       "minutes": 368,
-      "position": "DF"
+      "position": "DF",
+      "previousRank": 272,
+      "statsAsOf": "2026-12-01"
     },
     {
       "name": "Vicente Villegas",
-      "rank": 273,
+      "rank": null,
       "team": "CHI",
       "goals": 0,
       "assists": 1,
       "minutes": 382,
-      "position": "GK"
+      "position": "GK",
+      "previousRank": 273,
+      "statsAsOf": "2026-12-01"
     },
     {
       "name": "Allan",
-      "rank": 274,
+      "rank": null,
       "team": "MOZ",
       "goals": 0,
       "assists": 1,
       "minutes": 384,
-      "position": "DF"
+      "position": "DF",
+      "previousRank": 274,
+      "statsAsOf": "2026-12-01"
     },
     {
       "name": "Mirjamol Anvarov",
-      "rank": 275,
+      "rank": null,
       "team": "UZB",
       "goals": 0,
       "assists": 1,
       "minutes": 394,
-      "position": "DF"
+      "position": "DF",
+      "previousRank": 275,
+      "statsAsOf": "2026-12-01"
     },
     {
       "name": "Abdelaziz Mahmoud",
-      "rank": 276,
+      "rank": null,
       "team": "EGY",
       "goals": 0,
       "assists": 0,
       "minutes": 0,
-      "position": "GK"
+      "position": "GK",
+      "previousRank": 276,
+      "statsAsOf": "2026-12-01"
     },
     {
       "name": "Ramazon Abdulozoda",
-      "rank": 276,
+      "rank": null,
       "team": "TJK",
       "goals": 0,
       "assists": 0,
       "minutes": 0,
-      "position": "GK"
+      "position": "GK",
+      "previousRank": 276,
+      "statsAsOf": "2026-12-01"
     },
     {
       "name": "Husam Haider",
-      "rank": 276,
+      "rank": null,
       "team": "QAT",
       "goals": 0,
       "assists": 0,
       "minutes": 0,
-      "position": "GK"
+      "position": "GK",
+      "previousRank": 276,
+      "statsAsOf": "2026-12-01"
     },
     {
       "name": "Lachlan Allen",
-      "rank": 276,
+      "rank": null,
       "team": "AUS",
       "goals": 0,
       "assists": 0,
       "minutes": 0,
-      "position": "GK"
+      "position": "GK",
+      "previousRank": 276,
+      "statsAsOf": "2026-12-01"
     },
     {
       "name": "Abdullah Alnakhli",
-      "rank": 276,
+      "rank": null,
       "team": "KSA",
       "goals": 0,
       "assists": 0,
       "minutes": 0,
-      "position": "GK"
+      "position": "GK",
+      "previousRank": 276,
+      "statsAsOf": "2026-12-01"
     },
     {
       "name": "Naif Alqahtani",
-      "rank": 276,
+      "rank": null,
       "team": "KSA",
       "goals": 0,
       "assists": 0,
       "minutes": 0,
-      "position": "DF"
+      "position": "DF",
+      "previousRank": 276,
+      "statsAsOf": "2026-12-01"
     },
     {
       "name": "Musaad Alshammari",
-      "rank": 276,
+      "rank": null,
       "team": "KSA",
       "goals": 0,
       "assists": 0,
       "minutes": 0,
-      "position": "GK"
+      "position": "GK",
+      "previousRank": 276,
+      "statsAsOf": "2026-12-01"
     },
     {
       "name": "Joshmark Arias",
-      "rank": 276,
+      "rank": null,
       "team": "CRC",
       "goals": 0,
       "assists": 0,
       "minutes": 0,
-      "position": "GK"
+      "position": "GK",
+      "previousRank": 276,
+      "statsAsOf": "2026-12-01"
     },
     {
       "name": "Kevin Baez",
-      "rank": 276,
+      "rank": null,
       "team": "ARG",
       "goals": 0,
       "assists": 0,
       "minutes": 0,
-      "position": "GK"
+      "position": "GK",
+      "previousRank": 276,
+      "statsAsOf": "2026-12-01"
     },
     {
       "name": "Shabani Bakari",
-      "rank": 276,
+      "rank": null,
       "team": "TAN",
       "goals": 0,
       "assists": 0,
       "minutes": 0,
-      "position": "GK"
+      "position": "GK",
+      "previousRank": 276,
+      "statsAsOf": "2026-12-01"
     },
     {
       "name": "Roko Banovac",
-      "rank": 276,
+      "rank": null,
       "team": "CRO",
       "goals": 0,
       "assists": 0,
       "minutes": 0,
-      "position": "GK"
+      "position": "GK",
+      "previousRank": 276,
+      "statsAsOf": "2026-12-01"
     },
     {
       "name": "Christopher Batiz",
-      "rank": 276,
+      "rank": null,
       "team": "HON",
       "goals": 0,
       "assists": 0,
       "minutes": 0,
-      "position": "FW"
+      "position": "FW",
+      "previousRank": 276,
+      "statsAsOf": "2026-12-01"
     },
     {
       "name": "Nazim Benmedjdoub",
-      "rank": 276,
+      "rank": null,
       "team": "ALG",
       "goals": 0,
       "assists": 0,
       "minutes": 0,
-      "position": "GK"
+      "position": "GK",
+      "previousRank": 276,
+      "statsAsOf": "2026-12-01"
     },
     {
       "name": "Villads Bertelsen",
-      "rank": 276,
+      "rank": null,
       "team": "DEN",
       "goals": 0,
       "assists": 0,
       "minutes": 0,
-      "position": "GK"
+      "position": "GK",
+      "previousRank": 276,
+      "statsAsOf": "2026-12-01"
     },
     {
       "name": "Jose Blanco",
-      "rank": 276,
+      "rank": null,
       "team": "VEN",
       "goals": 0,
       "assists": 0,
       "minutes": 0,
-      "position": "GK"
+      "position": "GK",
+      "previousRank": 276,
+      "statsAsOf": "2026-12-01"
     },
     {
       "name": "Camilo Blandon",
-      "rank": 276,
+      "rank": null,
       "team": "COL",
       "goals": 0,
       "assists": 0,
       "minutes": 0,
-      "position": "GK"
+      "position": "GK",
+      "previousRank": 276,
+      "statsAsOf": "2026-12-01"
     },
     {
       "name": "German Bracho",
-      "rank": 276,
+      "rank": null,
       "team": "VEN",
       "goals": 0,
       "assists": 0,
       "minutes": 0,
-      "position": "GK"
+      "position": "GK",
+      "previousRank": 276,
+      "statsAsOf": "2026-12-01"
     },
     {
       "name": "Vasileios Branis",
-      "rank": 276,
+      "rank": null,
       "team": "GRE",
       "goals": 0,
       "assists": 0,
       "minutes": 0,
-      "position": "GK"
+      "position": "GK",
+      "previousRank": 276,
+      "statsAsOf": "2026-12-01"
     },
     {
       "name": "Jefferson Camacho",
-      "rank": 276,
+      "rank": null,
       "team": "ECU",
       "goals": 0,
       "assists": 0,
       "minutes": 0,
-      "position": "GK"
+      "position": "GK",
+      "previousRank": 276,
+      "statsAsOf": "2026-12-01"
     },
     {
       "name": "Ba Huan",
-      "rank": 276,
+      "rank": null,
       "team": "VIE",
       "goals": 0,
       "assists": 0,
       "minutes": 0,
-      "position": "GK"
+      "position": "GK",
+      "previousRank": 276,
+      "statsAsOf": "2026-12-01"
     },
     {
       "name": "Lorenzo Costoli",
-      "rank": 276,
+      "rank": null,
       "team": "ITA",
       "goals": 0,
       "assists": 0,
       "minutes": 0,
-      "position": "GK"
+      "position": "GK",
+      "previousRank": 276,
+      "statsAsOf": "2026-12-01"
     },
     {
       "name": "Moulaye Coulibaly",
-      "rank": 276,
+      "rank": null,
       "team": "MLI",
       "goals": 0,
       "assists": 0,
       "minutes": 0,
-      "position": "GK"
+      "position": "GK",
+      "previousRank": 276,
+      "statsAsOf": "2026-12-01"
     },
     {
       "name": "Yanis Croitor",
-      "rank": 276,
+      "rank": null,
       "team": "ROU",
       "goals": 0,
       "assists": 0,
       "minutes": 0,
-      "position": "GK"
+      "position": "GK",
+      "previousRank": 276,
+      "statsAsOf": "2026-12-01"
     },
     {
       "name": "Johan Cuenca",
-      "rank": 276,
+      "rank": null,
       "team": "MEX",
       "goals": 0,
       "assists": 0,
       "minutes": 0,
-      "position": "GK"
+      "position": "GK",
+      "previousRank": 276,
+      "statsAsOf": "2026-12-01"
     },
     {
       "name": "Claudio Daisson",
-      "rank": 276,
+      "rank": null,
       "team": "CUB",
       "goals": 0,
       "assists": 0,
       "minutes": 0,
-      "position": "GK"
+      "position": "GK",
+      "previousRank": 276,
+      "statsAsOf": "2026-12-01"
     },
     {
       "name": "Axel Decrenisse",
-      "rank": 276,
+      "rank": null,
       "team": "FRA",
       "goals": 0,
       "assists": 0,
       "minutes": 0,
-      "position": "GK"
+      "position": "GK",
+      "previousRank": 276,
+      "statsAsOf": "2026-12-01"
     },
     {
       "name": "Cristobal Del Rio",
-      "rank": 276,
+      "rank": null,
       "team": "CHI",
       "goals": 0,
       "assists": 0,
       "minutes": 0,
-      "position": "GK"
+      "position": "GK",
+      "previousRank": 276,
+      "statsAsOf": "2026-12-01"
     },
     {
       "name": "Malick Diallo",
-      "rank": 276,
+      "rank": null,
       "team": "SEN",
       "goals": 0,
       "assists": 0,
       "minutes": 0,
-      "position": "DF"
+      "position": "DF",
+      "previousRank": 276,
+      "statsAsOf": "2026-12-01"
     },
     {
       "name": "Bocar Diarra",
-      "rank": 276,
+      "rank": null,
       "team": "MLI",
       "goals": 0,
       "assists": 0,
       "minutes": 0,
-      "position": "GK"
+      "position": "GK",
+      "previousRank": 276,
+      "statsAsOf": "2026-12-01"
     },
     {
       "name": "Mateo Diaz",
-      "rank": 276,
+      "rank": null,
       "team": "URU",
       "goals": 0,
       "assists": 0,
       "minutes": 0,
-      "position": "GK"
+      "position": "GK",
+      "previousRank": 276,
+      "statsAsOf": "2026-12-01"
     },
     {
       "name": "Lilian Djeudje",
-      "rank": 276,
+      "rank": null,
       "team": "CMR",
       "goals": 0,
       "assists": 0,
       "minutes": 0,
-      "position": "DF"
+      "position": "DF",
+      "previousRank": 276,
+      "statsAsOf": "2026-12-01"
     },
     {
       "name": "Arthur Vale",
-      "rank": 276,
+      "rank": null,
       "team": "BRA",
       "goals": 0,
       "assists": 0,
       "minutes": 0,
-      "position": "GK"
+      "position": "GK",
+      "previousRank": 276,
+      "statsAsOf": "2026-12-01"
     },
     {
       "name": "Mohamed Ebied",
-      "rank": 276,
+      "rank": null,
       "team": "EGY",
       "goals": 0,
       "assists": 0,
       "minutes": 0,
-      "position": "GK"
+      "position": "GK",
+      "previousRank": 276,
+      "statsAsOf": "2026-12-01"
     },
     {
       "name": "Mohamed Fadil",
-      "rank": 276,
+      "rank": null,
       "team": "QAT",
       "goals": 0,
       "assists": 0,
       "minutes": 0,
-      "position": "GK"
+      "position": "GK",
+      "previousRank": 276,
+      "statsAsOf": "2026-12-01"
     },
     {
       "name": "Ahmed Fathy",
-      "rank": 276,
+      "rank": null,
       "team": "QAT",
       "goals": 0,
       "assists": 0,
       "minutes": 0,
-      "position": "DF"
+      "position": "DF",
+      "previousRank": 276,
+      "statsAsOf": "2026-12-01"
     },
     {
       "name": "Chelsea Festus",
-      "rank": 276,
+      "rank": null,
       "team": "CMR",
       "goals": 0,
       "assists": 0,
       "minutes": 0,
-      "position": "GK"
+      "position": "GK",
+      "previousRank": 276,
+      "statsAsOf": "2026-12-01"
     },
     {
       "name": "Ian Flores",
-      "rank": 276,
+      "rank": null,
       "team": "DOM",
       "goals": 0,
       "assists": 0,
       "minutes": 0,
-      "position": "GK"
+      "position": "GK",
+      "previousRank": 276,
+      "statsAsOf": "2026-12-01"
     },
     {
       "name": "Marc Garcia",
-      "rank": 276,
+      "rank": null,
       "team": "DOM",
       "goals": 0,
       "assists": 0,
       "minutes": 0,
-      "position": "MF"
+      "position": "MF",
+      "previousRank": 276,
+      "statsAsOf": "2026-12-01"
     },
     {
       "name": "Bautista Gavary",
-      "rank": 276,
+      "rank": null,
       "team": "URU",
       "goals": 0,
       "assists": 0,
       "minutes": 0,
-      "position": "GK"
+      "position": "GK",
+      "previousRank": 276,
+      "statsAsOf": "2026-12-01"
     },
     {
       "name": "Stephane Gilles",
-      "rank": 276,
+      "rank": null,
       "team": "HAI",
       "goals": 0,
       "assists": 0,
       "minutes": 0,
-      "position": "GK"
+      "position": "GK",
+      "previousRank": 276,
+      "statsAsOf": "2026-12-01"
     },
     {
       "name": "Xander Grieves",
-      "rank": 276,
+      "rank": null,
       "team": "IRL",
       "goals": 0,
       "assists": 0,
       "minutes": 0,
-      "position": "GK"
+      "position": "GK",
+      "previousRank": 276,
+      "statsAsOf": "2026-12-01"
     },
     {
       "name": "Ivan Guemdani",
-      "rank": 276,
+      "rank": null,
       "team": "ALG",
       "goals": 0,
       "assists": 0,
       "minutes": 0,
-      "position": "GK"
+      "position": "GK",
+      "previousRank": 276,
+      "statsAsOf": "2026-12-01"
     },
     {
       "name": "Han Kwanho",
-      "rank": 276,
+      "rank": null,
       "team": "KOR",
       "goals": 0,
       "assists": 0,
       "minutes": 0,
-      "position": "GK"
+      "position": "GK",
+      "previousRank": 276,
+      "statsAsOf": "2026-12-01"
     },
     {
       "name": "Mohamed Harouch",
-      "rank": 276,
+      "rank": null,
       "team": "MAR",
       "goals": 0,
       "assists": 0,
       "minutes": 0,
-      "position": "GK"
+      "position": "GK",
+      "previousRank": 276,
+      "statsAsOf": "2026-12-01"
     },
     {
       "name": "Maximo Hernandez",
-      "rank": 276,
+      "rank": null,
       "team": "CHI",
       "goals": 0,
       "assists": 0,
       "minutes": 0,
-      "position": "GK"
+      "position": "GK",
+      "previousRank": 276,
+      "statsAsOf": "2026-12-01"
     },
     {
       "name": "Marc James",
-      "rank": 276,
+      "rank": null,
       "team": "NZL",
       "goals": 0,
       "assists": 0,
       "minutes": 0,
-      "position": "GK"
+      "position": "GK",
+      "previousRank": 276,
+      "statsAsOf": "2026-12-01"
     },
     {
       "name": "Jiang Chengen",
-      "rank": 276,
+      "rank": null,
       "team": "CHN",
       "goals": 0,
       "assists": 0,
       "minutes": 0,
-      "position": "GK"
+      "position": "GK",
+      "previousRank": 276,
+      "statsAsOf": "2026-12-01"
     },
     {
       "name": "Fred Josme",
-      "rank": 276,
+      "rank": null,
       "team": "HAI",
       "goals": 0,
       "assists": 0,
       "minutes": 0,
-      "position": "GK"
+      "position": "GK",
+      "previousRank": 276,
+      "statsAsOf": "2026-12-01"
     },
     {
       "name": "Kameli Keresoni",
-      "rank": 276,
+      "rank": null,
       "team": "FIJ",
       "goals": 0,
       "assists": 0,
       "minutes": 0,
-      "position": "GK"
+      "position": "GK",
+      "previousRank": 276,
+      "statsAsOf": "2026-12-01"
     },
     {
       "name": "Rento Kida",
-      "rank": 276,
+      "rank": null,
       "team": "JPN",
       "goals": 0,
       "assists": 0,
       "minutes": 0,
-      "position": "GK"
+      "position": "GK",
+      "previousRank": 276,
+      "statsAsOf": "2026-12-01"
     },
     {
       "name": "Kim Gunho",
-      "rank": 276,
+      "rank": null,
       "team": "KOR",
       "goals": 0,
       "assists": 0,
       "minutes": 0,
-      "position": "GK"
+      "position": "GK",
+      "previousRank": 276,
+      "statsAsOf": "2026-12-01"
     },
     {
       "name": "Pierrick Konan",
-      "rank": 276,
+      "rank": null,
       "team": "CIV",
       "goals": 0,
       "assists": 0,
       "minutes": 0,
-      "position": "GK"
+      "position": "GK",
+      "previousRank": 276,
+      "statsAsOf": "2026-12-01"
     },
     {
       "name": "Victor Kroes",
-      "rank": 276,
+      "rank": null,
       "team": "ROU",
       "goals": 0,
       "assists": 0,
       "minutes": 0,
-      "position": "GK"
+      "position": "GK",
+      "previousRank": 276,
+      "statsAsOf": "2026-12-01"
     },
     {
       "name": "Sebastian Leiva",
-      "rank": 276,
+      "rank": null,
       "team": "CRC",
       "goals": 0,
       "assists": 0,
       "minutes": 0,
-      "position": "GK"
+      "position": "GK",
+      "previousRank": 276,
+      "statsAsOf": "2026-12-01"
     },
     {
       "name": "Esteban Levaux",
-      "rank": 276,
+      "rank": null,
       "team": "BEL",
       "goals": 0,
       "assists": 0,
       "minutes": 0,
-      "position": "GK"
+      "position": "GK",
+      "previousRank": 276,
+      "statsAsOf": "2026-12-01"
     },
     {
       "name": "Luis Lopez",
-      "rank": 276,
+      "rank": null,
       "team": "PAN",
       "goals": 0,
       "assists": 0,
       "minutes": 0,
-      "position": "GK"
+      "position": "GK",
+      "previousRank": 276,
+      "statsAsOf": "2026-12-01"
     },
     {
       "name": "Christian Lupo",
-      "rank": 276,
+      "rank": null,
       "team": "ITA",
       "goals": 0,
       "assists": 0,
       "minutes": 0,
-      "position": "GK"
+      "position": "GK",
+      "previousRank": 276,
+      "statsAsOf": "2026-12-01"
     },
     {
       "name": "Alhousseini Maiga",
-      "rank": 276,
+      "rank": null,
       "team": "MLI",
       "goals": 0,
       "assists": 0,
       "minutes": 0,
-      "position": "FW"
+      "position": "FW",
+      "previousRank": 276,
+      "statsAsOf": "2026-12-01"
     },
     {
       "name": "Will Martin",
-      "rank": 276,
+      "rank": null,
       "team": "NZL",
       "goals": 0,
       "assists": 0,
       "minutes": 0,
-      "position": "GK"
+      "position": "GK",
+      "previousRank": 276,
+      "statsAsOf": "2026-12-01"
     },
     {
       "name": "Kemal Mattocks",
-      "rank": 276,
+      "rank": null,
       "team": "JAM",
       "goals": 0,
       "assists": 0,
       "minutes": 0,
-      "position": "GK"
+      "position": "GK",
+      "previousRank": 276,
+      "statsAsOf": "2026-12-01"
     },
     {
       "name": "Danilo Mijatovic",
-      "rank": 276,
+      "rank": null,
       "team": "MNE",
       "goals": 0,
       "assists": 0,
       "minutes": 0,
-      "position": "GK"
+      "position": "GK",
+      "previousRank": 276,
+      "statsAsOf": "2026-12-01"
     },
     {
       "name": "George Moloney",
-      "rank": 276,
+      "rank": null,
       "team": "IRL",
       "goals": 0,
       "assists": 0,
       "minutes": 0,
-      "position": "GK"
+      "position": "GK",
+      "previousRank": 276,
+      "statsAsOf": "2026-12-01"
     },
     {
       "name": "Bertram Morgenstjaerne",
-      "rank": 276,
+      "rank": null,
       "team": "DEN",
       "goals": 0,
       "assists": 0,
       "minutes": 0,
-      "position": "GK"
+      "position": "GK",
+      "previousRank": 276,
+      "statsAsOf": "2026-12-01"
     },
     {
       "name": "Adrian Mukwanga",
-      "rank": 276,
+      "rank": null,
       "team": "UGA",
       "goals": 0,
       "assists": 0,
       "minutes": 0,
-      "position": "GK"
+      "position": "GK",
+      "previousRank": 276,
+      "statsAsOf": "2026-12-01"
     },
     {
       "name": "Ssali Mwesigwa",
-      "rank": 276,
+      "rank": null,
       "team": "UGA",
       "goals": 0,
       "assists": 0,
       "minutes": 0,
-      "position": "DF"
+      "position": "DF",
+      "previousRank": 276,
+      "statsAsOf": "2026-12-01"
     },
     {
       "name": "Abrahman Vuai Nassoro",
-      "rank": 276,
+      "rank": null,
       "team": "TAN",
       "goals": 0,
       "assists": 0,
       "minutes": 0,
-      "position": "GK"
+      "position": "GK",
+      "previousRank": 276,
+      "statsAsOf": "2026-12-01"
     },
     {
       "name": "Ratu Natirivi",
-      "rank": 276,
+      "rank": null,
       "team": "FIJ",
       "goals": 0,
       "assists": 0,
       "minutes": 0,
-      "position": "GK"
+      "position": "GK",
+      "previousRank": 276,
+      "statsAsOf": "2026-12-01"
     },
     {
       "name": "Hugo Ng",
-      "rank": 276,
+      "rank": null,
       "team": "AUS",
       "goals": 0,
       "assists": 0,
       "minutes": 0,
-      "position": "GK"
+      "position": "GK",
+      "previousRank": 276,
+      "statsAsOf": "2026-12-01"
     },
     {
       "name": "Viet Dung",
-      "rank": 276,
+      "rank": null,
       "team": "VIE",
       "goals": 0,
       "assists": 0,
       "minutes": 0,
-      "position": "GK"
+      "position": "GK",
+      "previousRank": 276,
+      "statsAsOf": "2026-12-01"
     },
     {
       "name": "Georgios Nikolaidis",
-      "rank": 276,
+      "rank": null,
       "team": "GRE",
       "goals": 0,
       "assists": 0,
       "minutes": 0,
-      "position": "GK"
+      "position": "GK",
+      "previousRank": 276,
+      "statsAsOf": "2026-12-01"
     },
     {
       "name": "Josip Panduric",
-      "rank": 276,
+      "rank": null,
       "team": "CRO",
       "goals": 0,
       "assists": 0,
       "minutes": 0,
-      "position": "GK"
+      "position": "GK",
+      "previousRank": 276,
+      "statsAsOf": "2026-12-01"
     },
     {
       "name": "Thiago Parga",
-      "rank": 276,
+      "rank": null,
       "team": "ARG",
       "goals": 0,
       "assists": 0,
       "minutes": 0,
-      "position": "GK"
+      "position": "GK",
+      "previousRank": 276,
+      "statsAsOf": "2026-12-01"
     },
     {
       "name": "Cruz Pietersen",
-      "rank": 276,
+      "rank": null,
       "team": "NZL",
       "goals": 0,
       "assists": 0,
       "minutes": 0,
-      "position": "FW"
+      "position": "FW",
+      "previousRank": 276,
+      "statsAsOf": "2026-12-01"
     },
     {
       "name": "Matej Pribisic",
-      "rank": 276,
+      "rank": null,
       "team": "SRB",
       "goals": 0,
       "assists": 0,
       "minutes": 0,
-      "position": "GK"
+      "position": "GK",
+      "previousRank": 276,
+      "statsAsOf": "2026-12-01"
     },
     {
       "name": "Paul Qaeze",
-      "rank": 276,
+      "rank": null,
       "team": "NCL",
       "goals": 0,
       "assists": 0,
       "minutes": 0,
-      "position": "GK"
+      "position": "GK",
+      "previousRank": 276,
+      "statsAsOf": "2026-12-01"
     },
     {
       "name": "Qin Ziniu",
-      "rank": 276,
+      "rank": null,
       "team": "CHN",
       "goals": 0,
       "assists": 0,
       "minutes": 0,
-      "position": "GK"
+      "position": "GK",
+      "previousRank": 276,
+      "statsAsOf": "2026-12-01"
     },
     {
       "name": "Juan Quesada",
-      "rank": 276,
+      "rank": null,
       "team": "HON",
       "goals": 0,
       "assists": 0,
       "minutes": 0,
-      "position": "GK"
+      "position": "GK",
+      "previousRank": 276,
+      "statsAsOf": "2026-12-01"
     },
     {
       "name": "Muhammadrahim Rahmonov",
-      "rank": 276,
+      "rank": null,
       "team": "TJK",
       "goals": 0,
       "assists": 0,
       "minutes": 0,
-      "position": "GK"
+      "position": "GK",
+      "previousRank": 276,
+      "statsAsOf": "2026-12-01"
     }
-  ]
+  ],
+  "finalTop10Source": "https://www.fifa.com/en/tournaments/mens/u17worldcup/qatar-2026/articles/adidas-golden-boot-race"
 }
