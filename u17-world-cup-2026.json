@@ -304,8 +304,10 @@
       "home": "QAT",
       "away": "PAN",
       "pitch": 2,
-      "status": "scheduled",
-      "stage": "group"
+      "status": "FT",
+      "stage": "group",
+      "homeScore": 2,
+      "awayScore": 0
     },
     {
       "number": 2,
@@ -314,8 +316,10 @@
       "home": "EGY",
       "away": "GRE",
       "pitch": 5,
-      "status": "scheduled",
-      "stage": "group"
+      "status": "FT",
+      "stage": "group",
+      "homeScore": 1,
+      "awayScore": 2
     },
     {
       "number": 3,
@@ -324,8 +328,10 @@
       "home": "KOR",
       "away": "UGA",
       "pitch": 1,
-      "status": "scheduled",
-      "stage": "group"
+      "status": "FT",
+      "stage": "group",
+      "homeScore": 3,
+      "awayScore": 0
     },
     {
       "number": 4,
@@ -334,8 +340,10 @@
       "home": "NCL",
       "away": "ECU",
       "pitch": 4,
-      "status": "scheduled",
-      "stage": "group"
+      "status": "FT",
+      "stage": "group",
+      "homeScore": 0,
+      "awayScore": 1
     },
     {
       "number": 5,
@@ -344,8 +352,10 @@
       "home": "ARG",
       "away": "AUS",
       "pitch": 8,
-      "status": "scheduled",
-      "stage": "group"
+      "status": "FT",
+      "stage": "group",
+      "homeScore": 0,
+      "awayScore": 2
     },
     {
       "number": 6,
@@ -354,8 +364,10 @@
       "home": "MOZ",
       "away": "DEN",
       "pitch": 3,
-      "status": "scheduled",
-      "stage": "group"
+      "status": "FT",
+      "stage": "group",
+      "homeScore": 4,
+      "awayScore": 0
     },
     {
       "number": 7,
@@ -364,8 +376,10 @@
       "home": "FRA",
       "away": "HAI",
       "pitch": 9,
-      "status": "scheduled",
-      "stage": "group"
+      "status": "FT",
+      "stage": "group",
+      "homeScore": 3,
+      "awayScore": 1
     },
     {
       "number": 8,
@@ -374,8 +388,10 @@
       "home": "KSA",
       "away": "URU",
       "pitch": 7,
-      "status": "scheduled",
-      "stage": "group"
+      "status": "FT",
+      "stage": "group",
+      "homeScore": 2,
+      "awayScore": 3
     },
     {
       "number": 9,
@@ -384,8 +400,10 @@
       "home": "ITA",
       "away": "JAM",
       "pitch": 3,
-      "status": "scheduled",
-      "stage": "group"
+      "status": "FT",
+      "stage": "group",
+      "homeScore": 6,
+      "awayScore": 0
     },
     {
       "number": 10,
@@ -394,8 +412,10 @@
       "home": "CIV",
       "away": "UZB",
       "pitch": 8,
-      "status": "scheduled",
-      "stage": "group"
+      "status": "FT",
+      "stage": "group",
+      "homeScore": 2,
+      "awayScore": 1
     },
     {
       "number": 11,
@@ -404,8 +424,10 @@
       "home": "SEN",
       "away": "CRO",
       "pitch": 2,
-      "status": "scheduled",
-      "stage": "group"
+      "status": "FT",
+      "stage": "group",
+      "homeScore": 1,
+      "awayScore": 1
     },
     {
       "number": 12,
@@ -414,8 +436,10 @@
       "home": "CUB",
       "away": "TJK",
       "pitch": 4,
-      "status": "scheduled",
-      "stage": "group"
+      "status": "FT",
+      "stage": "group",
+      "homeScore": 3,
+      "awayScore": 5
     },
     {
       "number": 13,
@@ -424,8 +448,10 @@
       "home": "MLI",
       "away": "NZL",
       "pitch": 1,
-      "status": "scheduled",
-      "stage": "group"
+      "status": "FT",
+      "stage": "group",
+      "homeScore": 3,
+      "awayScore": 0
     },
     {
       "number": 14,
@@ -434,8 +460,10 @@
       "home": "BEL",
       "away": "VIE",
       "pitch": 9,
-      "status": "scheduled",
-      "stage": "group"
+      "status": "FT",
+      "stage": "group",
+      "homeScore": 3,
+      "awayScore": 2
     },
     {
       "number": 15,
@@ -444,8 +472,10 @@
       "home": "ESP",
       "away": "CHN",
       "pitch": 7,
-      "status": "scheduled",
-      "stage": "group"
+      "status": "FT",
+      "stage": "group",
+      "homeScore": 5,
+      "awayScore": 0
     },
     {
       "number": 16,
@@ -454,8 +484,10 @@
       "home": "FIJ",
       "away": "MAR",
       "pitch": 5,
-      "status": "scheduled",
-      "stage": "group"
+      "status": "FT",
+      "stage": "group",
+      "homeScore": 0,
+      "awayScore": 6
     },
     {
       "number": 17,
@@ -464,8 +496,10 @@
       "home": "BRA",
       "away": "IRL",
       "pitch": 2,
-      "status": "scheduled",
-      "stage": "group"
+      "status": "FT",
+      "stage": "group",
+      "homeScore": 2,
+      "awayScore": 1
     },
     {
       "number": 18,
@@ -474,8 +508,10 @@
       "home": "TAN",
       "away": "CRC",
       "pitch": 1,
-      "status": "scheduled",
-      "stage": "group"
+      "status": "FT",
+      "stage": "group",
+      "homeScore": 2,
+      "awayScore": 2
     },
     {
       "number": 19,
@@ -484,8 +520,10 @@
       "home": "DOM",
       "away": "MNE",
       "pitch": 3,
-      "status": "scheduled",
-      "stage": "group"
+      "status": "FT",
+      "stage": "group",
+      "homeScore": 1,
+      "awayScore": 1
     },
     {
       "number": 20,
@@ -494,8 +532,10 @@
       "home": "CHI",
       "away": "ALG",
       "pitch": 5,
-      "status": "scheduled",
-      "stage": "group"
+      "status": "FT",
+      "stage": "group",
+      "homeScore": 4,
+      "awayScore": 2
     },
     {
       "number": 21,
@@ -504,8 +544,10 @@
       "home": "MEX",
       "away": "ROU",
       "pitch": 8,
-      "status": "scheduled",
-      "stage": "group"
+      "status": "FT",
+      "stage": "group",
+      "homeScore": 1,
+      "awayScore": 0
     },
     {
       "number": 22,
@@ -514,8 +556,10 @@
       "home": "CMR",
       "away": "VEN",
       "pitch": 7,
-      "status": "scheduled",
-      "stage": "group"
+      "status": "FT",
+      "stage": "group",
+      "homeScore": 1,
+      "awayScore": 2
     },
     {
       "number": 23,
@@ -524,8 +568,10 @@
       "home": "JPN",
       "away": "COL",
       "pitch": 9,
-      "status": "scheduled",
-      "stage": "group"
+      "status": "FT",
+      "stage": "group",
+      "homeScore": 1,
+      "awayScore": 2
     },
     {
       "number": 24,
@@ -534,8 +580,10 @@
       "home": "SRB",
       "away": "HON",
       "pitch": 4,
-      "status": "scheduled",
-      "stage": "group"
+      "status": "FT",
+      "stage": "group",
+      "homeScore": 2,
+      "awayScore": 0
     },
     {
       "number": 25,
@@ -544,8 +592,10 @@
       "home": "QAT",
       "away": "EGY",
       "pitch": 2,
-      "status": "scheduled",
-      "stage": "group"
+      "status": "FT",
+      "stage": "group",
+      "homeScore": 0,
+      "awayScore": 2
     },
     {
       "number": 26,
@@ -554,8 +604,10 @@
       "home": "GRE",
       "away": "PAN",
       "pitch": 9,
-      "status": "scheduled",
-      "stage": "group"
+      "status": "FT",
+      "stage": "group",
+      "homeScore": 2,
+      "awayScore": 1
     },
     {
       "number": 27,
@@ -564,8 +616,10 @@
       "home": "KOR",
       "away": "NCL",
       "pitch": 3,
-      "status": "scheduled",
-      "stage": "group"
+      "status": "FT",
+      "stage": "group",
+      "homeScore": 6,
+      "awayScore": 0
     },
     {
       "number": 28,
@@ -574,8 +628,10 @@
       "home": "ECU",
       "away": "UGA",
       "pitch": 1,
-      "status": "scheduled",
-      "stage": "group"
+      "status": "FT",
+      "stage": "group",
+      "homeScore": 0,
+      "awayScore": 0
     },
     {
       "number": 29,
@@ -584,8 +640,10 @@
       "home": "ARG",
       "away": "MOZ",
       "pitch": 7,
-      "status": "scheduled",
-      "stage": "group"
+      "status": "FT",
+      "stage": "group",
+      "homeScore": 2,
+      "awayScore": 1
     },
     {
       "number": 30,
@@ -594,8 +652,10 @@
       "home": "DEN",
       "away": "AUS",
       "pitch": 4,
-      "status": "scheduled",
-      "stage": "group"
+      "status": "FT",
+      "stage": "group",
+      "homeScore": 0,
+      "awayScore": 0
     },
     {
       "number": 31,
@@ -604,8 +664,10 @@
       "home": "FRA",
       "away": "KSA",
       "pitch": 5,
-      "status": "scheduled",
-      "stage": "group"
+      "status": "FT",
+      "stage": "group",
+      "homeScore": 0,
+      "awayScore": 1
     },
     {
       "number": 32,
@@ -614,8 +676,10 @@
       "home": "URU",
       "away": "HAI",
       "pitch": 8,
-      "status": "scheduled",
-      "stage": "group"
+      "status": "FT",
+      "stage": "group",
+      "homeScore": 4,
+      "awayScore": 1
     },
     {
       "number": 33,
@@ -624,8 +688,10 @@
       "home": "ITA",
       "away": "CIV",
       "pitch": 3,
-      "status": "scheduled",
-      "stage": "group"
+      "status": "FT",
+      "stage": "group",
+      "homeScore": 2,
+      "awayScore": 1
     },
     {
       "number": 34,
@@ -634,8 +700,10 @@
       "home": "UZB",
       "away": "JAM",
       "pitch": 1,
-      "status": "scheduled",
-      "stage": "group"
+      "status": "FT",
+      "stage": "group",
+      "homeScore": 6,
+      "awayScore": 2
     },
     {
       "number": 35,
@@ -644,8 +712,10 @@
       "home": "SEN",
       "away": "CUB",
       "pitch": 5,
-      "status": "scheduled",
-      "stage": "group"
+      "status": "FT",
+      "stage": "group",
+      "homeScore": 9,
+      "awayScore": 0
     },
     {
       "number": 36,
@@ -654,8 +724,10 @@
       "home": "TJK",
       "away": "CRO",
       "pitch": 9,
-      "status": "scheduled",
-      "stage": "group"
+      "status": "FT",
+      "stage": "group",
+      "homeScore": 0,
+      "awayScore": 4
     },
     {
       "number": 37,
@@ -664,8 +736,10 @@
       "home": "MLI",
       "away": "BEL",
       "pitch": 7,
-      "status": "scheduled",
-      "stage": "group"
+      "status": "FT",
+      "stage": "group",
+      "homeScore": 2,
+      "awayScore": 1
     },
     {
       "number": 38,
@@ -674,8 +748,10 @@
       "home": "VIE",
       "away": "NZL",
       "pitch": 8,
-      "status": "scheduled",
-      "stage": "group"
+      "status": "FT",
+      "stage": "group",
+      "homeScore": 3,
+      "awayScore": 3
     },
     {
       "number": 39,
@@ -684,8 +760,10 @@
       "home": "ESP",
       "away": "FIJ",
       "pitch": 4,
-      "status": "scheduled",
-      "stage": "group"
+      "status": "FT",
+      "stage": "group",
+      "homeScore": 15,
+      "awayScore": 0
     },
     {
       "number": 40,
@@ -694,8 +772,10 @@
       "home": "MAR",
       "away": "CHN",
       "pitch": 2,
-      "status": "scheduled",
-      "stage": "group"
+      "status": "FT",
+      "stage": "group",
+      "homeScore": 2,
+      "awayScore": 2
     },
     {
       "number": 41,
@@ -704,8 +784,10 @@
       "home": "BRA",
       "away": "TAN",
       "pitch": 2,
-      "status": "scheduled",
-      "stage": "group"
+      "status": "FT",
+      "stage": "group",
+      "homeScore": 1,
+      "awayScore": 0
     },
     {
       "number": 42,
@@ -714,8 +796,10 @@
       "home": "CRC",
       "away": "IRL",
       "pitch": 4,
-      "status": "scheduled",
-      "stage": "group"
+      "status": "FT",
+      "stage": "group",
+      "homeScore": 0,
+      "awayScore": 2
     },
     {
       "number": 43,
@@ -724,8 +808,10 @@
       "home": "DOM",
       "away": "CHI",
       "pitch": 3,
-      "status": "scheduled",
-      "stage": "group"
+      "status": "FT",
+      "stage": "group",
+      "homeScore": 2,
+      "awayScore": 1
     },
     {
       "number": 44,
@@ -734,8 +820,10 @@
       "home": "ALG",
       "away": "MNE",
       "pitch": 5,
-      "status": "scheduled",
-      "stage": "group"
+      "status": "FT",
+      "stage": "group",
+      "homeScore": 2,
+      "awayScore": 1
     },
     {
       "number": 45,
@@ -744,8 +832,10 @@
       "home": "MEX",
       "away": "CMR",
       "pitch": 7,
-      "status": "scheduled",
-      "stage": "group"
+      "status": "FT",
+      "stage": "group",
+      "homeScore": 4,
+      "awayScore": 0
     },
     {
       "number": 46,
@@ -754,8 +844,10 @@
       "home": "VEN",
       "away": "ROU",
       "pitch": 9,
-      "status": "scheduled",
-      "stage": "group"
+      "status": "FT",
+      "stage": "group",
+      "homeScore": 1,
+      "awayScore": 0
     },
     {
       "number": 47,
@@ -764,8 +856,10 @@
       "home": "JPN",
       "away": "SRB",
       "pitch": 1,
-      "status": "scheduled",
-      "stage": "group"
+      "status": "FT",
+      "stage": "group",
+      "homeScore": 0,
+      "awayScore": 1
     },
     {
       "number": 48,
@@ -774,8 +868,10 @@
       "home": "HON",
       "away": "COL",
       "pitch": 8,
-      "status": "scheduled",
-      "stage": "group"
+      "status": "FT",
+      "stage": "group",
+      "homeScore": 0,
+      "awayScore": 2
     },
     {
       "number": 49,
@@ -784,8 +880,10 @@
       "home": "GRE",
       "away": "QAT",
       "pitch": 2,
-      "status": "scheduled",
-      "stage": "group"
+      "status": "FT",
+      "stage": "group",
+      "homeScore": 4,
+      "awayScore": 1
     },
     {
       "number": 50,
@@ -794,8 +892,10 @@
       "home": "PAN",
       "away": "EGY",
       "pitch": 3,
-      "status": "scheduled",
-      "stage": "group"
+      "status": "FT",
+      "stage": "group",
+      "homeScore": 1,
+      "awayScore": 4
     },
     {
       "number": 51,
@@ -804,8 +904,10 @@
       "home": "ECU",
       "away": "KOR",
       "pitch": 4,
-      "status": "scheduled",
-      "stage": "group"
+      "status": "FT",
+      "stage": "group",
+      "homeScore": 2,
+      "awayScore": 3
     },
     {
       "number": 52,
@@ -814,8 +916,10 @@
       "home": "UGA",
       "away": "NCL",
       "pitch": 9,
-      "status": "scheduled",
-      "stage": "group"
+      "status": "FT",
+      "stage": "group",
+      "homeScore": 6,
+      "awayScore": 0
     },
     {
       "number": 53,
@@ -824,8 +928,10 @@
       "home": "DEN",
       "away": "ARG",
       "pitch": 7,
-      "status": "scheduled",
-      "stage": "group"
+      "status": "FT",
+      "stage": "group",
+      "homeScore": 3,
+      "awayScore": 3
     },
     {
       "number": 54,
@@ -834,8 +940,10 @@
       "home": "AUS",
       "away": "MOZ",
       "pitch": 8,
-      "status": "scheduled",
-      "stage": "group"
+      "status": "FT",
+      "stage": "group",
+      "homeScore": 2,
+      "awayScore": 2
     },
     {
       "number": 55,
@@ -844,8 +952,10 @@
       "home": "URU",
       "away": "FRA",
       "pitch": 5,
-      "status": "scheduled",
-      "stage": "group"
+      "status": "FT",
+      "stage": "group",
+      "homeScore": 0,
+      "awayScore": 3
     },
     {
       "number": 56,
@@ -854,8 +964,10 @@
       "home": "HAI",
       "away": "KSA",
       "pitch": 1,
-      "status": "scheduled",
-      "stage": "group"
+      "status": "FT",
+      "stage": "group",
+      "homeScore": 1,
+      "awayScore": 2
     },
     {
       "number": 57,
@@ -864,8 +976,10 @@
       "home": "UZB",
       "away": "ITA",
       "pitch": 5,
-      "status": "scheduled",
-      "stage": "group"
+      "status": "FT",
+      "stage": "group",
+      "homeScore": 1,
+      "awayScore": 3
     },
     {
       "number": 58,
@@ -874,8 +988,10 @@
       "home": "JAM",
       "away": "CIV",
       "pitch": 1,
-      "status": "scheduled",
-      "stage": "group"
+      "status": "FT",
+      "stage": "group",
+      "homeScore": 1,
+      "awayScore": 3
     },
     {
       "number": 59,
@@ -884,8 +1000,10 @@
       "home": "TJK",
       "away": "SEN",
       "pitch": 7,
-      "status": "scheduled",
-      "stage": "group"
+      "status": "FT",
+      "stage": "group",
+      "homeScore": 1,
+      "awayScore": 1
     },
     {
       "number": 60,
@@ -894,8 +1012,10 @@
       "home": "CRO",
       "away": "CUB",
       "pitch": 8,
-      "status": "scheduled",
-      "stage": "group"
+      "status": "FT",
+      "stage": "group",
+      "homeScore": 7,
+      "awayScore": 0
     },
     {
       "number": 61,
@@ -904,8 +1024,10 @@
       "home": "VIE",
       "away": "MLI",
       "pitch": 9,
-      "status": "scheduled",
-      "stage": "group"
+      "status": "FT",
+      "stage": "group",
+      "homeScore": 0,
+      "awayScore": 2
     },
     {
       "number": 62,
@@ -914,8 +1036,10 @@
       "home": "NZL",
       "away": "BEL",
       "pitch": 4,
-      "status": "scheduled",
-      "stage": "group"
+      "status": "FT",
+      "stage": "group",
+      "homeScore": 0,
+      "awayScore": 6
     },
     {
       "number": 63,
@@ -924,8 +1048,10 @@
       "home": "MAR",
       "away": "ESP",
       "pitch": 2,
-      "status": "scheduled",
-      "stage": "group"
+      "status": "FT",
+      "stage": "group",
+      "homeScore": 0,
+      "awayScore": 2
     },
     {
       "number": 64,
@@ -934,8 +1060,10 @@
       "home": "CHN",
       "away": "FIJ",
       "pitch": 3,
-      "status": "scheduled",
-      "stage": "group"
+      "status": "FT",
+      "stage": "group",
+      "homeScore": 8,
+      "awayScore": 0
     },
     {
       "number": 65,
@@ -944,8 +1072,10 @@
       "home": "CRC",
       "away": "BRA",
       "pitch": 5,
-      "status": "scheduled",
-      "stage": "group"
+      "status": "FT",
+      "stage": "group",
+      "homeScore": 0,
+      "awayScore": 3
     },
     {
       "number": 66,
@@ -954,8 +1084,10 @@
       "home": "IRL",
       "away": "TAN",
       "pitch": 1,
-      "status": "scheduled",
-      "stage": "group"
+      "status": "FT",
+      "stage": "group",
+      "homeScore": 3,
+      "awayScore": 1
     },
     {
       "number": 67,
@@ -964,8 +1096,10 @@
       "home": "ALG",
       "away": "DOM",
       "pitch": 2,
-      "status": "scheduled",
-      "stage": "group"
+      "status": "FT",
+      "stage": "group",
+      "homeScore": 1,
+      "awayScore": 0
     },
     {
       "number": 68,
@@ -974,8 +1108,10 @@
       "home": "MNE",
       "away": "CHI",
       "pitch": 3,
-      "status": "scheduled",
-      "stage": "group"
+      "status": "FT",
+      "stage": "group",
+      "homeScore": 0,
+      "awayScore": 1
     },
     {
       "number": 69,
@@ -984,8 +1120,10 @@
       "home": "VEN",
       "away": "MEX",
       "pitch": 7,
-      "status": "scheduled",
-      "stage": "group"
+      "status": "FT",
+      "stage": "group",
+      "homeScore": 0,
+      "awayScore": 0
     },
     {
       "number": 70,
@@ -994,8 +1132,10 @@
       "home": "ROU",
       "away": "CMR",
       "pitch": 8,
-      "status": "scheduled",
-      "stage": "group"
+      "status": "FT",
+      "stage": "group",
+      "homeScore": 3,
+      "awayScore": 1
     },
     {
       "number": 71,
@@ -1004,8 +1144,10 @@
       "home": "HON",
       "away": "JPN",
       "pitch": 4,
-      "status": "scheduled",
-      "stage": "group"
+      "status": "FT",
+      "stage": "group",
+      "homeScore": 0,
+      "awayScore": 7
     },
     {
       "number": 72,
@@ -1014,8 +1156,10 @@
       "home": "COL",
       "away": "SRB",
       "pitch": 9,
-      "status": "scheduled",
-      "stage": "group"
+      "status": "FT",
+      "stage": "group",
+      "homeScore": 0,
+      "awayScore": 1
     },
     {
       "number": 73,
@@ -1024,9 +1168,11 @@
       "away": "UZB",
       "timeQatar": "18:30",
       "pitch": 8,
-      "status": "scheduled",
+      "status": "FT",
       "stage": "round-of-32",
-      "sourceUrl": "https://www.fifa.com/en/tournaments/mens/u17worldcup/qatar-2026/articles/last-32-fixtures-confirmed"
+      "sourceUrl": "https://www.fifa.com/en/tournaments/mens/u17worldcup/qatar-2026/articles/last-32-fixtures-confirmed",
+      "homeScore": 4,
+      "awayScore": 1
     },
     {
       "number": 74,
@@ -1035,9 +1181,11 @@
       "away": "JPN",
       "timeQatar": "16:00",
       "pitch": 1,
-      "status": "scheduled",
+      "status": "FT",
       "stage": "round-of-32",
-      "sourceUrl": "https://www.fifa.com/en/tournaments/mens/u17worldcup/qatar-2026/articles/last-32-fixtures-confirmed"
+      "sourceUrl": "https://www.fifa.com/en/tournaments/mens/u17worldcup/qatar-2026/articles/last-32-fixtures-confirmed",
+      "homeScore": 0,
+      "awayScore": 3
     },
     {
       "number": 75,
@@ -1046,9 +1194,11 @@
       "away": "TJK",
       "timeQatar": "15:30",
       "pitch": 4,
-      "status": "scheduled",
+      "status": "FT",
       "stage": "round-of-32",
-      "sourceUrl": "https://www.fifa.com/en/tournaments/mens/u17worldcup/qatar-2026/articles/last-32-fixtures-confirmed"
+      "sourceUrl": "https://www.fifa.com/en/tournaments/mens/u17worldcup/qatar-2026/articles/last-32-fixtures-confirmed",
+      "homeScore": 3,
+      "awayScore": 0
     },
     {
       "number": 76,
@@ -1057,9 +1207,11 @@
       "away": "DOM",
       "timeQatar": "15:30",
       "pitch": 9,
-      "status": "scheduled",
+      "status": "FT",
       "stage": "round-of-32",
-      "sourceUrl": "https://www.fifa.com/en/tournaments/mens/u17worldcup/qatar-2026/articles/last-32-fixtures-confirmed"
+      "sourceUrl": "https://www.fifa.com/en/tournaments/mens/u17worldcup/qatar-2026/articles/last-32-fixtures-confirmed",
+      "homeScore": 4,
+      "awayScore": 1
     },
     {
       "number": 77,
@@ -1068,9 +1220,13 @@
       "away": "ECU",
       "timeQatar": "17:30",
       "pitch": 3,
-      "status": "scheduled",
+      "status": "FT",
       "stage": "round-of-32",
-      "sourceUrl": "https://www.fifa.com/en/tournaments/mens/u17worldcup/qatar-2026/articles/last-32-fixtures-confirmed"
+      "sourceUrl": "https://www.fifa.com/en/tournaments/mens/u17worldcup/qatar-2026/articles/last-32-fixtures-confirmed",
+      "homeScore": 1,
+      "awayScore": 1,
+      "homePenalties": 4,
+      "awayPenalties": 3
     },
     {
       "number": 78,
@@ -1079,9 +1235,11 @@
       "away": "MOZ",
       "timeQatar": "16:00",
       "pitch": 1,
-      "status": "scheduled",
+      "status": "FT",
       "stage": "round-of-32",
-      "sourceUrl": "https://www.fifa.com/en/tournaments/mens/u17worldcup/qatar-2026/articles/last-32-fixtures-confirmed"
+      "sourceUrl": "https://www.fifa.com/en/tournaments/mens/u17worldcup/qatar-2026/articles/last-32-fixtures-confirmed",
+      "homeScore": 5,
+      "awayScore": 0
     },
     {
       "number": 79,
@@ -1090,9 +1248,11 @@
       "away": "CHN",
       "timeQatar": "16:30",
       "pitch": 5,
-      "status": "scheduled",
+      "status": "FT",
       "stage": "round-of-32",
-      "sourceUrl": "https://www.fifa.com/en/tournaments/mens/u17worldcup/qatar-2026/articles/last-32-fixtures-confirmed"
+      "sourceUrl": "https://www.fifa.com/en/tournaments/mens/u17worldcup/qatar-2026/articles/last-32-fixtures-confirmed",
+      "homeScore": 4,
+      "awayScore": 2
     },
     {
       "number": 80,
@@ -1101,9 +1261,13 @@
       "away": "URU",
       "timeQatar": "15:30",
       "pitch": 9,
-      "status": "scheduled",
+      "status": "FT",
       "stage": "round-of-32",
-      "sourceUrl": "https://www.fifa.com/en/tournaments/mens/u17worldcup/qatar-2026/articles/last-32-fixtures-confirmed"
+      "sourceUrl": "https://www.fifa.com/en/tournaments/mens/u17worldcup/qatar-2026/articles/last-32-fixtures-confirmed",
+      "homeScore": 2,
+      "awayScore": 2,
+      "homePenalties": 6,
+      "awayPenalties": 5
     },
     {
       "number": 81,
@@ -1112,9 +1276,11 @@
       "away": "ARG",
       "timeQatar": "18:00",
       "pitch": 2,
-      "status": "scheduled",
+      "status": "FT",
       "stage": "round-of-32",
-      "sourceUrl": "https://www.fifa.com/en/tournaments/mens/u17worldcup/qatar-2026/articles/last-32-fixtures-confirmed"
+      "sourceUrl": "https://www.fifa.com/en/tournaments/mens/u17worldcup/qatar-2026/articles/last-32-fixtures-confirmed",
+      "homeScore": 1,
+      "awayScore": 4
     },
     {
       "number": 82,
@@ -1123,9 +1289,11 @@
       "away": "UGA",
       "timeQatar": "18:30",
       "pitch": 7,
-      "status": "scheduled",
+      "status": "FT",
       "stage": "round-of-32",
-      "sourceUrl": "https://www.fifa.com/en/tournaments/mens/u17worldcup/qatar-2026/articles/last-32-fixtures-confirmed"
+      "sourceUrl": "https://www.fifa.com/en/tournaments/mens/u17worldcup/qatar-2026/articles/last-32-fixtures-confirmed",
+      "homeScore": 1,
+      "awayScore": 0
     },
     {
       "number": 83,
@@ -1134,9 +1302,11 @@
       "away": "MAR",
       "timeQatar": "18:30",
       "pitch": 7,
-      "status": "scheduled",
+      "status": "FT",
       "stage": "round-of-32",
-      "sourceUrl": "https://www.fifa.com/en/tournaments/mens/u17worldcup/qatar-2026/articles/last-32-fixtures-confirmed"
+      "sourceUrl": "https://www.fifa.com/en/tournaments/mens/u17worldcup/qatar-2026/articles/last-32-fixtures-confirmed",
+      "homeScore": 1,
+      "awayScore": 4
     },
     {
       "number": 84,
@@ -1145,9 +1315,11 @@
       "away": "SEN",
       "timeQatar": "15:30",
       "pitch": 4,
-      "status": "scheduled",
+      "status": "FT",
       "stage": "round-of-32",
-      "sourceUrl": "https://www.fifa.com/en/tournaments/mens/u17worldcup/qatar-2026/articles/last-32-fixtures-confirmed"
+      "sourceUrl": "https://www.fifa.com/en/tournaments/mens/u17worldcup/qatar-2026/articles/last-32-fixtures-confirmed",
+      "homeScore": 0,
+      "awayScore": 2
     },
     {
       "number": 85,
@@ -1156,9 +1328,11 @@
       "away": "ALG",
       "timeQatar": "18:30",
       "pitch": 8,
-      "status": "scheduled",
+      "status": "FT",
       "stage": "round-of-32",
-      "sourceUrl": "https://www.fifa.com/en/tournaments/mens/u17worldcup/qatar-2026/articles/last-32-fixtures-confirmed"
+      "sourceUrl": "https://www.fifa.com/en/tournaments/mens/u17worldcup/qatar-2026/articles/last-32-fixtures-confirmed",
+      "homeScore": 2,
+      "awayScore": 0
     },
     {
       "number": 86,
@@ -1167,9 +1341,11 @@
       "away": "KSA",
       "timeQatar": "16:30",
       "pitch": 5,
-      "status": "scheduled",
+      "status": "FT",
       "stage": "round-of-32",
-      "sourceUrl": "https://www.fifa.com/en/tournaments/mens/u17worldcup/qatar-2026/articles/last-32-fixtures-confirmed"
+      "sourceUrl": "https://www.fifa.com/en/tournaments/mens/u17worldcup/qatar-2026/articles/last-32-fixtures-confirmed",
+      "homeScore": 2,
+      "awayScore": 0
     },
     {
       "number": 87,
@@ -1178,9 +1354,11 @@
       "away": "COL",
       "timeQatar": "18:00",
       "pitch": 2,
-      "status": "scheduled",
+      "status": "FT",
       "stage": "round-of-32",
-      "sourceUrl": "https://www.fifa.com/en/tournaments/mens/u17worldcup/qatar-2026/articles/last-32-fixtures-confirmed"
+      "sourceUrl": "https://www.fifa.com/en/tournaments/mens/u17worldcup/qatar-2026/articles/last-32-fixtures-confirmed",
+      "homeScore": 1,
+      "awayScore": 2
     },
     {
       "number": 88,
@@ -1189,9 +1367,181 @@
       "away": "CIV",
       "timeQatar": "17:30",
       "pitch": 3,
-      "status": "scheduled",
+      "status": "FT",
       "stage": "round-of-32",
-      "sourceUrl": "https://www.fifa.com/en/tournaments/mens/u17worldcup/qatar-2026/articles/last-32-fixtures-confirmed"
+      "sourceUrl": "https://www.fifa.com/en/tournaments/mens/u17worldcup/qatar-2026/articles/last-32-fixtures-confirmed",
+      "homeScore": 0,
+      "awayScore": 0,
+      "homePenalties": 4,
+      "awayPenalties": 2
+    },
+    {
+      "date": "2026-12-03",
+      "home": "ITA",
+      "away": "BEL",
+      "stage": "round-of-16",
+      "sourceUrl": "https://www.fifa.com/en/tournaments/mens/u17worldcup/qatar-2026/articles/every-player-of-the-match-doha",
+      "status": "FT",
+      "homeScore": 2,
+      "awayScore": 0
+    },
+    {
+      "date": "2026-12-03",
+      "home": "CRO",
+      "away": "ARG",
+      "stage": "round-of-16",
+      "sourceUrl": "https://www.fifa.com/en/tournaments/mens/u17worldcup/qatar-2026/articles/every-player-of-the-match-doha",
+      "status": "FT",
+      "homeScore": 2,
+      "awayScore": 4
+    },
+    {
+      "date": "2026-12-03",
+      "home": "BRA",
+      "away": "MAR",
+      "stage": "round-of-16",
+      "sourceUrl": "https://www.fifa.com/en/tournaments/mens/u17worldcup/qatar-2026/articles/every-player-of-the-match-doha",
+      "status": "FT",
+      "homeScore": 2,
+      "awayScore": 0
+    },
+    {
+      "date": "2026-12-03",
+      "home": "ESP",
+      "away": "IRL",
+      "stage": "round-of-16",
+      "sourceUrl": "https://www.fifa.com/en/tournaments/mens/u17worldcup/qatar-2026/articles/every-player-of-the-match-doha",
+      "status": "FT",
+      "homeScore": 1,
+      "awayScore": 0
+    },
+    {
+      "date": "2026-12-04",
+      "home": "MLI",
+      "away": "VEN",
+      "stage": "round-of-16",
+      "sourceUrl": "https://www.fifa.com/en/tournaments/mens/u17worldcup/qatar-2026/articles/every-player-of-the-match-doha",
+      "status": "FT",
+      "homeScore": 2,
+      "awayScore": 0
+    },
+    {
+      "date": "2026-12-04",
+      "home": "GRE",
+      "away": "SEN",
+      "stage": "round-of-16",
+      "sourceUrl": "https://www.fifa.com/en/tournaments/mens/u17worldcup/qatar-2026/articles/every-player-of-the-match-doha",
+      "status": "FT",
+      "homeScore": 0,
+      "awayScore": 1
+    },
+    {
+      "date": "2026-12-04",
+      "home": "SRB",
+      "away": "FRA",
+      "stage": "round-of-16",
+      "sourceUrl": "https://www.fifa.com/en/tournaments/mens/u17worldcup/qatar-2026/articles/every-player-of-the-match-doha",
+      "status": "FT",
+      "homeScore": 0,
+      "awayScore": 1
+    },
+    {
+      "date": "2026-12-04",
+      "home": "JPN",
+      "away": "COL",
+      "stage": "round-of-16",
+      "sourceUrl": "https://www.fifa.com/en/tournaments/mens/u17worldcup/qatar-2026/articles/every-player-of-the-match-doha",
+      "status": "FT",
+      "homeScore": 2,
+      "awayScore": 1
+    },
+    {
+      "date": "2026-12-07",
+      "home": "JPN",
+      "away": "FRA",
+      "stage": "quarter-final",
+      "sourceUrl": "https://www.fifa.com/en/tournaments/mens/u17worldcup/qatar-2026/articles/every-player-of-the-match-doha",
+      "status": "FT",
+      "homeScore": 0,
+      "awayScore": 1
+    },
+    {
+      "date": "2026-12-07",
+      "home": "ITA",
+      "away": "BRA",
+      "stage": "quarter-final",
+      "sourceUrl": "https://www.fifa.com/en/tournaments/mens/u17worldcup/qatar-2026/articles/every-player-of-the-match-doha",
+      "status": "FT",
+      "homeScore": 0,
+      "awayScore": 0,
+      "homePenalties": 3,
+      "awayPenalties": 2
+    },
+    {
+      "date": "2026-12-07",
+      "home": "MLI",
+      "away": "SEN",
+      "stage": "quarter-final",
+      "sourceUrl": "https://www.fifa.com/en/tournaments/mens/u17worldcup/qatar-2026/articles/every-player-of-the-match-doha",
+      "status": "FT",
+      "homeScore": 2,
+      "awayScore": 2,
+      "homePenalties": 5,
+      "awayPenalties": 6
+    },
+    {
+      "date": "2026-12-07",
+      "home": "ESP",
+      "away": "ARG",
+      "stage": "quarter-final",
+      "sourceUrl": "https://www.fifa.com/en/tournaments/mens/u17worldcup/qatar-2026/articles/every-player-of-the-match-doha",
+      "status": "FT",
+      "homeScore": 2,
+      "awayScore": 2,
+      "homePenalties": 4,
+      "awayPenalties": 3
+    },
+    {
+      "date": "2026-12-10",
+      "home": "ESP",
+      "away": "SEN",
+      "stage": "semi-final",
+      "sourceUrl": "https://www.fifa.com/en/tournaments/mens/u17worldcup/qatar-2026/articles/every-player-of-the-match-doha",
+      "status": "FT",
+      "homeScore": 0,
+      "awayScore": 0,
+      "homePenalties": 4,
+      "awayPenalties": 2
+    },
+    {
+      "date": "2026-12-10",
+      "home": "FRA",
+      "away": "ITA",
+      "stage": "semi-final",
+      "sourceUrl": "https://www.fifa.com/en/tournaments/mens/u17worldcup/qatar-2026/articles/every-player-of-the-match-doha",
+      "status": "FT",
+      "homeScore": 0,
+      "awayScore": 3
+    },
+    {
+      "date": "2026-12-13",
+      "home": "SEN",
+      "away": "FRA",
+      "stage": "third-place",
+      "sourceUrl": "https://www.fifa.com/en/tournaments/mens/u17worldcup/qatar-2026/articles/every-player-of-the-match-doha",
+      "status": "FT",
+      "homeScore": 1,
+      "awayScore": 0
+    },
+    {
+      "date": "2026-12-13",
+      "home": "ESP",
+      "away": "ITA",
+      "stage": "final",
+      "sourceUrl": "https://www.fifa.com/en/tournaments/mens/u17worldcup/qatar-2026/articles/italy-beat-spain-to-clinch-u-17-world-cup-title",
+      "status": "FT",
+      "homeScore": 1,
+      "awayScore": 3
     }
   ],
   "officialSources": {
@@ -1202,5 +1552,5 @@
     "fifaSquads": "https://fdp.fifa.org/assetspublic/ce303/pdf/SquadLists-Spanish.pdf"
   },
   "squadStatus": "official_fifa_pdf_imported_on_demand",
-  "lastVerified": "2026-12-01"
+  "lastVerified": "2026-12-23"
 }
