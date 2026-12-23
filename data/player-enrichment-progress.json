@@ -1,0 +1,18 @@
+{
+  "schemaVersion": 1,
+  "updatedAt": "2026-12-23",
+  "note": "The reviewed sources cover only some players. Unmatched records remain pending; do not infer zero statistics or current club from absence.",
+  "reviewedGroups": [
+    {"group":"Real Madrid U19","reviewedAt":"2026-12-23","status":"partial","source":"UEFA squad"},
+    {"group":"Liverpool U19","reviewedAt":"2026-12-23","status":"partial","source":"UEFA squad"},
+    {"group":"Villarreal U19","reviewedAt":"2026-12-23","status":"partial","source":"UEFA squad"},
+    {"group":"Atlético de Madrid U19","reviewedAt":"2026-12-23","status":"partial","source":"UEFA squad"},
+    {"group":"PSV Eindhoven U19","reviewedAt":"2026-12-23","status":"partial","source":"UEFA squad"},
+    {"group":"Barcelona U19","reviewedAt":"2026-12-23","status":"partial","source":"UEFA squad"},
+    {"group":"Arsenal U19","reviewedAt":"2026-12-23","status":"partial","source":"UEFA squad"},
+    {"group":"Manchester City U19","reviewedAt":"2026-12-23","status":"partial","source":"UEFA squad"},
+    {"group":"Bayern München U19","reviewedAt":"2026-12-23","status":"partial","source":"UEFA squad"},
+    {"group":"FIFA U17 2026 Golden Boot","reviewedAt":"2026-12-23","status":"partial","source":"FIFA final table"},
+    {"group":"Abass Luc DIARRASSOUBA","reviewedAt":"2026-12-23","status":"partial","source":"La Preferente and BeSoccer; secondary public sources"}
+  ]
+}

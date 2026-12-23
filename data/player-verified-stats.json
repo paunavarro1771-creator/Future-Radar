@@ -1,0 +1,1666 @@
+{
+  "schemaVersion": 1,
+  "updatedAt": "2026-12-23",
+  "records": {
+    "Álvaro Rodríguez|01/07/2008|Real Madrid U19": {
+      "youth": {
+        "competition": "UEFA Youth League",
+        "season": "2026/27",
+        "source": "UEFA",
+        "sourceUrl": "https://www.uefa.com/uefayouthleague/clubs/2605448--real-madrid/squad/",
+        "lastUpdated": "2026-12-23",
+        "scope": "Fase liga · consulta 23 dic 2026",
+        "sourceName": "Álvaro Rodríguez",
+        "matchesPlayed": 2,
+        "goalsConceded": 5
+      }
+    },
+    "Álvaro Lezcano|02/03/2008|Real Madrid U19": {
+      "youth": {
+        "competition": "UEFA Youth League",
+        "season": "2026/27",
+        "source": "UEFA",
+        "sourceUrl": "https://www.uefa.com/uefayouthleague/clubs/2605448--real-madrid/squad/",
+        "lastUpdated": "2026-12-23",
+        "scope": "Fase liga · consulta 23 dic 2026",
+        "sourceName": "Alvaro Lezcano",
+        "matchesPlayed": 5,
+        "goals": 1
+      }
+    },
+    "Guille González|30/07/2008|Real Madrid U19": {
+      "youth": {
+        "competition": "UEFA Youth League",
+        "season": "2026/27",
+        "source": "UEFA",
+        "sourceUrl": "https://www.uefa.com/uefayouthleague/clubs/2605448--real-madrid/squad/",
+        "lastUpdated": "2026-12-23",
+        "scope": "Fase liga · consulta 23 dic 2026",
+        "sourceName": "Guille González",
+        "matchesPlayed": 6
+      }
+    },
+    "Mateo Garrido|22/05/2009|Real Madrid U19": {
+      "youth": {
+        "competition": "UEFA Youth League",
+        "season": "2026/27",
+        "source": "UEFA",
+        "sourceUrl": "https://www.uefa.com/uefayouthleague/clubs/2605448--real-madrid/squad/",
+        "lastUpdated": "2026-12-23",
+        "scope": "Fase liga · consulta 23 dic 2026",
+        "sourceName": "Mateo Garrido",
+        "matchesPlayed": 6,
+        "goals": 1
+      }
+    },
+    "Luis Paulo|18/02/2008|Real Madrid U19": {
+      "youth": {
+        "competition": "UEFA Youth League",
+        "season": "2026/27",
+        "source": "UEFA",
+        "sourceUrl": "https://www.uefa.com/uefayouthleague/clubs/2605448--real-madrid/squad/",
+        "lastUpdated": "2026-12-23",
+        "scope": "Fase liga · consulta 23 dic 2026",
+        "sourceName": "Luis Paulo",
+        "matchesPlayed": 1
+      }
+    },
+    "Cherif Fofana|10/02/2009|Real Madrid U19": {
+      "youth": {
+        "competition": "UEFA Youth League",
+        "season": "2026/27",
+        "source": "UEFA",
+        "sourceUrl": "https://www.uefa.com/uefayouthleague/clubs/2605448--real-madrid/squad/",
+        "lastUpdated": "2026-12-23",
+        "scope": "Fase liga · consulta 23 dic 2026",
+        "sourceName": "Cherif Fofana",
+        "matchesPlayed": 5
+      }
+    },
+    "Carlos Díez|17/05/2007|Real Madrid U19": {
+      "youth": {
+        "competition": "UEFA Youth League",
+        "season": "2026/27",
+        "source": "UEFA",
+        "sourceUrl": "https://www.uefa.com/uefayouthleague/clubs/2605448--real-madrid/squad/",
+        "lastUpdated": "2026-12-23",
+        "scope": "Fase liga · consulta 23 dic 2026",
+        "sourceName": "Carlos Díez",
+        "matchesPlayed": 6,
+        "goals": 1
+      }
+    },
+    "Andrés Corcoba|25/03/2008|Real Madrid U19": {
+      "youth": {
+        "competition": "UEFA Youth League",
+        "season": "2026/27",
+        "source": "UEFA",
+        "sourceUrl": "https://www.uefa.com/uefayouthleague/clubs/2605448--real-madrid/squad/",
+        "lastUpdated": "2026-12-23",
+        "scope": "Fase liga · consulta 23 dic 2026",
+        "sourceName": "Andrés Corcoba",
+        "matchesPlayed": 3
+      }
+    },
+    "Adrián Pérez|07/03/2008|Real Madrid U19": {
+      "youth": {
+        "competition": "UEFA Youth League",
+        "season": "2026/27",
+        "source": "UEFA",
+        "sourceUrl": "https://www.uefa.com/uefayouthleague/clubs/2605448--real-madrid/squad/",
+        "lastUpdated": "2026-12-23",
+        "scope": "Fase liga · consulta 23 dic 2026",
+        "sourceName": "Adrian Perez",
+        "matchesPlayed": 2
+      }
+    },
+    "Bryan Bugarín|17/03/2009|Real Madrid U19": {
+      "youth": {
+        "competition": "UEFA Youth League",
+        "season": "2026/27",
+        "source": "UEFA",
+        "sourceUrl": "https://www.uefa.com/uefayouthleague/clubs/2605448--real-madrid/squad/",
+        "lastUpdated": "2026-12-23",
+        "scope": "Fase liga · consulta 23 dic 2026",
+        "sourceName": "Bryan Bugarín",
+        "matchesPlayed": 3,
+        "goals": 1
+      }
+    },
+    "José Luis Espinosa|06/05/2008|Real Madrid U19": {
+      "youth": {
+        "competition": "UEFA Youth League",
+        "season": "2026/27",
+        "source": "UEFA",
+        "sourceUrl": "https://www.uefa.com/uefayouthleague/clubs/2605448--real-madrid/squad/",
+        "lastUpdated": "2026-12-23",
+        "scope": "Fase liga · consulta 23 dic 2026",
+        "sourceName": "José Luís Espinosa",
+        "matchesPlayed": 4
+      }
+    },
+    "Rubén López Domínguez|26/03/2008|Real Madrid U19": {
+      "youth": {
+        "competition": "UEFA Youth League",
+        "season": "2026/27",
+        "source": "UEFA",
+        "sourceUrl": "https://www.uefa.com/uefayouthleague/clubs/2605448--real-madrid/squad/",
+        "lastUpdated": "2026-12-23",
+        "scope": "Fase liga · consulta 23 dic 2026",
+        "sourceName": "Ruben Lopez",
+        "matchesPlayed": 1
+      }
+    },
+    "Álvaro Rivera|23/06/2008|Real Madrid U19": {
+      "youth": {
+        "competition": "UEFA Youth League",
+        "season": "2026/27",
+        "source": "UEFA",
+        "sourceUrl": "https://www.uefa.com/uefayouthleague/clubs/2605448--real-madrid/squad/",
+        "lastUpdated": "2026-12-23",
+        "scope": "Fase liga · consulta 23 dic 2026",
+        "sourceName": "Álvaro Rivera",
+        "matchesPlayed": 5,
+        "goals": 1
+      }
+    },
+    "Fran Santamaría|10/04/2008|Real Madrid U19": {
+      "youth": {
+        "competition": "UEFA Youth League",
+        "season": "2026/27",
+        "source": "UEFA",
+        "sourceUrl": "https://www.uefa.com/uefayouthleague/clubs/2605448--real-madrid/squad/",
+        "lastUpdated": "2026-12-23",
+        "scope": "Fase liga · consulta 23 dic 2026",
+        "sourceName": "Fran Santamaria",
+        "matchesPlayed": 5,
+        "goals": 1
+      }
+    },
+    "Sergio Castellón|08/09/2008|Real Madrid U19": {
+      "youth": {
+        "competition": "UEFA Youth League",
+        "season": "2026/27",
+        "source": "UEFA",
+        "sourceUrl": "https://www.uefa.com/uefayouthleague/clubs/2605448--real-madrid/squad/",
+        "lastUpdated": "2026-12-23",
+        "scope": "Fase liga · consulta 23 dic 2026",
+        "sourceName": "Sergio Castellón",
+        "matchesPlayed": 5,
+        "goals": 1
+      }
+    },
+    "Bailey Hall-MacDonald|01/09/2007|Liverpool U19": {
+      "youth": {
+        "competition": "UEFA Youth League",
+        "season": "2026/27",
+        "source": "UEFA",
+        "sourceUrl": "https://www.uefa.com/uefayouthleague/clubs/2606417/squad/",
+        "lastUpdated": "2026-12-23",
+        "scope": "Fase liga · consulta 23 dic 2026",
+        "sourceName": "Bailey Hall",
+        "matchesPlayed": 6,
+        "goalsConceded": 14
+      }
+    },
+    "Oliver O'Connor|15/07/2008|Liverpool U19": {
+      "youth": {
+        "competition": "UEFA Youth League",
+        "season": "2026/27",
+        "source": "UEFA",
+        "sourceUrl": "https://www.uefa.com/uefayouthleague/clubs/2606417/squad/",
+        "lastUpdated": "2026-12-23",
+        "scope": "Fase liga · consulta 23 dic 2026",
+        "sourceName": "Oliver O'Connor",
+        "matchesPlayed": 6
+      }
+    },
+    "Alvin Ayman|12/09/2007|Liverpool U19": {
+      "youth": {
+        "competition": "UEFA Youth League",
+        "season": "2026/27",
+        "source": "UEFA",
+        "sourceUrl": "https://www.uefa.com/uefayouthleague/clubs/2606417/squad/",
+        "lastUpdated": "2026-12-23",
+        "scope": "Fase liga · consulta 23 dic 2026",
+        "sourceName": "Alvin Ayman",
+        "matchesPlayed": 5
+      }
+    },
+    "Luca Eden||Liverpool U19": {
+      "youth": {
+        "competition": "UEFA Youth League",
+        "season": "2026/27",
+        "source": "UEFA",
+        "sourceUrl": "https://www.uefa.com/uefayouthleague/clubs/2606417/squad/",
+        "lastUpdated": "2026-12-23",
+        "scope": "Fase liga · consulta 23 dic 2026",
+        "sourceName": "Luca Eden",
+        "matchesPlayed": 6,
+        "goals": 1
+      }
+    },
+    "Will Wright|03/04/2008|Liverpool U19": {
+      "youth": {
+        "competition": "UEFA Youth League",
+        "season": "2026/27",
+        "source": "UEFA",
+        "sourceUrl": "https://es.uefa.com/uefayouthleague/clubs/players/250211053--will-wright/",
+        "lastUpdated": "2026-12-23",
+        "scope": "Fase liga · consulta 23 dic 2026",
+        "sourceName": "Will Wright",
+        "matchesPlayed": 6,
+        "goals": 10,
+        "minutesPlayed": 540,
+        "assists": 2,
+        "totalAttempts": 31,
+        "yellowCards": 2,
+        "redCards": 0
+      }
+    },
+    "Finn Inglethorpe|01/10/2008|Liverpool U19": {
+      "youth": {
+        "competition": "UEFA Youth League",
+        "season": "2026/27",
+        "source": "UEFA",
+        "sourceUrl": "https://www.uefa.com/uefayouthleague/clubs/2606417/squad/",
+        "lastUpdated": "2026-12-23",
+        "scope": "Fase liga · consulta 23 dic 2026",
+        "sourceName": "Finn Inglethorpe",
+        "matchesPlayed": 5,
+        "goals": 1
+      }
+    },
+    "Josh Sonni-Lambie|16/11/2007|Liverpool U19": {
+      "youth": {
+        "competition": "UEFA Youth League",
+        "season": "2026/27",
+        "source": "UEFA",
+        "sourceUrl": "https://www.uefa.com/uefayouthleague/clubs/2606417/squad/",
+        "lastUpdated": "2026-12-23",
+        "scope": "Fase liga · consulta 23 dic 2026",
+        "sourceName": "Josh Sonni-Lambie",
+        "matchesPlayed": 5,
+        "goals": 3
+      }
+    },
+    "Roman Martin Vergun|30/01/2008|Villarreal U19": {
+      "youth": {
+        "competition": "UEFA Youth League",
+        "season": "2026/27",
+        "source": "UEFA",
+        "sourceUrl": "https://www.uefa.com/uefayouthleague/clubs/2607408--villarreal/squad/",
+        "lastUpdated": "2026-12-23",
+        "scope": "Fase liga · consulta 23 dic 2026",
+        "sourceName": "Román Martín",
+        "matchesPlayed": 4
+      }
+    },
+    "Guillermo Anadón|08/01/2008|Villarreal U19": {
+      "youth": {
+        "competition": "UEFA Youth League",
+        "season": "2026/27",
+        "source": "UEFA",
+        "sourceUrl": "https://www.uefa.com/uefayouthleague/clubs/2607408--villarreal/squad/",
+        "lastUpdated": "2026-12-23",
+        "scope": "Fase liga · consulta 23 dic 2026",
+        "sourceName": "Guillermo Anadon",
+        "matchesPlayed": 5
+      }
+    },
+    "Iker Abad Barano||Villarreal U19": {
+      "youth": {
+        "competition": "UEFA Youth League",
+        "season": "2026/27",
+        "source": "UEFA",
+        "sourceUrl": "https://www.uefa.com/uefayouthleague/clubs/2607408--villarreal/squad/",
+        "lastUpdated": "2026-12-23",
+        "scope": "Fase liga · consulta 23 dic 2026",
+        "sourceName": "Iker Abad",
+        "matchesPlayed": 1
+      }
+    },
+    "Moussa Traore Camara|04/04/2008|Villarreal U19": {
+      "youth": {
+        "competition": "UEFA Youth League",
+        "season": "2026/27",
+        "source": "UEFA",
+        "sourceUrl": "https://www.uefa.com/uefayouthleague/clubs/2607408--villarreal/squad/",
+        "lastUpdated": "2026-12-23",
+        "scope": "Fase liga · consulta 23 dic 2026",
+        "sourceName": "Moussa Traore",
+        "matchesPlayed": 6,
+        "goals": 2
+      }
+    },
+    "Adrián Vivó Guillamón|23/06/2009|Villarreal U19": {
+      "youth": {
+        "competition": "UEFA Youth League",
+        "season": "2026/27",
+        "source": "UEFA",
+        "sourceUrl": "https://www.uefa.com/uefayouthleague/clubs/2607408--villarreal/squad/",
+        "lastUpdated": "2026-12-23",
+        "scope": "Fase liga · consulta 23 dic 2026",
+        "sourceName": "Adrián Guillamón",
+        "matchesPlayed": 6
+      }
+    },
+    "Sergio Barrera Martín|17/11/2007|Villarreal U19": {
+      "youth": {
+        "competition": "UEFA Youth League",
+        "season": "2026/27",
+        "source": "UEFA",
+        "sourceUrl": "https://www.uefa.com/uefayouthleague/clubs/2607408--villarreal/squad/",
+        "lastUpdated": "2026-12-23",
+        "scope": "Fase liga · consulta 23 dic 2026",
+        "sourceName": "Sergio Barrera",
+        "matchesPlayed": 4,
+        "goals": 2
+      }
+    },
+    "Saúl Rodríguez Parejo|27/06/2008|Villarreal U19": {
+      "youth": {
+        "competition": "UEFA Youth League",
+        "season": "2026/27",
+        "source": "UEFA",
+        "sourceUrl": "https://www.uefa.com/uefayouthleague/clubs/2607408--villarreal/squad/",
+        "lastUpdated": "2026-12-23",
+        "scope": "Fase liga · consulta 23 dic 2026",
+        "sourceName": "Saul Rodriguez",
+        "matchesPlayed": 6,
+        "goals": 3
+      }
+    },
+    "Jairo Trujillo Molina|01/03/2010|Villarreal U19": {
+      "youth": {
+        "competition": "UEFA Youth League",
+        "season": "2026/27",
+        "source": "UEFA",
+        "sourceUrl": "https://www.uefa.com/uefayouthleague/clubs/2607408--villarreal/squad/",
+        "lastUpdated": "2026-12-23",
+        "scope": "Fase liga · consulta 23 dic 2026",
+        "sourceName": "Jairo Trujillo",
+        "matchesPlayed": 1
+      }
+    },
+    "Raúl García|13/06/2008|Villarreal U19": {
+      "youth": {
+        "competition": "UEFA Youth League",
+        "season": "2026/27",
+        "source": "UEFA",
+        "sourceUrl": "https://www.uefa.com/uefayouthleague/clubs/2607408--villarreal/squad/",
+        "lastUpdated": "2026-12-23",
+        "scope": "Fase liga · consulta 23 dic 2026",
+        "sourceName": "Raúl García",
+        "matchesPlayed": 6,
+        "goals": 7
+      }
+    },
+    "Daniel Rubio|12/11/2007|Atlético de Madrid U19": {
+      "youth": {
+        "competition": "UEFA Youth League",
+        "season": "2026/27",
+        "source": "UEFA",
+        "sourceUrl": "https://www.uefa.com/uefayouthleague/clubs/2605449--atleti/squad/",
+        "lastUpdated": "2026-12-23",
+        "scope": "Fase liga · consulta 23 dic 2026",
+        "sourceName": "Daniel Rubio",
+        "matchesPlayed": 3,
+        "goalsConceded": 3
+      }
+    },
+    "Adrián Martínez|25/01/2008|Atlético de Madrid U19": {
+      "youth": {
+        "competition": "UEFA Youth League",
+        "season": "2026/27",
+        "source": "UEFA",
+        "sourceUrl": "https://www.uefa.com/uefayouthleague/clubs/2605449--atleti/squad/",
+        "lastUpdated": "2026-12-23",
+        "scope": "Fase liga · consulta 23 dic 2026",
+        "sourceName": "Adrián Martínez",
+        "matchesPlayed": 4
+      }
+    },
+    "Carlos Núñez García|12/02/2009|Atlético de Madrid U19": {
+      "youth": {
+        "competition": "UEFA Youth League",
+        "season": "2026/27",
+        "source": "UEFA",
+        "sourceUrl": "https://www.uefa.com/uefayouthleague/clubs/2605449--atleti/squad/",
+        "lastUpdated": "2026-12-23",
+        "scope": "Fase liga · consulta 23 dic 2026",
+        "sourceName": "Carlos Nuñez García",
+        "matchesPlayed": 5,
+        "goals": 1
+      }
+    },
+    "Javi Tena|01/01/2008|Atlético de Madrid U19": {
+      "youth": {
+        "competition": "UEFA Youth League",
+        "season": "2026/27",
+        "source": "UEFA",
+        "sourceUrl": "https://www.uefa.com/uefayouthleague/clubs/2605449--atleti/squad/",
+        "lastUpdated": "2026-12-23",
+        "scope": "Fase liga · consulta 23 dic 2026",
+        "sourceName": "Javi Tena",
+        "matchesPlayed": 6
+      }
+    },
+    "David Fernandez|06/08/2007|Atlético de Madrid U19": {
+      "youth": {
+        "competition": "UEFA Youth League",
+        "season": "2026/27",
+        "source": "UEFA",
+        "sourceUrl": "https://www.uefa.com/uefayouthleague/clubs/2605449--atleti/squad/",
+        "lastUpdated": "2026-12-23",
+        "scope": "Fase liga · consulta 23 dic 2026",
+        "sourceName": "David Fernandez",
+        "matchesPlayed": 5
+      }
+    },
+    "Gabriel Obama Mangue|03/01/2008|Atlético de Madrid U19": {
+      "youth": {
+        "competition": "UEFA Youth League",
+        "season": "2026/27",
+        "source": "UEFA",
+        "sourceUrl": "https://www.uefa.com/uefayouthleague/clubs/2605449--atleti/squad/",
+        "lastUpdated": "2026-12-23",
+        "scope": "Fase liga · consulta 23 dic 2026",
+        "sourceName": "Gabriel Obama",
+        "matchesPlayed": 5,
+        "goals": 4
+      }
+    },
+    "Abdou Kemo Badji|05/03/2009|Atlético de Madrid U19": {
+      "youth": {
+        "competition": "UEFA Youth League",
+        "season": "2026/27",
+        "source": "UEFA",
+        "sourceUrl": "https://www.uefa.com/uefayouthleague/clubs/2605449--atleti/squad/",
+        "lastUpdated": "2026-12-23",
+        "scope": "Fase liga · consulta 23 dic 2026",
+        "sourceName": "Abdou Kemo Badji",
+        "matchesPlayed": 6
+      }
+    },
+    "Joel Sánchez|09/06/2008|Atlético de Madrid U19": {
+      "youth": {
+        "competition": "UEFA Youth League",
+        "season": "2026/27",
+        "source": "UEFA",
+        "sourceUrl": "https://www.uefa.com/uefayouthleague/clubs/2605449--atleti/squad/",
+        "lastUpdated": "2026-12-23",
+        "scope": "Fase liga · consulta 23 dic 2026",
+        "sourceName": "Joel Sanchez",
+        "matchesPlayed": 6,
+        "goals": 4
+      }
+    },
+    "Gonzalo Gross|08/10/2007|Atlético de Madrid U19": {
+      "youth": {
+        "competition": "UEFA Youth League",
+        "season": "2026/27",
+        "source": "UEFA",
+        "sourceUrl": "https://www.uefa.com/uefayouthleague/clubs/2605449--atleti/squad/",
+        "lastUpdated": "2026-12-23",
+        "scope": "Fase liga · consulta 23 dic 2026",
+        "sourceName": "Gonzalo Gross",
+        "matchesPlayed": 6,
+        "goals": 6
+      }
+    },
+    "Stijn Kuijsten|11/07/2007|PSV Eindhoven U19": {
+      "youth": {
+        "competition": "UEFA Youth League",
+        "season": "2026/27",
+        "source": "UEFA",
+        "sourceUrl": "https://www.uefa.com/uefayouthleague/clubs/2605545--psv/squad/",
+        "lastUpdated": "2026-12-23",
+        "scope": "Fase liga · consulta 23 dic 2026",
+        "sourceName": "Stijn Kuijsten",
+        "matchesPlayed": 6,
+        "goalsConceded": 13
+      }
+    },
+    "Loek Schakenraad||PSV Eindhoven U19": {
+      "youth": {
+        "competition": "UEFA Youth League",
+        "season": "2026/27",
+        "source": "UEFA",
+        "sourceUrl": "https://www.uefa.com/uefayouthleague/clubs/2605545--psv/squad/",
+        "lastUpdated": "2026-12-23",
+        "scope": "Fase liga · consulta 23 dic 2026",
+        "sourceName": "Loek Schakenraad",
+        "matchesPlayed": 2
+      }
+    },
+    "Jonas Colaes|26/05/2009|PSV Eindhoven U19": {
+      "youth": {
+        "competition": "UEFA Youth League",
+        "season": "2026/27",
+        "source": "UEFA",
+        "sourceUrl": "https://www.uefa.com/uefayouthleague/clubs/2605545--psv/squad/",
+        "lastUpdated": "2026-12-23",
+        "scope": "Fase liga · consulta 23 dic 2026",
+        "sourceName": "Jonas Colaes",
+        "matchesPlayed": 6
+      }
+    },
+    "Liam van Nistelrooy|22/03/2008|PSV Eindhoven U19": {
+      "youth": {
+        "competition": "UEFA Youth League",
+        "season": "2026/27",
+        "source": "UEFA",
+        "sourceUrl": "https://www.uefa.com/uefayouthleague/clubs/2605545--psv/squad/",
+        "lastUpdated": "2026-12-23",
+        "scope": "Fase liga · consulta 23 dic 2026",
+        "sourceName": "Liam van Nistelrooy",
+        "matchesPlayed": 5,
+        "goals": 5
+      }
+    },
+    "Gerard Sala|25/01/2008|Barcelona U19": {
+      "youth": {
+        "competition": "UEFA Youth League",
+        "season": "2026/27",
+        "source": "UEFA",
+        "sourceUrl": "https://www.uefa.com/uefayouthleague/clubs/2605447--barcelona/squad/",
+        "lastUpdated": "2026-12-23",
+        "scope": "Fase liga · consulta 23 dic 2026",
+        "sourceName": "Gerard Sala",
+        "matchesPlayed": 1
+      }
+    },
+    "Pau Bergés|20/01/2009|Barcelona U19": {
+      "youth": {
+        "competition": "UEFA Youth League",
+        "season": "2026/27",
+        "source": "UEFA",
+        "sourceUrl": "https://www.uefa.com/uefayouthleague/clubs/2605447--barcelona/squad/",
+        "lastUpdated": "2026-12-23",
+        "scope": "Fase liga · consulta 23 dic 2026",
+        "sourceName": "Pau Berges",
+        "matchesPlayed": 4,
+        "goals": 1
+      }
+    },
+    "Joan Inglés|09/04/2009|Barcelona U19": {
+      "youth": {
+        "competition": "UEFA Youth League",
+        "season": "2026/27",
+        "source": "UEFA",
+        "sourceUrl": "https://www.uefa.com/uefayouthleague/clubs/2605447--barcelona/squad/",
+        "lastUpdated": "2026-12-23",
+        "scope": "Fase liga · consulta 23 dic 2026",
+        "sourceName": "Joan Inglés",
+        "matchesPlayed": 4
+      }
+    },
+    "Nil Vicens Ponsatí|29/07/2008|Barcelona U19": {
+      "youth": {
+        "competition": "UEFA Youth League",
+        "season": "2026/27",
+        "source": "UEFA",
+        "sourceUrl": "https://www.uefa.com/uefayouthleague/clubs/2605447--barcelona/squad/",
+        "lastUpdated": "2026-12-23",
+        "scope": "Fase liga · consulta 23 dic 2026",
+        "sourceName": "Nil Vicens",
+        "matchesPlayed": 5,
+        "goals": 1
+      }
+    },
+    "Gorka Buil|19/03/2010|Barcelona U19": {
+      "youth": {
+        "competition": "UEFA Youth League",
+        "season": "2026/27",
+        "source": "UEFA",
+        "sourceUrl": "https://www.uefa.com/uefayouthleague/clubs/2605447--barcelona/squad/",
+        "lastUpdated": "2026-12-23",
+        "scope": "Fase liga · consulta 23 dic 2026",
+        "sourceName": "Gorka Buil",
+        "matchesPlayed": 3,
+        "goals": 1
+      }
+    },
+    "Ajay Tavares|28/12/2009|Barcelona U19": {
+      "youth": {
+        "competition": "UEFA Youth League",
+        "season": "2026/27",
+        "source": "UEFA",
+        "sourceUrl": "https://www.uefa.com/uefayouthleague/clubs/2605447--barcelona/squad/",
+        "lastUpdated": "2026-12-23",
+        "scope": "Fase liga · consulta 23 dic 2026",
+        "sourceName": "Ajay Tavares",
+        "matchesPlayed": 3,
+        "goals": 1
+      }
+    },
+    "Adrián Guerrero|13/05/2008|Barcelona U19": {
+      "youth": {
+        "competition": "UEFA Youth League",
+        "season": "2026/27",
+        "source": "UEFA",
+        "sourceUrl": "https://www.uefa.com/uefayouthleague/clubs/2605447--barcelona/squad/",
+        "lastUpdated": "2026-12-23",
+        "scope": "Fase liga · consulta 23 dic 2026",
+        "sourceName": "Adrian Guerrero",
+        "matchesPlayed": 4
+      }
+    },
+    "Joni Hernández|22/05/2008|Barcelona U19": {
+      "youth": {
+        "competition": "UEFA Youth League",
+        "season": "2026/27",
+        "source": "UEFA",
+        "sourceUrl": "https://www.uefa.com/uefayouthleague/clubs/2605447--barcelona/squad/",
+        "lastUpdated": "2026-12-23",
+        "scope": "Fase liga · consulta 23 dic 2026",
+        "sourceName": "Joni Hernández",
+        "matchesPlayed": 6,
+        "goals": 1
+      }
+    },
+    "Óscar Gistau|08/03/2008|Barcelona U19": {
+      "youth": {
+        "competition": "UEFA Youth League",
+        "season": "2026/27",
+        "source": "UEFA",
+        "sourceUrl": "https://www.uefa.com/uefayouthleague/clubs/2605447--barcelona/squad/",
+        "lastUpdated": "2026-12-23",
+        "scope": "Fase liga · consulta 23 dic 2026",
+        "sourceName": "Oscar Gistau",
+        "matchesPlayed": 6,
+        "goals": 2
+      }
+    },
+    "Nuhu Fofana|28/07/2008|Barcelona U19": {
+      "youth": {
+        "competition": "UEFA Youth League",
+        "season": "2026/27",
+        "source": "UEFA",
+        "sourceUrl": "https://www.uefa.com/uefayouthleague/clubs/2605447--barcelona/squad/",
+        "lastUpdated": "2026-12-23",
+        "scope": "Fase liga · consulta 23 dic 2026",
+        "sourceName": "Nuhu Fofana",
+        "matchesPlayed": 5,
+        "goals": 1
+      }
+    },
+    "Jack Porter|15/07/2008|Arsenal U19": {
+      "youth": {
+        "competition": "UEFA Youth League",
+        "season": "2026/27",
+        "source": "UEFA",
+        "sourceUrl": "https://www.uefa.com/uefayouthleague/clubs/2605532--arsenal/squad/",
+        "lastUpdated": "2026-12-23",
+        "scope": "Fase liga · consulta 23 dic 2026",
+        "sourceName": "Jack Porter",
+        "matchesPlayed": 5,
+        "goalsConceded": 10
+      }
+    },
+    "Elijah Upson|26/03/2008|Arsenal U19": {
+      "youth": {
+        "competition": "UEFA Youth League",
+        "season": "2026/27",
+        "source": "UEFA",
+        "sourceUrl": "https://www.uefa.com/uefayouthleague/clubs/2605532--arsenal/squad/",
+        "lastUpdated": "2026-12-23",
+        "scope": "Fase liga · consulta 23 dic 2026",
+        "sourceName": "Elijah Upson",
+        "matchesPlayed": 6,
+        "goals": 2
+      }
+    },
+    "Abraham Owusu-Gyasi|10/01/2009|Arsenal U19": {
+      "youth": {
+        "competition": "UEFA Youth League",
+        "season": "2026/27",
+        "source": "UEFA",
+        "sourceUrl": "https://www.uefa.com/uefayouthleague/clubs/2605532--arsenal/squad/",
+        "lastUpdated": "2026-12-23",
+        "scope": "Fase liga · consulta 23 dic 2026",
+        "sourceName": "Abraham Owusu-Gyasi",
+        "matchesPlayed": 1
+      }
+    },
+    "Elyon Mbala|04/08/2010|Arsenal U19": {
+      "youth": {
+        "competition": "UEFA Youth League",
+        "season": "2026/27",
+        "source": "UEFA",
+        "sourceUrl": "https://www.uefa.com/uefayouthleague/clubs/2605532--arsenal/squad/",
+        "lastUpdated": "2026-12-23",
+        "scope": "Fase liga · consulta 23 dic 2026",
+        "sourceName": "Elyon Mbala",
+        "matchesPlayed": 3
+      }
+    },
+    "Ife Ibrahim|20/01/2008|Arsenal U19": {
+      "youth": {
+        "competition": "UEFA Youth League",
+        "season": "2026/27",
+        "source": "UEFA",
+        "sourceUrl": "https://www.uefa.com/uefayouthleague/clubs/2605532--arsenal/squad/",
+        "lastUpdated": "2026-12-23",
+        "scope": "Fase liga · consulta 23 dic 2026",
+        "sourceName": "Ife Ibrahim",
+        "matchesPlayed": 6
+      }
+    },
+    "Mylo Bernard|23/02/2010|Arsenal U19": {
+      "youth": {
+        "competition": "UEFA Youth League",
+        "season": "2026/27",
+        "source": "UEFA",
+        "sourceUrl": "https://www.uefa.com/uefayouthleague/clubs/2605532--arsenal/squad/",
+        "lastUpdated": "2026-12-23",
+        "scope": "Fase liga · consulta 23 dic 2026",
+        "sourceName": "Mylo Bernard",
+        "matchesPlayed": 5
+      }
+    },
+    "Jaden Maghoma||Arsenal U19": {
+      "youth": {
+        "competition": "UEFA Youth League",
+        "season": "2026/27",
+        "source": "UEFA",
+        "sourceUrl": "https://www.uefa.com/uefayouthleague/clubs/2605532--arsenal/squad/",
+        "lastUpdated": "2026-12-23",
+        "scope": "Fase liga · consulta 23 dic 2026",
+        "sourceName": "Jaden Maghoma",
+        "matchesPlayed": 3
+      }
+    },
+    "Max-Edgar Chabot|01/04/2008|Manchester City U19": {
+      "youth": {
+        "competition": "UEFA Youth League",
+        "season": "2026/27",
+        "source": "UEFA",
+        "sourceUrl": "https://www.uefa.com/uefayouthleague/clubs/2605445--man-city/squad/",
+        "lastUpdated": "2026-12-23",
+        "scope": "Fase liga · consulta 23 dic 2026",
+        "sourceName": "Max-Edgar Chabot",
+        "matchesPlayed": 6,
+        "goalsConceded": 9
+      }
+    },
+    "Kian Noble|26/02/2007|Manchester City U19": {
+      "youth": {
+        "competition": "UEFA Youth League",
+        "season": "2026/27",
+        "source": "UEFA",
+        "sourceUrl": "https://www.uefa.com/uefayouthleague/clubs/2605445--man-city/squad/",
+        "lastUpdated": "2026-12-23",
+        "scope": "Fase liga · consulta 23 dic 2026",
+        "sourceName": "Kian Noble",
+        "matchesPlayed": 5
+      }
+    },
+    "Oliver Houlihan||Manchester City U19": {
+      "youth": {
+        "competition": "UEFA Youth League",
+        "season": "2026/27",
+        "source": "UEFA",
+        "sourceUrl": "https://www.uefa.com/uefayouthleague/clubs/2605445--man-city/squad/",
+        "lastUpdated": "2026-12-23",
+        "scope": "Fase liga · consulta 23 dic 2026",
+        "sourceName": "Oliver Houlihan",
+        "matchesPlayed": 2
+      }
+    },
+    "Leke Drake|01/06/2007|Manchester City U19": {
+      "youth": {
+        "competition": "UEFA Youth League",
+        "season": "2026/27",
+        "source": "UEFA",
+        "sourceUrl": "https://www.uefa.com/uefayouthleague/clubs/2605445--man-city/squad/",
+        "lastUpdated": "2026-12-23",
+        "scope": "Fase liga · consulta 23 dic 2026",
+        "sourceName": "Leke Drake",
+        "matchesPlayed": 5
+      }
+    },
+    "Kaden Braithwaite|08/02/2008|Manchester City U19": {
+      "youth": {
+        "competition": "UEFA Youth League",
+        "season": "2026/27",
+        "source": "UEFA",
+        "sourceUrl": "https://www.uefa.com/uefayouthleague/clubs/2605445--man-city/squad/",
+        "lastUpdated": "2026-12-23",
+        "scope": "Fase liga · consulta 23 dic 2026",
+        "sourceName": "Kaden Braithwaite",
+        "matchesPlayed": 5
+      }
+    },
+    "Dexter Oliver|02/12/2008|Manchester City U19": {
+      "youth": {
+        "competition": "UEFA Youth League",
+        "season": "2026/27",
+        "source": "UEFA",
+        "sourceUrl": "https://www.uefa.com/uefayouthleague/clubs/2605445--man-city/squad/",
+        "lastUpdated": "2026-12-23",
+        "scope": "Fase liga · consulta 23 dic 2026",
+        "sourceName": "Dexter Oliver",
+        "matchesPlayed": 6,
+        "goals": 4
+      }
+    },
+    "Xavier Parker|09/05/2010|Manchester City U19": {
+      "youth": {
+        "competition": "UEFA Youth League",
+        "season": "2026/27",
+        "source": "UEFA",
+        "sourceUrl": "https://www.uefa.com/uefayouthleague/clubs/2605445--man-city/squad/",
+        "lastUpdated": "2026-12-23",
+        "scope": "Fase liga · consulta 23 dic 2026",
+        "sourceName": "Xavier Parker",
+        "matchesPlayed": 6,
+        "goals": 3
+      }
+    },
+    "Finlay Gorman|20/09/2008|Manchester City U19": {
+      "youth": {
+        "competition": "UEFA Youth League",
+        "season": "2026/27",
+        "source": "UEFA",
+        "sourceUrl": "https://www.uefa.com/uefayouthleague/clubs/2605445--man-city/squad/",
+        "lastUpdated": "2026-12-23",
+        "scope": "Fase liga · consulta 23 dic 2026",
+        "sourceName": "Finlay Gorman",
+        "matchesPlayed": 5
+      }
+    },
+    "Kylan Midwood|07/03/2008|Manchester City U19": {
+      "youth": {
+        "competition": "UEFA Youth League",
+        "season": "2026/27",
+        "source": "UEFA",
+        "sourceUrl": "https://www.uefa.com/uefayouthleague/clubs/2605445--man-city/squad/",
+        "lastUpdated": "2026-12-23",
+        "scope": "Fase liga · consulta 23 dic 2026",
+        "sourceName": "Kylan Midwood",
+        "matchesPlayed": 5
+      }
+    },
+    "Harrison Miles|03/07/2008|Manchester City U19": {
+      "youth": {
+        "competition": "UEFA Youth League",
+        "season": "2026/27",
+        "source": "UEFA",
+        "sourceUrl": "https://www.uefa.com/uefayouthleague/clubs/2605445--man-city/squad/",
+        "lastUpdated": "2026-12-23",
+        "scope": "Fase liga · consulta 23 dic 2026",
+        "sourceName": "Harrison Miles",
+        "matchesPlayed": 6
+      }
+    },
+    "Brooklyn Nfonkeu|18/09/2008|Manchester City U19": {
+      "youth": {
+        "competition": "UEFA Youth League",
+        "season": "2026/27",
+        "source": "UEFA",
+        "sourceUrl": "https://www.uefa.com/uefayouthleague/clubs/2605445--man-city/squad/",
+        "lastUpdated": "2026-12-23",
+        "scope": "Fase liga · consulta 23 dic 2026",
+        "sourceName": "Brooklyn Nfonkeu",
+        "matchesPlayed": 5
+      }
+    },
+    "Timeo Whisker|23/01/2009|Manchester City U19": {
+      "youth": {
+        "competition": "UEFA Youth League",
+        "season": "2026/27",
+        "source": "UEFA",
+        "sourceUrl": "https://www.uefa.com/uefayouthleague/clubs/2605445--man-city/squad/",
+        "lastUpdated": "2026-12-23",
+        "scope": "Fase liga · consulta 23 dic 2026",
+        "sourceName": "Timeo Whisker",
+        "matchesPlayed": 1
+      }
+    },
+    "Teddie Lamb|02/07/2009|Manchester City U19": {
+      "youth": {
+        "competition": "UEFA Youth League",
+        "season": "2026/27",
+        "source": "UEFA",
+        "sourceUrl": "https://www.uefa.com/uefayouthleague/clubs/2605445--man-city/squad/",
+        "lastUpdated": "2026-12-23",
+        "scope": "Fase liga · consulta 23 dic 2026",
+        "sourceName": "Teddie Lamb",
+        "matchesPlayed": 6,
+        "goals": 4
+      }
+    },
+    "Ryan McAidoo|24/06/2008|Manchester City U19": {
+      "youth": {
+        "competition": "UEFA Youth League",
+        "season": "2026/27",
+        "source": "UEFA",
+        "sourceUrl": "https://www.uefa.com/uefayouthleague/clubs/2605445--man-city/squad/",
+        "lastUpdated": "2026-12-23",
+        "scope": "Fase liga · consulta 23 dic 2026",
+        "sourceName": "Ryan McAidoo",
+        "matchesPlayed": 3
+      }
+    },
+    "Cassiano Kiala|11/01/2009|Bayern München U19": {
+      "youth": {
+        "competition": "UEFA Youth League",
+        "season": "2026/27",
+        "source": "UEFA",
+        "sourceUrl": "https://www.uefa.com/uefayouthleague/clubs/2605443--bayern-munchen/squad/",
+        "lastUpdated": "2026-12-23",
+        "scope": "Fase liga · consulta 23 dic 2026",
+        "sourceName": "Cassiano Kiala",
+        "matchesPlayed": 5
+      }
+    },
+    "Adam El-Chaar|14/04/2009|Bayern München U19": {
+      "youth": {
+        "competition": "UEFA Youth League",
+        "season": "2026/27",
+        "source": "UEFA",
+        "sourceUrl": "https://www.uefa.com/uefayouthleague/clubs/2605443--bayern-munchen/squad/",
+        "lastUpdated": "2026-12-23",
+        "scope": "Fase liga · consulta 23 dic 2026",
+        "sourceName": "Adam El Chaar",
+        "matchesPlayed": 4
+      }
+    },
+    "Rayan Moumouni|28/06/2008|Bayern München U19": {
+      "youth": {
+        "competition": "UEFA Youth League",
+        "season": "2026/27",
+        "source": "UEFA",
+        "sourceUrl": "https://www.uefa.com/uefayouthleague/clubs/2605443--bayern-munchen/squad/",
+        "lastUpdated": "2026-12-23",
+        "scope": "Fase liga · consulta 23 dic 2026",
+        "sourceName": "Rayan Moumouni",
+        "matchesPlayed": 5
+      }
+    },
+    "Erblin Osmani|19/05/2008|Bayern München U19": {
+      "youth": {
+        "competition": "UEFA Youth League",
+        "season": "2026/27",
+        "source": "UEFA",
+        "sourceUrl": "https://www.uefa.com/uefayouthleague/clubs/2605443--bayern-munchen/squad/",
+        "lastUpdated": "2026-12-23",
+        "scope": "Fase liga · consulta 23 dic 2026",
+        "sourceName": "Erblin Osmani",
+        "matchesPlayed": 5,
+        "goals": 1
+      }
+    },
+    "Matteo Maric|24/02/2010|Bayern München U19": {
+      "youth": {
+        "competition": "UEFA Youth League",
+        "season": "2026/27",
+        "source": "UEFA",
+        "sourceUrl": "https://www.uefa.com/uefayouthleague/clubs/2605443--bayern-munchen/squad/",
+        "lastUpdated": "2026-12-23",
+        "scope": "Fase liga · consulta 23 dic 2026",
+        "sourceName": "Matteo Maric",
+        "matchesPlayed": 4
+      }
+    },
+    "Bastian Assomo|03/01/2010|Bayern München U19": {
+      "youth": {
+        "competition": "UEFA Youth League",
+        "season": "2026/27",
+        "source": "UEFA",
+        "sourceUrl": "https://www.uefa.com/uefayouthleague/clubs/2605443--bayern-munchen/squad/",
+        "lastUpdated": "2026-12-23",
+        "scope": "Fase liga · consulta 23 dic 2026",
+        "sourceName": "Bastian Assomo",
+        "matchesPlayed": 6,
+        "goals": 2
+      }
+    },
+    "Wisdom Mark Imade|15/03/2009|Bayern München U19": {
+      "youth": {
+        "competition": "UEFA Youth League",
+        "season": "2026/27",
+        "source": "UEFA",
+        "sourceUrl": "https://www.uefa.com/uefayouthleague/clubs/2605443--bayern-munchen/squad/",
+        "lastUpdated": "2026-12-23",
+        "scope": "Fase liga · consulta 23 dic 2026",
+        "sourceName": "Wisdom Imade",
+        "matchesPlayed": 3
+      }
+    },
+    "Sega Fall MBODJI|2009-11-27|AS Génération Foot": {
+      "fifa": {
+        "competition": "FIFA Mundial Sub-17 2026",
+        "source": "FIFA",
+        "sourceUrl": "https://www.fifa.com/es/tournaments/mens/u17worldcup/qatar-2026/statistics/player-statistics",
+        "updatedAt": "2026-12-23",
+        "coverage": "Tabla final publicada · selección parcial de jugadores",
+        "sourceName": "Sega Mbodji",
+        "goals": 8,
+        "assists": 0,
+        "minutesPlayed": 639
+      }
+    },
+    "Guillermo TRUJILLANO ORTEGA|2009-04-18|Atlético De Madrid": {
+      "fifa": {
+        "competition": "FIFA Mundial Sub-17 2026",
+        "source": "FIFA",
+        "sourceUrl": "https://www.fifa.com/es/tournaments/mens/u17worldcup/qatar-2026/statistics/player-statistics",
+        "updatedAt": "2026-12-23",
+        "coverage": "Tabla final publicada · selección parcial de jugadores",
+        "sourceName": "Guillermo Trujillano",
+        "goals": 7,
+        "assists": 1,
+        "minutesPlayed": 314
+      }
+    },
+    "Rafael CRUZ SUAREZ|2009-10-24|UD Las Palmas": {
+      "fifa": {
+        "competition": "FIFA Mundial Sub-17 2026",
+        "source": "FIFA",
+        "sourceUrl": "https://www.fifa.com/es/tournaments/mens/u17worldcup/qatar-2026/statistics/player-statistics",
+        "updatedAt": "2026-12-23",
+        "coverage": "Tabla final publicada · selección parcial de jugadores",
+        "sourceName": "Rafa Cruz",
+        "goals": 6,
+        "assists": 3,
+        "minutesPlayed": 395
+      }
+    },
+    "Ebrima TUNKARA YATABERREH|2010-03-10|FC Barcelona": {
+      "fifa": {
+        "competition": "FIFA Mundial Sub-17 2026",
+        "source": "FIFA",
+        "sourceUrl": "https://www.fifa.com/es/tournaments/mens/u17worldcup/qatar-2026/statistics/player-statistics",
+        "updatedAt": "2026-12-23",
+        "coverage": "Tabla final publicada · selección parcial de jugadores",
+        "sourceName": "Ebrima Tunkara",
+        "goals": 6,
+        "assists": 1,
+        "minutesPlayed": 561
+      }
+    },
+    "Ebrima Tunkara|10/03/2010|Barcelona U19": {
+      "fifa": {
+        "competition": "FIFA Mundial Sub-17 2026",
+        "source": "FIFA",
+        "sourceUrl": "https://www.fifa.com/es/tournaments/mens/u17worldcup/qatar-2026/statistics/player-statistics",
+        "updatedAt": "2026-12-23",
+        "coverage": "Tabla final publicada · selección parcial de jugadores",
+        "sourceName": "Ebrima Tunkara",
+        "goals": 6,
+        "assists": 1,
+        "minutesPlayed": 561
+      }
+    },
+    "Jona BENKOTIĆ|2009-03-20|GNK Dinamo Zagreb": {
+      "fifa": {
+        "competition": "FIFA Mundial Sub-17 2026",
+        "source": "FIFA",
+        "sourceUrl": "https://www.fifa.com/es/tournaments/mens/u17worldcup/qatar-2026/statistics/player-statistics",
+        "updatedAt": "2026-12-23",
+        "coverage": "Tabla final publicada · selección parcial de jugadores",
+        "sourceName": "Jona Benkotic",
+        "goals": 5,
+        "assists": 2,
+        "minutesPlayed": 406
+      }
+    },
+    "Federico CROCI|2010-07-01|ACF Fiorentina": {
+      "fifa": {
+        "competition": "FIFA Mundial Sub-17 2026",
+        "source": "FIFA",
+        "sourceUrl": "https://www.fifa.com/es/tournaments/mens/u17worldcup/qatar-2026/statistics/player-statistics",
+        "updatedAt": "2026-12-23",
+        "coverage": "Tabla final publicada · selección parcial de jugadores",
+        "sourceName": "Federico Croci",
+        "goals": 5,
+        "assists": 2,
+        "minutesPlayed": 512
+      }
+    },
+    "Jiwoo KIM|2009-01-02|Busan IPark FC": {
+      "fifa": {
+        "competition": "FIFA Mundial Sub-17 2026",
+        "source": "FIFA",
+        "sourceUrl": "https://www.fifa.com/es/tournaments/mens/u17worldcup/qatar-2026/statistics/player-statistics",
+        "updatedAt": "2026-12-23",
+        "coverage": "Tabla final publicada · selección parcial de jugadores",
+        "sourceName": "Kim Jiwoo",
+        "goals": 4,
+        "assists": 1,
+        "minutesPlayed": 235
+      }
+    },
+    "Djigui KOITA|2010-11-10|Guidars FC": {
+      "fifa": {
+        "competition": "FIFA Mundial Sub-17 2026",
+        "source": "FIFA",
+        "sourceUrl": "https://www.fifa.com/es/tournaments/mens/u17worldcup/qatar-2026/statistics/player-statistics",
+        "updatedAt": "2026-12-23",
+        "coverage": "Tabla final publicada · selección parcial de jugadores",
+        "sourceName": "Djigui Koita",
+        "goals": 4,
+        "assists": 1,
+        "minutesPlayed": 371
+      }
+    },
+    "Jacopo LANDI|2009-02-26|SS Lazio": {
+      "fifa": {
+        "competition": "FIFA Mundial Sub-17 2026",
+        "source": "FIFA",
+        "sourceUrl": "https://www.fifa.com/es/tournaments/mens/u17worldcup/qatar-2026/statistics/player-statistics",
+        "updatedAt": "2026-12-23",
+        "coverage": "Tabla final publicada · selección parcial de jugadores",
+        "sourceName": "Jacopo Landi",
+        "goals": 4,
+        "assists": 1,
+        "minutesPlayed": 394
+      }
+    },
+    "Kakeru SAITO|2009-02-23|Yokohama FC": {
+      "fifa": {
+        "competition": "FIFA Mundial Sub-17 2026",
+        "source": "FIFA",
+        "sourceUrl": "https://www.fifa.com/es/tournaments/mens/u17worldcup/qatar-2026/statistics/player-statistics",
+        "updatedAt": "2026-12-23",
+        "coverage": "Tabla final publicada · selección parcial de jugadores",
+        "sourceName": "Kakeru Saito",
+        "goals": 4,
+        "assists": 1,
+        "minutesPlayed": 405
+      }
+    },
+    "Maki KITAHARA|2009-07-07|Fujieda MYFC": {
+      "fifa": {
+        "competition": "FIFA Mundial Sub-17 2026",
+        "source": "FIFA",
+        "sourceUrl": "https://www.fifa.com/es/tournaments/mens/u17worldcup/qatar-2026/statistics/player-statistics",
+        "updatedAt": "2026-12-23",
+        "coverage": "Tabla final publicada · selección parcial de jugadores",
+        "sourceName": "Maki Kitahara",
+        "goals": 4,
+        "assists": 1,
+        "minutesPlayed": 509
+      }
+    },
+    "Sukhrob SADIRJANOV|2009-03-31|FC Gazalkent": {
+      "fifa": {
+        "competition": "FIFA Mundial Sub-17 2026",
+        "source": "FIFA",
+        "sourceUrl": "https://www.fifa.com/es/tournaments/mens/u17worldcup/qatar-2026/statistics/player-statistics",
+        "updatedAt": "2026-12-23",
+        "coverage": "Tabla final publicada · selección parcial de jugadores",
+        "sourceName": "Sukhrob Sadirjanov",
+        "goals": 4,
+        "assists": 0,
+        "minutesPlayed": 271
+      }
+    },
+    "Yacine ABED|2010-01-06|Paradou AC": {
+      "fifa": {
+        "competition": "FIFA Mundial Sub-17 2026",
+        "source": "FIFA",
+        "sourceUrl": "https://www.fifa.com/es/tournaments/mens/u17worldcup/qatar-2026/statistics/player-statistics",
+        "updatedAt": "2026-12-23",
+        "coverage": "Tabla final publicada · selección parcial de jugadores",
+        "sourceName": "Yacine Abed",
+        "goals": 4,
+        "assists": 0,
+        "minutesPlayed": 356
+      }
+    },
+    "Zhaolei KUANG|2009-03-13|Qingdao Hainiu FC": {
+      "fifa": {
+        "competition": "FIFA Mundial Sub-17 2026",
+        "source": "FIFA",
+        "sourceUrl": "https://www.fifa.com/es/tournaments/mens/u17worldcup/qatar-2026/statistics/player-statistics",
+        "updatedAt": "2026-12-23",
+        "coverage": "Tabla final publicada · selección parcial de jugadores",
+        "sourceName": "Kuang Zhaolei",
+        "goals": 3,
+        "assists": 2,
+        "minutesPlayed": 273
+      }
+    },
+    "Songyuan ZHAO|2009-04-07|Tsinghua University High School FC": {
+      "fifa": {
+        "competition": "FIFA Mundial Sub-17 2026",
+        "source": "FIFA",
+        "sourceUrl": "https://www.fifa.com/es/tournaments/mens/u17worldcup/qatar-2026/statistics/player-statistics",
+        "updatedAt": "2026-12-23",
+        "coverage": "Tabla final publicada · selección parcial de jugadores",
+        "sourceName": "Zhao Songyuan",
+        "goals": 3,
+        "assists": 2,
+        "minutesPlayed": 335
+      }
+    },
+    "Cillian Denis MURPHY|2009-07-22|Cork City FC": {
+      "fifa": {
+        "competition": "FIFA Mundial Sub-17 2026",
+        "source": "FIFA",
+        "sourceUrl": "https://www.fifa.com/es/tournaments/mens/u17worldcup/qatar-2026/statistics/player-statistics",
+        "updatedAt": "2026-12-23",
+        "coverage": "Tabla final publicada · selección parcial de jugadores",
+        "sourceName": "Cillian Murphy",
+        "goals": 3,
+        "assists": 2,
+        "minutesPlayed": 454
+      }
+    },
+    "Adan SANCHEZ MUZQUIZ|2009-05-25|CF Monterrey": {
+      "fifa": {
+        "competition": "FIFA Mundial Sub-17 2026",
+        "source": "FIFA",
+        "sourceUrl": "https://www.fifa.com/es/tournaments/mens/u17worldcup/qatar-2026/statistics/player-statistics",
+        "updatedAt": "2026-12-23",
+        "coverage": "Tabla final publicada · selección parcial de jugadores",
+        "sourceName": "Adan Sanchez",
+        "goals": 3,
+        "assists": 1,
+        "minutesPlayed": 251
+      }
+    },
+    "Konstantinos SOUVLATZIS|2009-08-31|PAOK Saloniki": {
+      "fifa": {
+        "competition": "FIFA Mundial Sub-17 2026",
+        "source": "FIFA",
+        "sourceUrl": "https://www.fifa.com/es/tournaments/mens/u17worldcup/qatar-2026/statistics/player-statistics",
+        "updatedAt": "2026-12-23",
+        "coverage": "Tabla final publicada · selección parcial de jugadores",
+        "sourceName": "Konstantinos Souvlatzis",
+        "goals": 3,
+        "assists": 1,
+        "minutesPlayed": 335
+      }
+    },
+    "Owen MUKISA|2011-07-14|Vipers SC": {
+      "fifa": {
+        "competition": "FIFA Mundial Sub-17 2026",
+        "source": "FIFA",
+        "sourceUrl": "https://www.fifa.com/es/tournaments/mens/u17worldcup/qatar-2026/statistics/player-statistics",
+        "updatedAt": "2026-12-23",
+        "coverage": "Tabla final publicada · selección parcial de jugadores",
+        "sourceName": "Owen Mukisa",
+        "goals": 3,
+        "assists": 1,
+        "minutesPlayed": 340
+      }
+    },
+    "Pablo Daniel BARREIRO RODRÍGUEZ|2009-01-07|Liverpool FC": {
+      "fifa": {
+        "competition": "FIFA Mundial Sub-17 2026",
+        "source": "FIFA",
+        "sourceUrl": "https://www.fifa.com/es/tournaments/mens/u17worldcup/qatar-2026/statistics/player-statistics",
+        "updatedAt": "2026-12-23",
+        "coverage": "Tabla final publicada · selección parcial de jugadores",
+        "sourceName": "Pablo Barreiro",
+        "goals": 3,
+        "assists": 1,
+        "minutesPlayed": 358
+      }
+    },
+    "Xiang WAN|2009-04-21|FK Crvena Zvezda": {
+      "fifa": {
+        "competition": "FIFA Mundial Sub-17 2026",
+        "source": "FIFA",
+        "sourceUrl": "https://www.fifa.com/es/tournaments/mens/u17worldcup/qatar-2026/statistics/player-statistics",
+        "updatedAt": "2026-12-23",
+        "coverage": "Tabla final publicada · selección parcial de jugadores",
+        "sourceName": "Wan Xiang",
+        "goals": 3,
+        "assists": 1,
+        "minutesPlayed": 364
+      }
+    },
+    "Alirio Antonio CUNA JUNIOR|2009-01-05|Associação Black Bulls": {
+      "fifa": {
+        "competition": "FIFA Mundial Sub-17 2026",
+        "source": "FIFA",
+        "sourceUrl": "https://www.fifa.com/es/tournaments/mens/u17worldcup/qatar-2026/statistics/player-statistics",
+        "updatedAt": "2026-12-23",
+        "coverage": "Tabla final publicada · selección parcial de jugadores",
+        "sourceName": "Alirio Cuna",
+        "goals": 3,
+        "assists": 1,
+        "minutesPlayed": 385
+      }
+    },
+    "Loan MERRIFIELD|2009-03-29|FC Nantes": {
+      "fifa": {
+        "competition": "FIFA Mundial Sub-17 2026",
+        "source": "FIFA",
+        "sourceUrl": "https://www.fifa.com/es/tournaments/mens/u17worldcup/qatar-2026/statistics/player-statistics",
+        "updatedAt": "2026-12-23",
+        "coverage": "Tabla final publicada · selección parcial de jugadores",
+        "sourceName": "Loan Merrifield",
+        "goals": 3,
+        "assists": 1,
+        "minutesPlayed": 473
+      }
+    },
+    "Diego PERILLO|2009-03-17|Atalanta Bergamo": {
+      "fifa": {
+        "competition": "FIFA Mundial Sub-17 2026",
+        "source": "FIFA",
+        "sourceUrl": "https://www.fifa.com/es/tournaments/mens/u17worldcup/qatar-2026/statistics/player-statistics",
+        "updatedAt": "2026-12-23",
+        "coverage": "Tabla final publicada · selección parcial de jugadores",
+        "sourceName": "Diego Perillo",
+        "goals": 3,
+        "assists": 1,
+        "minutesPlayed": 618
+      }
+    },
+    "Lucas Emanuel JALES DO NASCIMENTO|2009-06-03|Botafogo": {
+      "fifa": {
+        "competition": "FIFA Mundial Sub-17 2026",
+        "source": "FIFA",
+        "sourceUrl": "https://www.fifa.com/es/tournaments/mens/u17worldcup/qatar-2026/statistics/player-statistics",
+        "updatedAt": "2026-12-23",
+        "coverage": "Tabla final publicada · selección parcial de jugadores",
+        "sourceName": "Lucas Emanuel",
+        "goals": 3,
+        "assists": 0,
+        "minutesPlayed": 73
+      }
+    },
+    "Facundo Gael SALINAS|2009-01-29|CA Vélez Sarsfield": {
+      "fifa": {
+        "competition": "FIFA Mundial Sub-17 2026",
+        "source": "FIFA",
+        "sourceUrl": "https://www.fifa.com/es/tournaments/mens/u17worldcup/qatar-2026/statistics/player-statistics",
+        "updatedAt": "2026-12-23",
+        "coverage": "Tabla final publicada · selección parcial de jugadores",
+        "sourceName": "Facundo Salinas",
+        "goals": 3,
+        "assists": 0,
+        "minutesPlayed": 210
+      }
+    },
+    "Rami LOUGMANI|2009-05-25|RSC Anderlecht": {
+      "fifa": {
+        "competition": "FIFA Mundial Sub-17 2026",
+        "source": "FIFA",
+        "sourceUrl": "https://www.fifa.com/es/tournaments/mens/u17worldcup/qatar-2026/statistics/player-statistics",
+        "updatedAt": "2026-12-23",
+        "coverage": "Tabla final publicada · selección parcial de jugadores",
+        "sourceName": "Rami Lougmani",
+        "goals": 3,
+        "assists": 0,
+        "minutesPlayed": 221
+      }
+    },
+    "Roberto TOMAS CASTELL|2009-02-20|FC Barcelona": {
+      "fifa": {
+        "competition": "FIFA Mundial Sub-17 2026",
+        "source": "FIFA",
+        "sourceUrl": "https://www.fifa.com/es/tournaments/mens/u17worldcup/qatar-2026/statistics/player-statistics",
+        "updatedAt": "2026-12-23",
+        "coverage": "Tabla final publicada · selección parcial de jugadores",
+        "sourceName": "Roberto Tomas",
+        "goals": 3,
+        "assists": 0,
+        "minutesPlayed": 256
+      }
+    },
+    "Toni RUSO|2009-01-04|HNK Hajduk Split": {
+      "fifa": {
+        "competition": "FIFA Mundial Sub-17 2026",
+        "source": "FIFA",
+        "sourceUrl": "https://www.fifa.com/es/tournaments/mens/u17worldcup/qatar-2026/statistics/player-statistics",
+        "updatedAt": "2026-12-23",
+        "coverage": "Tabla final publicada · selección parcial de jugadores",
+        "sourceName": "Toni Ruso",
+        "goals": 3,
+        "assists": 0,
+        "minutesPlayed": 269
+      }
+    },
+    "Ziyad BAHA|2009-08-10|Olympique Marseille": {
+      "fifa": {
+        "competition": "FIFA Mundial Sub-17 2026",
+        "source": "FIFA",
+        "sourceUrl": "https://www.fifa.com/es/tournaments/mens/u17worldcup/qatar-2026/statistics/player-statistics",
+        "updatedAt": "2026-12-23",
+        "coverage": "Tabla final publicada · selección parcial de jugadores",
+        "sourceName": "Ziyad Baha",
+        "goals": 3,
+        "assists": 0,
+        "minutesPlayed": 320
+      }
+    },
+    "Amaro Alejandro PÉREZ CABRERA|2009-09-02|CD Universidad Católica": {
+      "fifa": {
+        "competition": "FIFA Mundial Sub-17 2026",
+        "source": "FIFA",
+        "sourceUrl": "https://www.fifa.com/es/tournaments/mens/u17worldcup/qatar-2026/statistics/player-statistics",
+        "updatedAt": "2026-12-23",
+        "coverage": "Tabla final publicada · selección parcial de jugadores",
+        "sourceName": "Amaro Perez",
+        "goals": 3,
+        "assists": 0,
+        "minutesPlayed": 339
+      }
+    },
+    "Giovanni Emir BARONI|2009-01-21|CA Talleres": {
+      "fifa": {
+        "competition": "FIFA Mundial Sub-17 2026",
+        "source": "FIFA",
+        "sourceUrl": "https://www.fifa.com/es/tournaments/mens/u17worldcup/qatar-2026/statistics/player-statistics",
+        "updatedAt": "2026-12-23",
+        "coverage": "Tabla final publicada · selección parcial de jugadores",
+        "sourceName": "Giovanni Baroni",
+        "goals": 3,
+        "assists": 0,
+        "minutesPlayed": 434
+      }
+    },
+    "Jelle DRIESSEN|2009-01-19|KRC Genk": {
+      "fifa": {
+        "competition": "FIFA Mundial Sub-17 2026",
+        "source": "FIFA",
+        "sourceUrl": "https://www.fifa.com/es/tournaments/mens/u17worldcup/qatar-2026/statistics/player-statistics",
+        "updatedAt": "2026-12-23",
+        "coverage": "Tabla final publicada · selección parcial de jugadores",
+        "sourceName": "Jelle Driessen",
+        "goals": 2,
+        "assists": 4,
+        "minutesPlayed": 373
+      }
+    },
+    "Thomas CORIGLIANO|2009-01-20|Juventus FC": {
+      "fifa": {
+        "competition": "FIFA Mundial Sub-17 2026",
+        "source": "FIFA",
+        "sourceUrl": "https://www.fifa.com/es/tournaments/mens/u17worldcup/qatar-2026/statistics/player-statistics",
+        "updatedAt": "2026-12-23",
+        "coverage": "Tabla final publicada · selección parcial de jugadores",
+        "sourceName": "Thomas Corigliano",
+        "goals": 2,
+        "assists": 3,
+        "minutesPlayed": 344
+      }
+    },
+    "Konstantinos KARANGELIS|2009-06-07|VfB Stuttgart": {
+      "fifa": {
+        "competition": "FIFA Mundial Sub-17 2026",
+        "source": "FIFA",
+        "sourceUrl": "https://www.fifa.com/es/tournaments/mens/u17worldcup/qatar-2026/statistics/player-statistics",
+        "updatedAt": "2026-12-23",
+        "coverage": "Tabla final publicada · selección parcial de jugadores",
+        "sourceName": "Konstantinos Karangelis",
+        "goals": 2,
+        "assists": 3,
+        "minutesPlayed": 402
+      }
+    },
+    "Issiaka KONE|2009-11-09|FC Mali Coura": {
+      "fifa": {
+        "competition": "FIFA Mundial Sub-17 2026",
+        "source": "FIFA",
+        "sourceUrl": "https://www.fifa.com/es/tournaments/mens/u17worldcup/qatar-2026/statistics/player-statistics",
+        "updatedAt": "2026-12-23",
+        "coverage": "Tabla final publicada · selección parcial de jugadores",
+        "sourceName": "Issiaka Kone",
+        "goals": 2,
+        "assists": 3,
+        "minutesPlayed": 527
+      }
+    },
+    "Ismail EL AOUD|2009-07-28|Valencia CF": {
+      "fifa": {
+        "competition": "FIFA Mundial Sub-17 2026",
+        "source": "FIFA",
+        "sourceUrl": "https://www.fifa.com/es/tournaments/mens/u17worldcup/qatar-2026/statistics/player-statistics",
+        "updatedAt": "2026-12-23",
+        "coverage": "Tabla final publicada · selección parcial de jugadores",
+        "sourceName": "Ismail El Aoud",
+        "goals": 2,
+        "assists": 2,
+        "minutesPlayed": 304
+      }
+    },
+    "Riku NAKASHIMA|2009-08-28|FC Tokyo": {
+      "fifa": {
+        "competition": "FIFA Mundial Sub-17 2026",
+        "source": "FIFA",
+        "sourceUrl": "https://www.fifa.com/es/tournaments/mens/u17worldcup/qatar-2026/statistics/player-statistics",
+        "updatedAt": "2026-12-23",
+        "coverage": "Tabla final publicada · selección parcial de jugadores",
+        "sourceName": "Riku Nakashima",
+        "goals": 2,
+        "assists": 2,
+        "minutesPlayed": 329
+      }
+    },
+    "Sidy Barhama NDIAYE|2009-12-31|Diambars FC": {
+      "fifa": {
+        "competition": "FIFA Mundial Sub-17 2026",
+        "source": "FIFA",
+        "sourceUrl": "https://www.fifa.com/es/tournaments/mens/u17worldcup/qatar-2026/statistics/player-statistics",
+        "updatedAt": "2026-12-23",
+        "coverage": "Tabla final publicada · selección parcial de jugadores",
+        "sourceName": "Sidy Barhama Ndiaye",
+        "goals": 2,
+        "assists": 2,
+        "minutesPlayed": 650
+      }
+    },
+    "Ngọc Nguyễn Lực CHU|2009-07-28|Hanoi FC": {
+      "fifa": {
+        "competition": "FIFA Mundial Sub-17 2026",
+        "source": "FIFA",
+        "sourceUrl": "https://www.fifa.com/es/tournaments/mens/u17worldcup/qatar-2026/statistics/player-statistics",
+        "updatedAt": "2026-12-23",
+        "coverage": "Tabla final publicada · selección parcial de jugadores",
+        "sourceName": "Nguyen Luc",
+        "goals": 2,
+        "assists": 1,
+        "minutesPlayed": 290
+      }
+    },
+    "Dragan ANOKIC|2009-11-24|FK Crvena Zvezda": {
+      "fifa": {
+        "competition": "FIFA Mundial Sub-17 2026",
+        "source": "FIFA",
+        "sourceUrl": "https://www.fifa.com/es/tournaments/mens/u17worldcup/qatar-2026/statistics/player-statistics",
+        "updatedAt": "2026-12-23",
+        "coverage": "Tabla final publicada · selección parcial de jugadores",
+        "sourceName": "Dragan Anokic",
+        "goals": 2,
+        "assists": 1,
+        "minutesPlayed": 357
+      }
+    },
+    "Tadija COJIC|2009-06-26|FK IMT": {
+      "fifa": {
+        "competition": "FIFA Mundial Sub-17 2026",
+        "source": "FIFA",
+        "sourceUrl": "https://www.fifa.com/es/tournaments/mens/u17worldcup/qatar-2026/statistics/player-statistics",
+        "updatedAt": "2026-12-23",
+        "coverage": "Tabla final publicada · selección parcial de jugadores",
+        "sourceName": "Tadija Cojic",
+        "goals": 2,
+        "assists": 1,
+        "minutesPlayed": 369
+      }
+    },
+    "Kiyan ACHAHBAR|2009-06-30|KRC Genk": {
+      "fifa": {
+        "competition": "FIFA Mundial Sub-17 2026",
+        "source": "FIFA",
+        "sourceUrl": "https://www.fifa.com/es/tournaments/mens/u17worldcup/qatar-2026/statistics/player-statistics",
+        "updatedAt": "2026-12-23",
+        "coverage": "Tabla final publicada · selección parcial de jugadores",
+        "sourceName": "Kiyan Achahbar",
+        "goals": 2,
+        "assists": 1,
+        "minutesPlayed": 372
+      }
+    },
+    "Simon Valentin ESCOBAR|2009-07-17|CA Vélez Sarsfield": {
+      "fifa": {
+        "competition": "FIFA Mundial Sub-17 2026",
+        "source": "FIFA",
+        "sourceUrl": "https://www.fifa.com/es/tournaments/mens/u17worldcup/qatar-2026/statistics/player-statistics",
+        "updatedAt": "2026-12-23",
+        "coverage": "Tabla final publicada · selección parcial de jugadores",
+        "sourceName": "Simon Escobar",
+        "goals": 2,
+        "assists": 1,
+        "minutesPlayed": 377
+      }
+    },
+    "Ibrahim RABBAJ|2009-01-03|Chelsea FC": {
+      "fifa": {
+        "competition": "FIFA Mundial Sub-17 2026",
+        "source": "FIFA",
+        "sourceUrl": "https://www.fifa.com/es/tournaments/mens/u17worldcup/qatar-2026/statistics/player-statistics",
+        "updatedAt": "2026-12-23",
+        "coverage": "Tabla final publicada · selección parcial de jugadores",
+        "sourceName": "Ibrahim Rabbaj",
+        "goals": 2,
+        "assists": 1,
+        "minutesPlayed": 421
+      }
+    },
+    "Kauê Junior FURQUIM DA SILVA|2009-02-27|EC Bahia": {
+      "fifa": {
+        "competition": "FIFA Mundial Sub-17 2026",
+        "source": "FIFA",
+        "sourceUrl": "https://www.fifa.com/es/tournaments/mens/u17worldcup/qatar-2026/statistics/player-statistics",
+        "updatedAt": "2026-12-23",
+        "coverage": "Tabla final publicada · selección parcial de jugadores",
+        "sourceName": "Kaue Furquim",
+        "goals": 2,
+        "assists": 1,
+        "minutesPlayed": 519
+      }
+    },
+    "Abass Luc DIARRASSOUBA|2010-02-10|Villarreal CF": {
+      "other": [
+        {
+          "competition": "Liga Nacional Juvenil · Grupo 8",
+          "season": "2026/27",
+          "clubLabel": "Villarreal Juvenil B",
+          "source": "La Preferente · base pública no oficial",
+          "sourceUrl": "https://www.lapreferente.com/J561266C17177/villarreal-cf-b/abass.html",
+          "lastUpdated": "2026-12-23",
+          "scope": "Consulta 23 dic; corte exacto de partidos no indicado",
+          "sourceName": "Abass Luc Diarrassouba Traore",
+          "matchesPlayed": 10,
+          "minutesPlayed": 645,
+          "goals": 3,
+          "starts": 7,
+          "yellowCards": 0,
+          "redCards": 0,
+          "identitySource": "https://www.besoccer.com/player/a-diarrassouba-3605893"
+        }
+      ]
+    }
+  }
+}
