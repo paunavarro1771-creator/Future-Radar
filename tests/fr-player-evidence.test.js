@@ -1,0 +1,12 @@
+'use strict';
+const assert=require('node:assert/strict'),fs=require('node:fs'),vm=require('node:vm');
+const E=require('../assets/fr-player-evidence.js'),p=require('../future-radar-players.json'),g=require('../data/fifa-u17-2026-golden-boot.json'),r=require('../data/fifa-u17-2026-pdf-structured.json');
+const j=E.join(p,g,r),abass=p.find(x=>x.name==='Abass Luc DIARRASSOUBA'),a=j.get(abass);
+assert.equal(a.worldCupStats.minutesPlayed,194);assert.equal(a.worldCupStats.goals,1);assert.equal(a.worldCupStats.assists,0);
+assert(a.verifiedStarts.some(x=>x.number===18&&x.team==='CIV'));
+assert.equal(j.get({...abass,nationalTeamCode:'ESP'}).worldCupStats,null);
+assert.equal(E.join([abass,{...abass,name:'Abass Diarrassouba Junior'}],g,r).get(abass).worldCupStats,null);
+assert.equal(E.join(p,{players:[]},{}).get(abass).worldCupStats,null);
+assert(j.counts.stats>300);assert(j.counts.starts>400);
+for(const [,source] of fs.readFileSync('detail.html','utf8').matchAll(/<script>([\s\S]*?)<\/script>/g))new vm.Script(source);
+console.log('Player evidence:',j.counts);

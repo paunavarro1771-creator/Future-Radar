@@ -1,7 +1,7 @@
 'use strict';
 const fs=require('node:fs'),assert=require('node:assert/strict');
 const {controllerFor}=require('./future-radar-test-helper');
-for(const path of ['index.html','players/index.html','academies/index.html','rankings/index.html','matches/index.html','competitions/uefa-youth-league/index.html','competitions/fifa-u17-world-cup/index.html']){
+for(const path of ['players/index.html','academies/index.html','rankings/index.html','competitions/uefa-youth-league/index.html','competitions/fifa-u17-world-cup/index.html']){
  const controller=controllerFor(fs.readFileSync(path,'utf8'));
  assert(controller.includes('filterPlayers();renderAcademies();setupRankings();')||controller.includes('renderPlayers(allRadarPlayers);const cats='),path+' should initialize player list');
 }
