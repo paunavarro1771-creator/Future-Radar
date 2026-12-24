@@ -1,7 +1,7 @@
 {
   "source": "https://www.fifa.com/en/tournaments/mens/u17worldcup/qatar-2026/statistics/player-statistics",
   "updatedAt": "2026-12-23T14:40:00Z",
-  "coverage": "Final official top 10 goals and assists; final minutes unavailable for these rows (previous snapshot retained separately). Other 340 rows remain historical December 1 snapshot, not final rankings.",
+  "coverage": "Final official top 10 goals and assists; final minutes unavailable for these rows (previous snapshot retained separately). Other 340 rows remain historical December 1 snapshot, not final rankings. Final assist leaders additionally recorded in finalAssists; historical mixed-date rows preserved.",
   "players": [
     {
       "name": "Sega Mbodji",
@@ -329,7 +329,10 @@
       "minutes": 273,
       "position": "MF",
       "previousRank": 26,
-      "statsAsOf": "2026-12-01"
+      "statsAsOf": "2026-12-01",
+      "finalAssists": 4,
+      "finalAssistsSourceUrl": "https://www.fifa.com/en/tournaments/mens/u17worldcup/qatar-2026/statistics",
+      "finalAssistsVerifiedAt": "2026-12-24"
     },
     {
       "name": "Konstantinos Karangelis",
@@ -340,7 +343,10 @@
       "minutes": 222,
       "position": "DF",
       "previousRank": 28,
-      "statsAsOf": "2026-12-01"
+      "statsAsOf": "2026-12-01",
+      "finalAssists": 3,
+      "finalAssistsSourceUrl": "https://www.fifa.com/en/tournaments/mens/u17worldcup/qatar-2026/statistics",
+      "finalAssistsVerifiedAt": "2026-12-24"
     },
     {
       "name": "Kuang Zhaolei",
@@ -2056,7 +2062,10 @@
       "minutes": 221,
       "position": "FW",
       "previousRank": 188,
-      "statsAsOf": "2026-12-01"
+      "statsAsOf": "2026-12-01",
+      "finalAssists": 5,
+      "finalAssistsSourceUrl": "https://www.fifa.com/en/tournaments/mens/u17worldcup/qatar-2026/statistics",
+      "finalAssistsVerifiedAt": "2026-12-24"
     },
     {
       "name": "Lee Inwoo",
@@ -2078,7 +2087,10 @@
       "minutes": 249,
       "position": "FW",
       "previousRank": 190,
-      "statsAsOf": "2026-12-01"
+      "statsAsOf": "2026-12-01",
+      "finalAssists": 4,
+      "finalAssistsSourceUrl": "https://www.fifa.com/en/tournaments/mens/u17worldcup/qatar-2026/statistics",
+      "finalAssistsVerifiedAt": "2026-12-24"
     },
     {
       "name": "Asilbek Aliev",
@@ -2100,7 +2112,10 @@
       "minutes": 385,
       "position": "DF",
       "previousRank": 192,
-      "statsAsOf": "2026-12-01"
+      "statsAsOf": "2026-12-01",
+      "finalAssists": 3,
+      "finalAssistsSourceUrl": "https://www.fifa.com/en/tournaments/mens/u17worldcup/qatar-2026/statistics",
+      "finalAssistsVerifiedAt": "2026-12-24"
     },
     {
       "name": "Denys Muntean",
