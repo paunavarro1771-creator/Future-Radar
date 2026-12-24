@@ -4,7 +4,7 @@
   "phase": "Champions League path league phase",
   "source": "UEFA official fixtures and results through matchday 4; matchday 5 results cross-checked with Manchester United official fixtures and Global Sports Archive, 24 November 2026; Sabah–Barcelona matchday 5 result cross-checked with AS and Report.az, 25 November 2026; 25 November: Rotascore final results cross-checked with Haberler and Castellón Base; 26 November 2026: remaining matchday 5 results verified against UEFA official matchday 5 round-up; matchday 6 verified against UEFA official league-phase results",
   "timezone": "CET",
-  "lastUpdated": "2026-12-23",
+  "lastUpdated": "2026-12-24",
   "matchdays": [
     1,
     2,
@@ -1292,7 +1292,11 @@
         "home": "Maccabi Tel-Aviv",
         "away": "Barcelona",
         "status": "UPCOMING",
-        "sourceUrl": "https://www.uefa.com/uefayouthleague/news/02ab-2229e8a63ce4-0de1bab444a9-1000--uefa-youth-league-round-of-32-draw/"
+        "sourceUrl": "https://www.uefa.com/uefayouthleague/news/02ab-2229e8a63ce4-0de1bab444a9-1000--uefa-youth-league-round-of-32-draw/",
+        "venueCity": "Győr",
+        "venueCountry": "Hungary",
+        "venueSourceUrl": "https://www.fcbarcelona.com/en/news/4622308/barca-u19s-to-face-maccabi-tel-aviv-in-the-uefa-youth-league-round-of-32",
+        "venueVerifiedAt": "2026-12-24"
       },
       {
         "home": "Hradec Králové",
