@@ -4,6 +4,16 @@
     "source": "https://www.wikidata.org/wiki/Q162409",
     "url": "https://commons.wikimedia.org/wiki/Special:FilePath/1.%20FC%20Union%20Berlin%20Logo.svg?width=180"
   },
+  "aalborg bk": {
+    "file": "Aalborg Boldspilklub (logo).svg",
+    "source": "https://www.wikidata.org/wiki/Q11492669",
+    "url": "https://commons.wikimedia.org/wiki/Special:FilePath/Aalborg%20Boldspilklub%20%28logo%29.svg?width=180"
+  },
+  "ac monza": {
+    "file": "Logo of AC Monza.png",
+    "source": "https://www.wikidata.org/wiki/Q289482",
+    "url": "https://commons.wikimedia.org/wiki/Special:FilePath/Logo%20of%20AC%20Monza.png?width=180"
+  },
   "al ittihad": {
     "file": "Al Ittihad of Aleppo logo.png",
     "source": "https://www.wikidata.org/wiki/Q284442",
@@ -28,6 +38,11 @@
     "file": "Escudo de Atlético Huila.svg",
     "source": "https://www.wikidata.org/wiki/Q332661",
     "url": "https://commons.wikimedia.org/wiki/Special:FilePath/Escudo%20de%20Atl%C3%A9tico%20Huila.svg?width=180"
+  },
+  "atletico mineiro": {
+    "file": "Clube Atlético Mineiro logo.svg",
+    "source": "https://www.wikidata.org/wiki/Q270995",
+    "url": "https://commons.wikimedia.org/wiki/Special:FilePath/Clube%20Atl%C3%A9tico%20Mineiro%20logo.svg?width=180"
   },
   "atletico nacional": {
     "file": "Atletico Nacional Logo.svg",
@@ -93,6 +108,11 @@
     "file": "Escudo-universidad-catolica-chile.png",
     "source": "https://www.wikidata.org/wiki/Q427446",
     "url": "https://commons.wikimedia.org/wiki/Special:FilePath/Escudo-universidad-catolica-chile.png?width=180"
+  },
+  "cf montreal": {
+    "file": "CF Montreal wordmark black.svg",
+    "source": "https://www.wikidata.org/wiki/Q167615",
+    "url": "https://commons.wikimedia.org/wiki/Special:FilePath/CF%20Montreal%20wordmark%20black.svg?width=180"
   },
   "club necaxa": {
     "file": "Club Necaxa Logo.svg",
@@ -203,6 +223,11 @@
     "file": "SSC Napoli 2024 (deep blue navy).svg",
     "source": "https://www.wikidata.org/wiki/Q2641",
     "url": "https://commons.wikimedia.org/wiki/Special:FilePath/SSC%20Napoli%202024%20%28deep%20blue%20navy%29.svg?width=180"
+  },
+  "new york red bulls": {
+    "file": "NYRB wordmark 2line color ltbg.svg",
+    "source": "https://www.wikidata.org/wiki/Q204220",
+    "url": "https://commons.wikimedia.org/wiki/Special:FilePath/NYRB%20wordmark%202line%20color%20ltbg.svg?width=180"
   },
   "panathinaikos fc": {
     "file": "Panathinaikos.svg",
