@@ -2147,11 +2147,15 @@
         "competition": "UEFA Youth League",
         "season": "2026/27",
         "source": "UEFA",
-        "sourceUrl": "https://www.uefa.com/uefayouthleague/clubs/2605450--b-dortmund/squad/",
-        "lastUpdated": "2026-12-23",
-        "scope": "Fase liga · consulta 23 dic 2026",
+        "sourceUrl": "https://www.uefa.com/uefayouthleague/clubs/players/250211918--romeo-ritter/",
+        "lastUpdated": "2026-12-30",
+        "scope": "Fase liga · estadísticas individuales UEFA consultadas 30 dic 2026",
         "sourceName": "Romeo Ritter",
-        "matchesPlayed": 6
+        "matchesPlayed": 6,
+        "minutesPlayed": 449,
+        "goals": 0,
+        "yellowCards": 2,
+        "redCards": 0
       }
     },
     "Liam Claude Kante|22/06/2010|Borussia Dortmund U19": {
@@ -2183,11 +2187,16 @@
         "competition": "UEFA Youth League",
         "season": "2026/27",
         "source": "UEFA",
-        "sourceUrl": "https://www.uefa.com/uefayouthleague/clubs/2605450--b-dortmund/squad/",
-        "lastUpdated": "2026-12-23",
-        "scope": "Fase liga · consulta 23 dic 2026",
+        "sourceUrl": "https://www.uefa.com/uefayouthleague/clubs/players/250212228--till-burkhardt/",
+        "lastUpdated": "2026-12-30",
+        "scope": "Fase liga · estadísticas individuales UEFA consultadas 30 dic 2026",
         "sourceName": "Till Burkhardt",
-        "matchesPlayed": 3
+        "matchesPlayed": 3,
+        "minutesPlayed": 60,
+        "goals": 0,
+        "assists": 0,
+        "yellowCards": 0,
+        "redCards": 0
       }
     },
     "Ahmad Najdi|04/02/2009|Borussia Dortmund U19": {
@@ -2195,12 +2204,17 @@
         "competition": "UEFA Youth League",
         "season": "2026/27",
         "source": "UEFA",
-        "sourceUrl": "https://www.uefa.com/uefayouthleague/clubs/2605450--b-dortmund/squad/",
-        "lastUpdated": "2026-12-23",
-        "scope": "Fase liga · consulta 23 dic 2026",
+        "sourceUrl": "https://www.uefa.com/uefayouthleague/clubs/players/250211917--ahmad-najdi/",
+        "lastUpdated": "2026-12-30",
+        "scope": "Fase liga · estadísticas individuales UEFA consultadas 30 dic 2026",
         "sourceName": "Ahmad Najdi",
         "matchesPlayed": 5,
-        "goals": 1
+        "minutesPlayed": 181,
+        "goals": 1,
+        "totalAttempts": 6,
+        "assists": 0,
+        "yellowCards": 1,
+        "redCards": 0
       }
     },
     "Lucas Batbedat|18/08/2008|Paris Saint-Germain U19": {
