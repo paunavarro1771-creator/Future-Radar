@@ -1,7 +1,7 @@
 {
   "source": "https://www.fifa.com/en/tournaments/mens/u17worldcup/qatar-2026/statistics/player-statistics",
-  "updatedAt": "2026-12-29T07:40:00Z",
-  "coverage": "Final official top 10 goals and assists; final minutes unavailable for these rows (previous snapshot retained separately). Other 340 rows remain historical December 1 snapshot, not final rankings. Final assist leaders additionally recorded in finalAssists; historical mixed-date rows preserved.",
+  "updatedAt": "2026-12-30T20:40:00Z",
+  "coverage": "Final official top 10 goals, assists and minutes verified against FIFA player statistics; final assist leaders recorded separately. Other 340 rows remain historical December 1 snapshot and are not represented as final rankings.",
   "players": [
     {
       "name": "Sega Mbodji",
@@ -3909,5 +3909,54 @@
       "statsAsOf": "2026-12-01"
     }
   ],
-  "finalTop10Source": "https://www.fifa.com/en/tournaments/mens/u17worldcup/qatar-2026/articles/adidas-golden-boot-race"
+  "finalTop10Source": "https://www.fifa.com/en/tournaments/mens/u17worldcup/qatar-2026/articles/adidas-golden-boot-race",
+  "finalAssists": [
+    {
+      "name": "Iu Martínez",
+      "team": "ESP",
+      "position": "FW",
+      "assists": 5,
+      "rank": 1,
+      "sourceUrl": "https://www.fifa.com/en/tournaments/mens/u17worldcup/qatar-2026/statistics",
+      "verifiedAt": "2026-12-30"
+    },
+    {
+      "name": "Holger Quintero",
+      "team": "ECU",
+      "position": "FW",
+      "assists": 4,
+      "rank": 2,
+      "sourceUrl": "https://www.fifa.com/en/tournaments/mens/u17worldcup/qatar-2026/statistics",
+      "verifiedAt": "2026-12-30"
+    },
+    {
+      "name": "Jelle Driessen",
+      "team": "BEL",
+      "position": "MF",
+      "assists": 4,
+      "rank": 2,
+      "sourceUrl": "https://www.fifa.com/en/tournaments/mens/u17worldcup/qatar-2026/statistics",
+      "verifiedAt": "2026-12-30"
+    },
+    {
+      "name": "Adam Soudi",
+      "team": "MAR",
+      "position": "DF",
+      "assists": 3,
+      "rank": 4,
+      "sourceUrl": "https://www.fifa.com/en/tournaments/mens/u17worldcup/qatar-2026/statistics",
+      "verifiedAt": "2026-12-30"
+    },
+    {
+      "name": "Konstantinos Karangelis",
+      "team": "GRE",
+      "position": "DF",
+      "assists": 3,
+      "rank": 4,
+      "sourceUrl": "https://www.fifa.com/en/tournaments/mens/u17worldcup/qatar-2026/statistics",
+      "verifiedAt": "2026-12-30"
+    }
+  ],
+  "finalAssistsSource": "https://www.fifa.com/en/tournaments/mens/u17worldcup/qatar-2026/statistics",
+  "finalAssistsVerifiedAt": "2026-12-30"
 }
