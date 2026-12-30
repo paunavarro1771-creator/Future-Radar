@@ -111,13 +111,19 @@
     },
     {
       "group": "Borussia Dortmund U19",
-      "reviewedAt": "2026-12-23",
+      "reviewedAt": "2026-12-30",
       "status": "partial",
-      "source": "UEFA squad",
+      "source": "UEFA squad + 3 UEFA individual player profiles",
       "sourceUrl": "https://www.uefa.com/uefayouthleague/clubs/2605450--b-dortmund/squad/",
       "registered": 20,
       "verifiedInBatch": 6,
-      "unmatched": 14
+      "unmatched": 14,
+      "individuallyVerified": [
+        "Romeo Ritter",
+        "Ahmad Najdi",
+        "Till Burkhardt"
+      ],
+      "notes": "Revisión parcial: tres perfiles con identidad contrastada por nombre, fecha de nacimiento, club y nacionalidad; resto de plantilla pendiente."
     },
     {
       "group": "Paris Saint-Germain U19",
@@ -195,10 +201,10 @@
     "date": "2026-12-30",
     "inventoryProfiles": 1908,
     "verifiedStatsRecords": 212,
-    "matchedProfiles": 205,
-    "profilesWithoutCompetitiveEvidence": 1703,
-    "newFifaRecords": 0,
-    "refreshedFifaRecords": 24,
-    "sourceChecked": "FIFA U17 Qatar 2026 · tabla final de estadísticas individuales"
+    "matchedProfiles": 212,
+    "profilesWithoutCompetitiveEvidence": 1696,
+    "newRecords": 0,
+    "refreshedRecords": 3,
+    "sourceChecked": "UEFA Youth League 2026/27 · Borussia Dortmund U19 · 3 fichas individuales"
   }
 }
