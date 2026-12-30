@@ -1,6 +1,6 @@
 {
   "schemaVersion": 1,
-  "updatedAt": "2026-12-23",
+  "updatedAt": "2026-12-30",
   "records": {
     "Álvaro Rodríguez|01/07/2008|Real Madrid U19": {
       "youth": {
@@ -1087,8 +1087,8 @@
         "competition": "FIFA Mundial Sub-17 2026",
         "source": "FIFA",
         "sourceUrl": "https://www.fifa.com/es/tournaments/mens/u17worldcup/qatar-2026/statistics/player-statistics",
-        "updatedAt": "2026-12-23",
-        "coverage": "Tabla final publicada · selección parcial de jugadores",
+        "updatedAt": "2026-12-30",
+        "coverage": "Tabla oficial final de estadísticas individuales · torneo completo",
         "sourceName": "Ebrima Tunkara",
         "goals": 6,
         "assists": 1,
