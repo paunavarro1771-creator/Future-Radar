@@ -185,10 +185,10 @@
       "status": "partial",
       "source": "FIFA player statistics · final official table",
       "sourceUrl": "https://www.fifa.com/es/tournaments/mens/u17worldcup/qatar-2026/statistics/player-statistics",
-      "registered": 1908,
-      "verifiedInBatch": 1,
-      "unmatched": 24,
-      "notes": "Se cruzaron nombres exactos y nacionalidad con perfiles existentes; solo se añadieron filas con identidad inequívoca. Cobertura de la tabla consultada, no de todo el inventario."
+      "profilesMatched": 25,
+      "verifiedInBatch": 24,
+      "unmatchedInBatch": 0,
+      "notes": "Cruce por nombre completo exacto (normalización de mayúsculas) con perfiles existentes; la nacionalidad y el contexto de la competición se contrastaron con la tabla oficial. Esta revisión no cubre todos los participantes del torneo ni todo el inventario."
     }
   ],
   "lastRun": {
@@ -196,9 +196,9 @@
     "inventoryProfiles": 1908,
     "verifiedStatsRecords": 212,
     "matchedProfiles": 205,
-    "newFifaRecords": 0,
-    "refreshedFifaRecords": 1,
     "profilesWithoutCompetitiveEvidence": 1703,
-    "reviewedGroup": "FIFA U17 Qatar 2026 · tabla final de estadísticas individuales"
+    "newFifaRecords": 0,
+    "refreshedFifaRecords": 24,
+    "sourceChecked": "FIFA U17 Qatar 2026 · tabla final de estadísticas individuales"
   }
 }
