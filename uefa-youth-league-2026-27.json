@@ -2,9 +2,9 @@
   "competition": "UEFA Youth League",
   "season": "2026/27",
   "phase": "Champions League path league phase",
-  "source": "UEFA official fixtures and results through matchday 4; matchday 5 results cross-checked with Manchester United official fixtures and Global Sports Archive, 24 November 2026; Sabah–Barcelona matchday 5 result cross-checked with AS and Report.az, 25 November 2026; 25 November: Rotascore final results cross-checked with Haberler and Castellón Base; 26 November 2026: remaining matchday 5 results verified against UEFA official matchday 5 round-up; matchday 6 verified against UEFA official league-phase results",
+  "source": "UEFA official fixtures and results through matchday 4; matchday 5 results cross-checked with Manchester United official fixtures and Global Sports Archive, 24 November 2026; Sabah–Barcelona matchday 5 result cross-checked with AS and Report.az, 25 November 2026; 25 November: Rotascore final results cross-checked with Haberler and Castellón Base; 26 November 2026: remaining matchday 5 results verified against UEFA official matchday 5 round-up; matchday 6 verified against UEFA official league-phase results; 30 December 2026: UEFA competition-specific round-of-32 page reconfirmed ties on 2/3 February and knockout draw on 5 February",
   "timezone": "CET",
-  "lastUpdated": "2026-12-24",
+  "lastUpdated": "2026-12-30",
   "matchdays": [
     1,
     2,
@@ -1304,6 +1304,9 @@
         "status": "UPCOMING",
         "sourceUrl": "https://www.uefa.com/uefayouthleague/news/02ab-2229e8a63ce4-0de1bab444a9-1000--uefa-youth-league-round-of-32-draw/"
       }
-    ]
+    ],
+    "nextDrawDate": "2027-02-05",
+    "nextDrawSourceUrl": "https://www.uefa.com/uefayouthleague/news/02ac-2247ee0421a9-27f6969ba10f-1000--uefa-youth-league-round-of-32-ties/",
+    "nextDrawVerifiedAt": "2026-12-30"
   }
 }
