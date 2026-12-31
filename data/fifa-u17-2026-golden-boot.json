@@ -1,7 +1,7 @@
 {
   "source": "https://www.fifa.com/en/tournaments/mens/u17worldcup/qatar-2026/statistics/player-statistics",
   "updatedAt": "2026-12-31T20:40:00Z",
-  "coverage": "Final official top 10 goals, assists and minutes verified against FIFA player statistics; final assist leaders recorded separately. Other 340 rows remain historical December 1 snapshot and are not represented as final rankings. FIFA player-statistics page rechecked 2026-12-31; minutes refreshed for ten named players, with previous values retained in previousMinutes fields. Goal and assist totals remain sourced from the final Golden Boot publication because FIFA's search-indexed player table showed conflicting goal totals.",
+  "coverage": "Final goal and assist leaders remain sourced from FIFA's final Golden Boot publication. FIFA player-statistics page rechecked 2026-12-31; six overlapping player minute totals refreshed and prior values retained in previousMinutes. The current indexed stats table conflicts on some goal totals and includes Maki Kitahara in place of Jacopo Landi; no goal/assist ranking was changed on the basis of that conflict. Other 340 rows remain historical December 1 snapshot and are not represented as final rankings.",
   "players": [
     {
       "name": "Sega Mbodji",
