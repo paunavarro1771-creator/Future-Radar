@@ -11,9 +11,14 @@
     },
     {
       "group": "Liverpool U19",
-      "reviewedAt": "2026-12-23",
+      "reviewedAt": "2026-12-31",
       "status": "partial",
-      "source": "UEFA squad"
+      "source": "UEFA squad + ficha individual oficial de Will Wright",
+      "sourceUrl": "https://www.uefa.com/uefayouthleague/clubs/players/250211053--will-wright/",
+      "individuallyVerified": [
+        "Will Wright"
+      ],
+      "notes": "Revisión parcial de plantilla; Will Wright revalidado individualmente con ficha UEFA oficial. Los datos de 6 partidos, 540 minutos, 10 goles, 2 asistencias, 31 remates, 2 amarillas y 0 rojas coinciden con el registro."
     },
     {
       "group": "Villarreal U19",
@@ -214,7 +219,7 @@
     "matchedProfiles": 212,
     "profilesWithoutCompetitiveEvidence": 1696,
     "newRecords": 0,
-    "refreshedRecords": 18,
-    "sourceChecked": "FIFA U17 Qatar 2026 · tabla oficial final de estadísticas individuales · revalidación de 18 filas"
+    "refreshedRecords": 19,
+    "sourceChecked": "FIFA U17 Qatar 2026 · 18 filas oficiales revalidadas; UEFA Youth League · Will Wright (Liverpool U19) revalidado individualmente"
   }
 }
