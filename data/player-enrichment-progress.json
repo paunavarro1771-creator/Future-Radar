@@ -1,6 +1,6 @@
 {
   "schemaVersion": 1,
-  "updatedAt": "2026-12-30",
+  "updatedAt": "2026-12-31",
   "note": "The reviewed sources cover only some players. Unmatched records remain pending; do not infer zero statistics or current club from absence.",
   "reviewedGroups": [
     {
@@ -195,16 +195,26 @@
       "verifiedInBatch": 24,
       "unmatchedInBatch": 0,
       "notes": "Cruce por nombre completo exacto (normalización de mayúsculas) con perfiles existentes; la nacionalidad y el contexto de la competición se contrastaron con la tabla oficial. Esta revisión no cubre todos los participantes del torneo ni todo el inventario."
+    },
+    {
+      "group": "FIFA U17 Qatar 2026 · revalidación de tabla oficial final",
+      "reviewedAt": "2026-12-31",
+      "status": "partial",
+      "source": "FIFA player statistics · tabla oficial consultada y 18 filas revalidadas",
+      "sourceUrl": "https://www.fifa.com/es/tournaments/mens/u17worldcup/qatar-2026/statistics/player-statistics",
+      "profilesMatched": 18,
+      "refreshedInBatch": 18,
+      "notes": "Se revalidaron las cifras ya almacenadas de 18 identidades coincidentes con la tabla FIFA consultada el 31-12-2026. No se modificaron métricas porque los valores publicados coinciden con los registros existentes; se actualizó la fecha de comprobación y el alcance de la evidencia."
     }
   ],
   "lastRun": {
-    "date": "2026-12-30",
+    "date": "2026-12-31",
     "inventoryProfiles": 1908,
     "verifiedStatsRecords": 212,
     "matchedProfiles": 212,
     "profilesWithoutCompetitiveEvidence": 1696,
     "newRecords": 0,
-    "refreshedRecords": 3,
-    "sourceChecked": "UEFA Youth League 2026/27 · Borussia Dortmund U19 · 3 fichas individuales"
+    "refreshedRecords": 18,
+    "sourceChecked": "FIFA U17 Qatar 2026 · tabla oficial final de estadísticas individuales · revalidación de 18 filas"
   }
 }
