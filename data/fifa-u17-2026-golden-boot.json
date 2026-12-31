@@ -1,7 +1,7 @@
 {
   "source": "https://www.fifa.com/en/tournaments/mens/u17worldcup/qatar-2026/statistics/player-statistics",
-  "updatedAt": "2026-12-30T20:40:00Z",
-  "coverage": "Final official top 10 goals, assists and minutes verified against FIFA player statistics; final assist leaders recorded separately. Other 340 rows remain historical December 1 snapshot and are not represented as final rankings.",
+  "updatedAt": "2026-12-31T20:40:00Z",
+  "coverage": "Final official top 10 goals, assists and minutes verified against FIFA player statistics; final assist leaders recorded separately. Other 340 rows remain historical December 1 snapshot and are not represented as final rankings. FIFA player-statistics page rechecked 2026-12-31; minutes refreshed for ten named players, with previous values retained in previousMinutes fields. Goal and assist totals remain sourced from the final Golden Boot publication because FIFA's search-indexed player table showed conflicting goal totals.",
   "players": [
     {
       "name": "Sega Mbodji",
@@ -9,14 +9,14 @@
       "team": "SEN",
       "goals": 8,
       "assists": 0,
-      "minutes": 639,
+      "minutes": 553,
       "position": "FW",
-      "previousMinutes": 171,
-      "previousMinutesAsOf": "2026-12-01",
+      "previousMinutes": 639,
+      "previousMinutesAsOf": "2026-12-29",
       "sourceUrl": "https://www.fifa.com/en/tournaments/mens/u17worldcup/qatar-2026/articles/adidas-golden-boot-race",
       "verifiedAt": "2026-12-23",
-      "minutesSourceUrl": "https://www.fifa.com/en/tournaments/mens/u17worldcup/qatar-2026/statistics/player-statistics?group=gcp_top_scorer",
-      "minutesVerifiedAt": "2026-12-29"
+      "minutesSourceUrl": "https://www.fifa.com/en/tournaments/mens/u17worldcup/qatar-2026/statistics/player-statistics",
+      "minutesVerifiedAt": "2026-12-31"
     },
     {
       "name": "Guillermo Trujillano",
@@ -24,14 +24,14 @@
       "team": "ESP",
       "goals": 7,
       "assists": 1,
-      "minutes": 314,
+      "minutes": 284,
       "position": "FW",
-      "previousMinutes": 212,
-      "previousMinutesAsOf": "2026-12-01",
+      "previousMinutes": 314,
+      "previousMinutesAsOf": "2026-12-29",
       "sourceUrl": "https://www.fifa.com/en/tournaments/mens/u17worldcup/qatar-2026/articles/adidas-golden-boot-race",
       "verifiedAt": "2026-12-23",
-      "minutesSourceUrl": "https://www.fifa.com/en/tournaments/mens/u17worldcup/qatar-2026/statistics/player-statistics?group=gcp_top_scorer",
-      "minutesVerifiedAt": "2026-12-29"
+      "minutesSourceUrl": "https://www.fifa.com/en/tournaments/mens/u17worldcup/qatar-2026/statistics/player-statistics",
+      "minutesVerifiedAt": "2026-12-31"
     },
     {
       "name": "Rafa Cruz",
@@ -39,14 +39,14 @@
       "team": "ESP",
       "goals": 6,
       "assists": 3,
-      "minutes": 395,
+      "minutes": 339,
       "position": "FW",
-      "previousMinutes": 192,
-      "previousMinutesAsOf": "2026-12-01",
+      "previousMinutes": 395,
+      "previousMinutesAsOf": "2026-12-29",
       "sourceUrl": "https://www.fifa.com/en/tournaments/mens/u17worldcup/qatar-2026/articles/adidas-golden-boot-race",
       "verifiedAt": "2026-12-23",
-      "minutesSourceUrl": "https://www.fifa.com/en/tournaments/mens/u17worldcup/qatar-2026/statistics/player-statistics?group=gcp_top_scorer",
-      "minutesVerifiedAt": "2026-12-29"
+      "minutesSourceUrl": "https://www.fifa.com/en/tournaments/mens/u17worldcup/qatar-2026/statistics/player-statistics",
+      "minutesVerifiedAt": "2026-12-31"
     },
     {
       "name": "Ebrima Tunkara",
@@ -54,14 +54,14 @@
       "team": "ESP",
       "goals": 6,
       "assists": 1,
-      "minutes": 561,
+      "minutes": 483,
       "position": "MF",
-      "previousMinutes": 221,
-      "previousMinutesAsOf": "2026-12-01",
+      "previousMinutes": 561,
+      "previousMinutesAsOf": "2026-12-29",
       "sourceUrl": "https://www.fifa.com/en/tournaments/mens/u17worldcup/qatar-2026/articles/adidas-golden-boot-race",
       "verifiedAt": "2026-12-23",
-      "minutesSourceUrl": "https://www.fifa.com/en/tournaments/mens/u17worldcup/qatar-2026/statistics/player-statistics?group=gcp_top_scorer",
-      "minutesVerifiedAt": "2026-12-29"
+      "minutesSourceUrl": "https://www.fifa.com/en/tournaments/mens/u17worldcup/qatar-2026/statistics/player-statistics",
+      "minutesVerifiedAt": "2026-12-31"
     },
     {
       "name": "Jona Benkotic",
@@ -84,14 +84,14 @@
       "team": "ITA",
       "goals": 5,
       "assists": 2,
-      "minutes": 512,
+      "minutes": 446,
       "position": "FW",
-      "previousMinutes": 248,
-      "previousMinutesAsOf": "2026-12-01",
+      "previousMinutes": 512,
+      "previousMinutesAsOf": "2026-12-29",
       "sourceUrl": "https://www.fifa.com/en/tournaments/mens/u17worldcup/qatar-2026/articles/adidas-golden-boot-race",
       "verifiedAt": "2026-12-23",
-      "minutesSourceUrl": "https://www.fifa.com/en/tournaments/mens/u17worldcup/qatar-2026/statistics/player-statistics?group=gcp_top_scorer",
-      "minutesVerifiedAt": "2026-12-29"
+      "minutesSourceUrl": "https://www.fifa.com/en/tournaments/mens/u17worldcup/qatar-2026/statistics/player-statistics",
+      "minutesVerifiedAt": "2026-12-31"
     },
     {
       "name": "Kim Jiwoo",
@@ -203,10 +203,14 @@
       "team": "JPN",
       "goals": 3,
       "assists": 1,
-      "minutes": 230,
+      "minutes": 509,
       "position": "MF",
       "previousRank": 10,
-      "statsAsOf": "2026-12-01"
+      "statsAsOf": "2026-12-01",
+      "previousMinutes": 230,
+      "previousMinutesAsOf": "2026-12-01",
+      "minutesSourceUrl": "https://www.fifa.com/en/tournaments/mens/u17worldcup/qatar-2026/statistics/player-statistics",
+      "minutesVerifiedAt": "2026-12-31"
     },
     {
       "name": "Zhao Songyuan",
