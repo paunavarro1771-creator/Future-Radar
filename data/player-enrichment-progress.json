@@ -11,14 +11,16 @@
     },
     {
       "group": "Liverpool U19",
-      "reviewedAt": "2026-12-31",
+      "reviewedAt": "2027-01-01",
       "status": "partial",
-      "source": "UEFA squad + ficha individual oficial de Will Wright",
-      "sourceUrl": "https://www.uefa.com/uefayouthleague/clubs/players/250211053--will-wright/",
+      "source": "UEFA Youth League 2026/27 official Liverpool squad + individual player statistics for Will Wright",
+      "sourceUrl": "https://www.uefa.com/uefayouthleague/clubs/2606417/squad/",
       "individuallyVerified": [
         "Will Wright"
       ],
-      "notes": "Revisión parcial de plantilla; Will Wright revalidado individualmente con ficha UEFA oficial. Los datos de 6 partidos, 540 minutos, 10 goles, 2 asistencias, 31 remates, 2 amarillas y 0 rojas coinciden con el registro."
+      "notes": "Revisión parcial de 7 identidades ya existentes en el inventario: Bailey Hall-MacDonald, Oliver O'Connor, Alvin Ayman, Luca Eden, Will Wright, Finn Inglethorpe y Josh Sonni-Lambie. Las estadísticas visibles de plantilla se revalidaron; Will Wright se contrastó además con ficha individual. No se añadieron jugadores.",
+      "registeredInSquad": 21,
+      "revalidatedInBatch": 7
     },
     {
       "group": "Villarreal U19",
@@ -223,6 +225,17 @@
       "profilesMatched": 18,
       "refreshedInBatch": 18,
       "notes": "Se revalidaron las cifras ya almacenadas de 18 identidades coincidentes con la tabla FIFA consultada el 31-12-2026. No se modificaron métricas porque los valores publicados coinciden con los registros existentes; se actualizó la fecha de comprobación y el alcance de la evidencia."
+    },
+    {
+      "group": "FIFA U17 Qatar 2026 · revalidación oficial de tabla individual",
+      "reviewedAt": "2027-01-01",
+      "status": "partial",
+      "source": "FIFA official player statistics page, current final table",
+      "sourceUrl": "https://www.fifa.com/es/tournaments/mens/u17worldcup/qatar-2026/statistics/player-statistics",
+      "profilesMatched": 11,
+      "refreshedInBatch": 11,
+      "unmatched": 0,
+      "notes": "Se revalidaron 11 identidades ya registradas mediante coincidencia exacta de nombre completo, club y contexto competitivo; goles, asistencias y minutos coinciden con la tabla oficial consultada el 01-01-2027. No se añadieron jugadores."
     }
   ],
   "lastRun": {
@@ -232,7 +245,7 @@
     "matchedProfiles": 212,
     "profilesWithoutCompetitiveEvidence": 1696,
     "newRecords": 0,
-    "refreshedRecords": 7,
-    "sourceChecked": "UEFA Youth League 2026/27 · Barcelona U19: siete perfiles revalidados individualmente mediante plantilla oficial; FIFA U17 consultada, sin cambios por discrepancias en la tabla indexada"
+    "refreshedRecords": 18,
+    "sourceChecked": "UEFA Youth League 2026/27 · Liverpool U19 (7 identidades; Will Wright ficha individual) + FIFA U17 Qatar 2026 (11 identidades revalidadas con tabla oficial)"
   }
 }
