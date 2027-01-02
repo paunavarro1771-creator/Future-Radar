@@ -1,6 +1,6 @@
 {
   "schemaVersion": 1,
-  "updatedAt": "2027-01-01",
+  "updatedAt": "2027-01-02",
   "note": "The reviewed sources cover only some players. Unmatched records remain pending; do not infer zero statistics or current club from absence.",
   "reviewedGroups": [
     {
@@ -236,16 +236,29 @@
       "refreshedInBatch": 11,
       "unmatched": 0,
       "notes": "Se revalidaron 11 identidades ya registradas mediante coincidencia exacta de nombre completo, club y contexto competitivo; goles, asistencias y minutos coinciden con la tabla oficial consultada el 01-01-2027. No se añadieron jugadores."
+    },
+    {
+      "group": "Roma U20",
+      "reviewedAt": "2027-01-02",
+      "status": "partial",
+      "source": "UEFA Youth League 2026/27 official Roma squad + individual player statistics",
+      "sourceUrl": "https://www.uefa.com/uefayouthleague/clubs/players/250225423--lorenzo-paratici/",
+      "registeredInInventory": 21,
+      "individuallyVerified": [
+        "Lorenzo Paratici"
+      ],
+      "verifiedInBatch": 1,
+      "notes": "Se ha incorporado una ficha individual UEFA con identidad completa (nombre, fecha de nacimiento 21/10/2008, nacionalidad italiana y club Roma), 5 partidos, 264 minutos, 7 goles, 10 remates, 0 asistencias y 0 tarjetas. Solo se ha enriquecido la identidad exacta ya presente en el inventario; los otros jugadores de Roma siguen pendientes de verificación individual."
     }
   ],
   "lastRun": {
-    "date": "2027-01-01",
+    "date": "2027-01-02",
     "inventoryProfiles": 1908,
-    "verifiedStatsRecords": 212,
-    "matchedProfiles": 212,
-    "profilesWithoutCompetitiveEvidence": 1696,
-    "newRecords": 0,
-    "refreshedRecords": 18,
-    "sourceChecked": "UEFA Youth League 2026/27 · Liverpool U19 (7 identidades; Will Wright ficha individual) + FIFA U17 Qatar 2026 (11 identidades revalidadas con tabla oficial)"
+    "verifiedStatsRecords": 213,
+    "matchedProfiles": 213,
+    "profilesWithoutCompetitiveEvidence": 1695,
+    "newRecords": 1,
+    "refreshedRecords": 0,
+    "sourceChecked": "UEFA Youth League 2026/27 · Roma U20: ficha individual oficial de Lorenzo Paratici"
   }
 }

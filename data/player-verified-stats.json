@@ -1,6 +1,6 @@
 {
   "schemaVersion": 1,
-  "updatedAt": "2027-01-01",
+  "updatedAt": "2027-01-02",
   "records": {
     "Álvaro Rodríguez|01/07/2008|Real Madrid U19": {
       "youth": {
@@ -2682,6 +2682,24 @@
         "scope": "Fase liga · consulta 23 dic 2026",
         "sourceName": "Raffaele Saviano",
         "matchesPlayed": 2
+      }
+    },
+    "Lorenzo Paratici|21/10/2008|Roma U20": {
+      "youth": {
+        "competition": "UEFA Youth League",
+        "season": "2026/27",
+        "source": "UEFA",
+        "sourceUrl": "https://www.uefa.com/uefayouthleague/clubs/players/250225423--lorenzo-paratici/",
+        "lastUpdated": "2027-01-02",
+        "scope": "UEFA Youth League 2026/27 · ficha individual oficial consultada 02-01-2027",
+        "sourceName": "Lorenzo Paratici",
+        "matchesPlayed": 5,
+        "minutesPlayed": 264,
+        "goals": 7,
+        "assists": 0,
+        "totalAttempts": 10,
+        "yellowCards": 0,
+        "redCards": 0
       }
     }
   }
